@@ -1,0 +1,3433 @@
+-------------------------start count is: 2------------------------------
+-------------------------is_protect is: 0------------------------------
+244222071048
+239122071391
+233622073892
+Start To Init YOLO
+[06/28/2024-11:02:03] [I] [TRT] Loaded engine size: 125 MiB
+[06/28/2024-11:02:03] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +11, GPU +10, now: CPU 256, GPU 415 (MiB)
+[06/28/2024-11:02:03] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in engine deserialization: CPU +0, GPU +125, now: CPU 0, GPU 125 (MiB)
+[06/28/2024-11:02:03] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +0, GPU +8, now: CPU 256, GPU 417 (MiB)
+[06/28/2024-11:02:03] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +171, now: CPU 0, GPU 296 (MiB)
+Dynamic Batches On
+[06/28/2024-11:02:03] [I] the engine's info:
+[06/28/2024-11:02:03] [I] idx = 0, images: 1, 3, 640, 640, 
+[06/28/2024-11:02:03] [I] idx = 1, output0: 1, 7, 8400, 
+[06/28/2024-11:02:03] [I] the context's info:
+[06/28/2024-11:02:03] [I] idx = 0, images: 1, 3, 640, 640, 
+[06/28/2024-11:02:03] [I] idx = 1, output0: 1, 7, 8400, 
+[06/28/2024-11:02:03] [I] 1
+Initialization of YOLO finished
+Start To Init BotSORT Tracker
+Re-ID module disabled
+Using SparseOptFlow for GMC
+Re-ID module disabled
+Using SparseOptFlow for GMC
+Initialization of BotSORT Tracker finished
+UNDERPAN CLEAR!
+UPPERLAYER CLEAR!
+<recv>õT
+Starting to load Python...
+Python Loaded
+<send>k
+<recv>!T
+!<recv>!T
+!<recv>!T
+!<recv>!T
+!<recv>T
+TTTTTTTTTTTT<recv>&
+<send>&
+Serial Test Success
+Reach 3 area
+<<<<<<<<<<<<<<<<<<<<<<<while front>>>>>>>>>>>>>>>>>>>>>>>>>
+<send>f
+<recv>T
+<send>T
+receiveNewest
+<recv>1894.2908 1443.2620 -1.574
+robo_position(in visual coord):-2.206738 2.394291(m)
+robot_toward: -0.003204 
+6:a[<-1.456564 5.958547 -0.019260>]
+updatea[<-0.314082 5.759907 0.018930>]
+updatea[<-1.760483 4.342038 0.045213>]
+updatea[<-2.151732 6.002492 -0.020001>]
+updatea[<-2.737637 5.897458 -0.022922>]
+updatea[<-1.523031 4.707131 0.054701>]
+updateground:{[{1}1<-1.456564 5.958547 -0.019260>(m)][{2}1<-0.314082 5.759907 0.018930>(m)][{3}1<-1.760483 4.342038 0.045213>(m)][{4}2<-2.151732 6.002492 -0.020001>(m)][{5}1<-2.737637 5.897458 -0.022922>(m)][{6}2<-1.523031 4.707131 0.054701>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1894.3381 1443.3347 -1.574
+robo_position(in visual coord):-2.206665 2.394338(m)
+robot_toward: -0.003204 
+6:a[<-1.457342 5.939363 -0.015586>]
+updatea[<-0.312987 5.759674 0.018518>]
+updatea[<-1.763282 4.307553 0.056593>]
+updatea[<-2.150400 6.041640 -0.028193>]
+updatea[<-2.726833 5.861321 -0.015713>]
+updatea[<-1.520123 4.715207 0.052310>]
+updateground:{[{1}1<-1.457342 5.939363 -0.015586>(m)][{2}1<-0.312987 5.759674 0.018518>(m)][{3}1<-1.763282 4.307553 0.056593>(m)][{4}2<-2.150400 6.041640 -0.028193>(m)][{5}1<-2.726833 5.861321 -0.015713>(m)][{6}2<-1.520123 4.715207 0.052310>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1894.4224 1443.2319 -1.574
+robo_position(in visual coord):-2.206768 2.394422(m)
+robot_toward: -0.003204 
+6:a[<-1.467090 5.886653 -0.002700>]
+updatea[<-0.320977 5.745121 0.023605>]
+updatea[<-1.759926 4.342480 0.045676>]
+updatea[<-2.151688 6.042563 -0.026955>]
+updatea[<-2.729216 5.862391 -0.014264>]
+updatea[<-1.523809 4.699712 0.057808>]
+updateground:{[{1}1<-1.467090 5.886653 -0.002700>(m)][{2}1<-0.320977 5.745121 0.023605>(m)][{3}1<-1.759926 4.342480 0.045676>(m)][{4}2<-2.151688 6.042563 -0.026955>(m)][{5}1<-2.729216 5.862391 -0.014264>(m)][{6}2<-1.523809 4.699712 0.057808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1894.4486 1443.2775 -1.574
+robo_position(in visual coord):-2.206723 2.394449(m)
+robot_toward: -0.003204 
+ground:{[{1}1<-1.467090 5.886653 -0.002700>(m)][{2}1<-0.320977 5.745121 0.023605>(m)][{3}1<-1.759926 4.342480 0.045676>(m)][{4}2<-2.151688 6.042563 -0.026955>(m)][{5}1<-2.729216 5.862391 -0.014264>(m)][{6}2<-1.523809 4.699712 0.057808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:5
+receiveNewest
+<recv>1894.4950 1443.2410 -1.574
+robo_position(in visual coord):-2.206759 2.394495(m)
+robot_toward: -0.003204 
+ground:{[{1}1<-1.467090 5.886653 -0.002700>(m)][{2}1<-0.320977 5.745121 0.023605>(m)][{3}1<-1.759926 4.342480 0.045676>(m)][{4}2<-2.151688 6.042563 -0.026955>(m)][{5}1<-2.729216 5.862391 -0.014264>(m)][{6}2<-1.523809 4.699712 0.057808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+MOVE_2_BALL
+Send UnderPan: 3842.479980 1890.073975
+Send UpperPan: p
+<send>x+3842y+1890%
+<send>p
+receiveNewest
+<recv>1946.7018 1453.5752 -1.555
+robo_position(in visual coord):-2.196425 2.446702(m)
+robot_toward: 0.015796 
+ground:{[{1}1<-1.467090 5.886653 -0.002700>(m)][{2}1<-0.320977 5.745121 0.023605>(m)][{3}1<-1.759926 4.342480 0.045676>(m)][{4}2<-2.151688 6.042563 -0.026955>(m)][{5}1<-2.729216 5.862391 -0.014264>(m)][{6}2<-1.523809 4.699712 0.057808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>2109.2991 1504.0625 -1.545
+robo_position(in visual coord):-2.145937 2.609299(m)
+robot_toward: 0.025796 
+ground:{[{1}1<-1.467090 5.886653 -0.002700>(m)][{2}1<-0.320977 5.745121 0.023605>(m)][{3}1<-1.759926 4.342480 0.045676>(m)][{4}2<-2.151688 6.042563 -0.026955>(m)][{5}1<-2.729216 5.862391 -0.014264>(m)][{6}2<-1.523809 4.699712 0.057808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>2397.6418 1594.0463 -1.518
+robo_position(in visual coord):-2.055954 2.897642(m)
+robot_toward: 0.052796 
+ground:{[{1}1<-1.467090 5.886653 -0.002700>(m)][{2}1<-0.320977 5.745121 0.023605>(m)][{3}1<-1.759926 4.342480 0.045676>(m)][{4}2<-2.151688 6.042563 -0.026955>(m)][{5}1<-2.729216 5.862391 -0.014264>(m)][{6}2<-1.523809 4.699712 0.057808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>2770.8403 1714.4115 -1.511
+robo_position(in visual coord):-1.935588 3.270840(m)
+robot_toward: 0.059796 
+ground:{[{1}1<-1.467090 5.886653 -0.002700>(m)][{2}1<-0.320977 5.745121 0.023605>(m)][{3}1<-1.759926 4.342480 0.045676>(m)][{4}2<-2.151688 6.042563 -0.026955>(m)][{5}1<-2.729216 5.862391 -0.014264>(m)][{6}2<-1.523809 4.699712 0.057808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3116.4771 1844.7640 -1.687
+robo_position(in visual coord):-1.805236 3.616477(m)
+robot_toward: -0.116204 
+ground:{[{1}1<-1.467090 5.886653 -0.002700>(m)][{2}1<-0.320977 5.745121 0.023605>(m)][{3}1<-1.759926 4.342480 0.045676>(m)][{4}2<-2.151688 6.042563 -0.026955>(m)][{5}1<-2.729216 5.862391 -0.014264>(m)][{6}2<-1.523809 4.699712 0.057808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3322.8899 1885.7018 -1.617
+robo_position(in visual coord):-1.764298 3.822890(m)
+robot_toward: -0.046204 
+ground:{[{1}1<-1.467090 5.886653 -0.002700>(m)][{2}1<-0.320977 5.745121 0.023605>(m)][{3}1<-1.759926 4.342480 0.045676>(m)][{4}2<-2.151688 6.042563 -0.026955>(m)][{5}1<-2.729216 5.862391 -0.014264>(m)][{6}2<-1.523809 4.699712 0.057808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3401.1182 1890.1499 -1.535
+robo_position(in visual coord):-1.759850 3.901118(m)
+robot_toward: 0.035796 
+ground:{[{1}1<-1.467090 5.886653 -0.002700>(m)][{2}1<-0.320977 5.745121 0.023605>(m)][{3}1<-1.759926 4.342480 0.045676>(m)][{4}2<-2.151688 6.042563 -0.026955>(m)][{5}1<-2.729216 5.862391 -0.014264>(m)][{6}2<-1.523809 4.699712 0.057808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+<recv>D
+<send>D
+receiveNewest
+<recv>3415.8022 1889.0596 -1.533
+robo_position(in visual coord):-1.760940 3.915802(m)
+robot_toward: 0.037796 
+Warning: Could not estimate affine matrix
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>3433.2368 1889.6898 -1.532
+robo_position(in visual coord):-1.760310 3.933237(m)
+robot_toward: 0.038796 
+5:a[<-2.147558 5.977685 0.219721>]
+updatea[<-0.673783 5.903989 0.238604>]
+updatea[<-1.464806 5.831391 0.231978>]
+updatea[<-2.679086 5.890141 0.174244>]
+updatea[<-1.514653 4.666989 0.185476>]
+updateground:{[{7}2<-2.147558 5.977685 0.219721>(m)][{8}2<-0.673783 5.903989 0.238604>(m)][{9}1<-1.464806 5.831391 0.231978>(m)][{10}1<-2.679086 5.890141 0.174244>(m)][{11}2<-1.514653 4.666989 0.185476>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>3450.8420 1889.3118 -1.531
+robo_position(in visual coord):-1.760688 3.950842(m)
+robot_toward: 0.039796 
+4:a[<-2.129718 5.970825 0.193903>]
+updatea[<-0.659434 5.882985 0.188071>]
+updatea[<-1.449063 5.830382 0.194276>]
+updatea[<-1.513374 4.669421 0.178903>]
+updateground:{[{7}2<-2.129718 5.970825 0.193903>(m)][{8}2<-0.659434 5.882985 0.188071>(m)][{9}1<-1.449063 5.830382 0.194276>(m)][{11}2<-1.513374 4.669421 0.178903>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>3465.7937 1888.2668 -1.529
+robo_position(in visual coord):-1.761733 3.965794(m)
+robot_toward: 0.041796 
+ground:{[{7}2<-2.129718 5.970825 0.193903>(m)][{8}2<-0.659434 5.882985 0.188071>(m)][{9}1<-1.449063 5.830382 0.194276>(m)][{11}2<-1.513374 4.669421 0.178903>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:3
+receiveNewest
+<recv>3478.1453 1888.9749 -1.529
+robo_position(in visual coord):-1.761025 3.978145(m)
+robot_toward: 0.041796 
+ground:{[{7}2<-2.129718 5.970825 0.193903>(m)][{8}2<-0.659434 5.882985 0.188071>(m)][{9}1<-1.449063 5.830382 0.194276>(m)][{11}2<-1.513374 4.669421 0.178903>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+MOVE_2_BALL
+Send UnderPan: 4169.421387 2136.626221
+Send UpperPan: r
+<send>x+4169y+2136%
+<send>r
+receiveNewest
+<recv>3529.2231 1911.3035 -1.504
+robo_position(in visual coord):-1.738697 4.029223(m)
+robot_toward: 0.066796 
+ground:{[{7}2<-2.129718 5.970825 0.193903>(m)][{8}2<-0.659434 5.882985 0.188071>(m)][{9}1<-1.449063 5.830382 0.194276>(m)][{11}2<-1.513374 4.669421 0.178903>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3611.3108 1981.6163 -1.501
+robo_position(in visual coord):-1.668384 4.111310(m)
+robot_toward: 0.069796 
+ground:{[{7}2<-2.129718 5.970825 0.193903>(m)][{8}2<-0.659434 5.882985 0.188071>(m)][{9}1<-1.449063 5.830382 0.194276>(m)][{11}2<-1.513374 4.669421 0.178903>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3673.8118 2043.7594 -1.527
+robo_position(in visual coord):-1.606241 4.173811(m)
+robot_toward: 0.043796 
+ground:{[{7}2<-2.129718 5.970825 0.193903>(m)][{8}2<-0.659434 5.882985 0.188071>(m)][{9}1<-1.449063 5.830382 0.194276>(m)][{11}2<-1.513374 4.669421 0.178903>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3709.0259 2094.7549 -1.556
+robo_position(in visual coord):-1.555245 4.209026(m)
+robot_toward: 0.014796 
+ground:{[{7}2<-2.129718 5.970825 0.193903>(m)][{8}2<-0.659434 5.882985 0.188071>(m)][{9}1<-1.449063 5.830382 0.194276>(m)][{11}2<-1.513374 4.669421 0.178903>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3730.7258 2124.8643 -1.590
+robo_position(in visual coord):-1.525136 4.230726(m)
+robot_toward: -0.019204 
+ground:{[{7}2<-2.129718 5.970825 0.193903>(m)][{8}2<-0.659434 5.882985 0.188071>(m)][{9}1<-1.449063 5.830382 0.194276>(m)][{11}2<-1.513374 4.669421 0.178903>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+<recv>D!D
+<send>D
+<recv>Q
+<send>Q
+receiveNewest
+<recv>3738.8818 2132.0376 -1.596
+robo_position(in visual coord):-1.517962 4.238882(m)
+robot_toward: -0.025204 
+ground:{[{7}2<-2.129718 5.970825 0.193903>(m)][{8}2<-0.659434 5.882985 0.188071>(m)][{9}1<-1.449063 5.830382 0.194276>(m)][{11}2<-1.513374 4.669421 0.178903>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+MOVE_TO_OBSERVE_BUCKET
+<send>f
+<recv>T
+<send>T
+receiveNewest
+<recv>1908.6244 1445.8400 -1.568
+robo_position(in visual coord):-2.204160 2.408624(m)
+robot_toward: 0.002796 
+Warning: Could not estimate affine matrix
+8:a[<-0.343313 -0.301457 0.607661>]
+a[<-2.071915 -0.026797 0.454595>]
+a[<-2.109065 0.028190 0.636144>]
+a[<-0.459964 -0.152759 0.216328>]
+a[<-0.047425 -4.979392 0.024885>]
+a[<-1.357266 -0.011371 0.258835>]
+a[<-0.503033 -0.109484 0.408444>]
+a[<-2.111239 0.010594 0.277119>]
+0:ground:{}
+bucket[0]:{[{22}0<-0.459964 -0.152759 0.216328>(m)][{25}0<-0.503033 -0.109484 0.408444>(m)]}
+bucket[1]:{[{24}0<-1.357266 -0.011371 0.258835>(m)]}
+bucket[2]:{[{20}0<-2.071915 -0.026797 0.454595>(m)][{21}2<-2.109065 0.028190 0.636144>(m)][{26}0<-2.111239 0.010594 0.277119>(m)]}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BUCKET
+receiveNewest
+<recv>1908.4989 1445.6859 -1.556
+robo_position(in visual coord):-2.204314 2.408499(m)
+robot_toward: 0.014796 
+7:a[<-0.427708 -0.188415 0.591537>]
+a[<-2.071410 -0.011646 0.450281>]
+a[<-2.110206 -0.026755 0.637435>]
+a[<-0.527507 -0.060405 0.218003>]
+a[<-1.341760 -0.052275 0.249587>]
+a[<-0.550880 -0.045613 0.400925>]
+a[<-2.110957 0.073335 0.276615>]
+4:a[<-1.991329 0.012752 0.565647>]
+a[<-1.992296 0.004534 0.203947>]
+a[<-1.954242 -0.018564 0.382057>]
+a[<-3.548052 0.084345 0.269319>]
+ground:{}
+bucket[0]:{[{22}0<-0.527507 -0.060405 0.218003>(m)][{25}0<-0.550880 -0.045613 0.400925>(m)]}
+bucket[1]:{[{24}0<-1.341760 -0.052275 0.249587>(m)]}
+bucket[2]:{[{20}0<-2.071410 -0.011646 0.450281>(m)][{21}2<-2.110206 -0.026755 0.637435>(m)][{26}0<-2.110957 0.073335 0.276615>(m)]}
+bucket[3]:{}
+bucket[4]:{[{18}2<-3.548052 0.084345 0.269319>(m)]}
+OBSERVE_BUCKET
+receiveNewest
+<recv>1908.4402 1445.6243 -1.548
+robo_position(in visual coord):-2.204376 2.408440(m)
+robot_toward: 0.022796 
+7:a[<-0.398107 -0.229500 0.589594>]
+a[<-2.070331 -0.005257 0.447163>]
+a[<-2.109787 0.050905 0.626075>]
+a[<-0.475512 -0.131121 0.207240>]
+a[<-1.320680 -0.110589 0.241887>]
+a[<-0.617242 0.042464 0.397615>]
+a[<-2.110173 0.018483 0.269843>]
+4:a[<-1.993638 0.014891 0.561914>]
+a[<-1.996953 0.041065 0.204643>]
+a[<-1.960021 0.013627 0.379174>]
+a[<-3.540983 0.092860 0.265901>]
+ground:{}
+bucket[0]:{[{22}0<-0.475512 -0.131121 0.207240>(m)][{25}0<-0.617242 0.042464 0.397615>(m)]}
+bucket[1]:{[{24}0<-1.320680 -0.110589 0.241887>(m)]}
+bucket[2]:{[{20}0<-2.070331 -0.005257 0.447163>(m)][{21}2<-2.109787 0.050905 0.626075>(m)][{26}0<-2.110173 0.018483 0.269843>(m)]}
+bucket[3]:{}
+bucket[4]:{[{18}2<-3.540983 0.092860 0.265901>(m)]}
+OBSERVE_BUCKET
+receiveNewest
+<recv>1908.5568 1446.0146 -1.550
+robo_position(in visual coord):-2.203985 2.408557(m)
+robot_toward: 0.020796 
+ground:{}
+bucket[0]:{[{22}0<-0.475512 -0.131121 0.207240>(m)][{25}0<-0.617242 0.042464 0.397615>(m)]}
+bucket[1]:{[{24}0<-1.320680 -0.110589 0.241887>(m)]}
+bucket[2]:{[{20}0<-2.070331 -0.005257 0.447163>(m)][{21}2<-2.109787 0.050905 0.626075>(m)][{26}0<-2.110173 0.018483 0.269843>(m)]}
+bucket[3]:{}
+bucket[4]:{[{18}2<-3.540983 0.092860 0.265901>(m)]}
+DECISION
+1+1+0+1+0+0+1+1+2+0+0+0+2+0+0+0+0+0+0+0+1+1.2+1.33+1.666
+DECISION RESULT: 0
+receiveNewest
+<recv>1888.4292 1456.4650 -1.566
+robo_position(in visual coord):-2.193535 2.388429(m)
+robot_toward: 0.004796 
+ground:{}
+bucket[0]:{[{22}0<-0.475512 -0.131121 0.207240>(m)][{25}0<-0.617242 0.042464 0.397615>(m)]}
+bucket[1]:{[{24}0<-1.320680 -0.110589 0.241887>(m)]}
+bucket[2]:{[{26}0<-2.110173 0.018483 0.269843>(m)][{20}0<-2.070331 -0.005257 0.447163>(m)][{21}2<-2.109787 0.050905 0.626075>(m)]}
+bucket[3]:{}
+bucket[4]:{[{18}2<-3.540983 0.092860 0.265901>(m)]}
+MOVE_2_BUCKET
+Send UnderPan: -375.000000 3150.000000
+<send>x-0375y+3150%
+<recv>W
+<send>W
+receiveNewest
+<recv>52.6390 3144.2952 -1.572
+robo_position(in visual coord):-0.505705 0.552639(m)
+robot_toward: -0.001204 
+ground:{}
+bucket[0]:{[{22}0<-0.475512 -0.131121 0.207240>(m)][{25}0<-0.617242 0.042464 0.397615>(m)]}
+bucket[1]:{[{24}0<-1.320680 -0.110589 0.241887>(m)]}
+bucket[2]:{[{26}0<-2.110173 0.018483 0.269843>(m)][{20}0<-2.070331 -0.005257 0.447163>(m)][{21}2<-2.109787 0.050905 0.626075>(m)]}
+bucket[3]:{}
+bucket[4]:{[{18}2<-3.540983 0.092860 0.265901>(m)]}
+<send>f
+<recv>T
+<send>T
+receiveNewest
+<recv>1901.7405 1444.5688 -1.527
+robo_position(in visual coord):-2.205431 2.401741(m)
+robot_toward: 0.043796 
+Warning: Could not estimate affine matrix
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1901.5861 1439.8920 -1.527
+robo_position(in visual coord):-2.210108 2.401586(m)
+robot_toward: 0.043796 
+Warning: Could not estimate affine matrix
+1:a[<-3.834702 5.825230 -0.022857>]
+updateground:{[{31}1<-3.834702 5.825230 -0.022857>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1901.9357 1440.0789 -1.532
+robo_position(in visual coord):-2.209921 2.401936(m)
+robot_toward: 0.038796 
+1:a[<-3.818174 5.848601 -0.032646>]
+updateground:{[{31}1<-3.818174 5.848601 -0.032646>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1903.0698 1439.9197 -1.557
+robo_position(in visual coord):-2.210080 2.403070(m)
+robot_toward: 0.013796 
+ground:{[{31}1<-3.818174 5.848601 -0.032646>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+receiveNewest
+<recv>1903.3716 1440.2465 -1.568
+robo_position(in visual coord):-2.209754 2.403372(m)
+robot_toward: 0.002796 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1897.3551 1442.8436 -1.579
+robo_position(in visual coord):-2.207156 2.397355(m)
+robot_toward: -0.008204 
+1:a[<-2.721464 5.967152 -0.022602>]
+updateground:{[{34}1<-2.721464 5.967152 -0.022602>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1896.9753 1442.5114 -1.580
+robo_position(in visual coord):-2.207489 2.396975(m)
+robot_toward: -0.009204 
+1:a[<-2.735775 5.969963 -0.019189>]
+updateground:{[{34}1<-2.735775 5.969963 -0.019189>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1897.0688 1442.6134 -1.581
+robo_position(in visual coord):-2.207387 2.397069(m)
+robot_toward: -0.010204 
+ground:{[{34}1<-2.735775 5.969963 -0.019189>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+<send>g
+<recv>T
+<send>T
+receiveNewest
+<recv>1901.0964 1444.1934 -1.088
+robo_position(in visual coord):-2.205807 2.401096(m)
+robot_toward: 0.482796 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1884.2327 1454.6012 -1.064
+robo_position(in visual coord):-2.195399 2.384233(m)
+robot_toward: 0.506796 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1877.9948 1457.8402 -1.065
+robo_position(in visual coord):-2.192160 2.377995(m)
+robot_toward: 0.505796 
+3:a[<-2.200504 5.874498 0.048457>]
+updatea[<-2.736711 5.814513 0.014257>]
+updatea[<-3.990718 4.059853 0.046737>]
+updateground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1878.2251 1457.5709 -1.065
+robo_position(in visual coord):-2.192429 2.378225(m)
+robot_toward: 0.505796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:2
+receiveNewest
+<recv>1878.3634 1457.6544 -1.065
+robo_position(in visual coord):-2.192346 2.378363(m)
+robot_toward: 0.505796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+MOVE_2_BALL
+Send UnderPan: 3559.853027 -340.717773
+Send UpperPan: r
+<send>x+3559y-0340%
+<send>r
+<send>e
+receiveNewest
+<recv>1928.6576 1422.3147 -1.035
+robo_position(in visual coord):-2.227685 2.428658(m)
+robot_toward: 0.535796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>2089.0293 1322.3544 -0.993
+robo_position(in visual coord):-2.327646 2.589029(m)
+robot_toward: 0.577796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>2360.5044 1149.6539 -0.895
+robo_position(in visual coord):-2.500346 2.860504(m)
+robot_toward: 0.675796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>2707.3242 928.6055 -0.714
+robo_position(in visual coord):-2.721395 3.207324(m)
+robot_toward: 0.856796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3050.6323 704.3494 -0.495
+robo_position(in visual coord):-2.945651 3.550632(m)
+robot_toward: 1.075796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3241.4248 569.0120 -0.286
+robo_position(in visual coord):-3.080988 3.741425(m)
+robot_toward: 1.284796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3371.5574 497.6553 -0.181
+robo_position(in visual coord):-3.152345 3.871557(m)
+robot_toward: 1.389796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3460.2263 437.8567 -0.111
+robo_position(in visual coord):-3.212143 3.960226(m)
+robot_toward: 1.459796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3540.5525 370.9557 -0.044
+robo_position(in visual coord):-3.279044 4.040553(m)
+robot_toward: 1.526796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3582.1733 333.6467 -0.001
+robo_position(in visual coord):-3.316353 4.082173(m)
+robot_toward: 1.569796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3594.2856 323.3792 0.013
+robo_position(in visual coord):-3.326621 4.094285(m)
+robot_toward: 1.583796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+<recv>D!D
+<send>D
+<recv>Q
+<send>Q
+receiveNewest
+<recv>3610.3586 -79.9482 0.002
+robo_position(in visual coord):-3.729948 4.110358(m)
+robot_toward: 1.572796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+BACK_2_SAFE
+<send>o
+receiveNewest
+<recv>3610.2798 -40.6396 -0.002
+robo_position(in visual coord):-3.690640 4.110280(m)
+robot_toward: 1.568796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3608.8354 36.5658 0.001
+robo_position(in visual coord):-3.613434 4.108835(m)
+robot_toward: 1.571796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3608.4282 118.3660 0.003
+robo_position(in visual coord):-3.531634 4.108428(m)
+robot_toward: 1.573796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3607.0759 197.3787 0.004
+robo_position(in visual coord):-3.452621 4.107076(m)
+robot_toward: 1.574796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3606.3193 276.0951 0.004
+robo_position(in visual coord):-3.373905 4.106319(m)
+robot_toward: 1.574796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3607.0076 355.0269 0.005
+robo_position(in visual coord):-3.294973 4.107008(m)
+robot_toward: 1.575796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3607.3025 399.9944 0.001
+robo_position(in visual coord):-3.250006 4.107303(m)
+robot_toward: 1.571796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3608.1848 408.4977 -0.002
+robo_position(in visual coord):-3.241502 4.108184(m)
+robot_toward: 1.568796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3608.3477 410.9453 -0.003
+robo_position(in visual coord):-3.239055 4.108348(m)
+robot_toward: 1.567796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+<recv>T
+<send>T
+receiveNewest
+<recv>3608.3640 412.0899 -0.003
+robo_position(in visual coord):-3.237910 4.108364(m)
+robot_toward: 1.567796 
+ground:{[{38}2<-2.200504 5.874498 0.048457>(m)][{39}1<-2.736711 5.814513 0.014257>(m)][{40}2<-3.990718 4.059853 0.046737>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+MOVE_TO_OBSERVE_BUCKET
+<send>f
+<recv>T
+<send>T
+receiveNewest
+<recv>1907.8711 1447.6415 -1.581
+robo_position(in visual coord):-2.202358 2.407871(m)
+robot_toward: -0.010204 
+3:a[<-0.386467 -0.024636 0.139839>]
+a[<-0.023338 0.025102 0.065485>]
+a[<-0.443134 0.247571 -0.015229>]
+4:a[<-2.024060 -0.037482 0.594493>]
+a[<-2.026048 -0.094492 0.212253>]
+a[<-1.990625 -0.028645 0.403401>]
+a[<-3.587405 0.124830 0.291904>]
+ground:{}
+bucket[0]:{[{21}2<-0.386467 -0.024636 0.139839>(m)]}
+bucket[1]:{}
+bucket[2]:{[{14}2<-2.024060 -0.037482 0.594493>(m)][{15}0<-2.026048 -0.094492 0.212253>(m)][{16}0<-1.990625 -0.028645 0.403401>(m)]}
+bucket[3]:{}
+bucket[4]:{[{18}2<-3.587405 0.124830 0.291904>(m)]}
+OBSERVE_BUCKET
+receiveNewest
+<recv>1907.7992 1447.5310 -1.581
+robo_position(in visual coord):-2.202469 2.407799(m)
+robot_toward: -0.010204 
+4:a[<-2.093432 0.002265 0.454615>]
+a[<-0.174523 -4.679311 0.041500>]
+a[<-0.522588 -0.086577 0.404758>]
+a[<-2.131830 0.056131 0.278785>]
+7:a[<-2.016149 -0.022589 0.579093>]
+a[<-2.016780 -0.054863 0.204467>]
+a[<-1.984047 0.026109 0.391874>]
+a[<-3.572111 0.119769 0.277672>]
+a[<-7.424925 -3.697176 0.069569>]
+a[<-2.802941 0.018141 0.238451>]
+a[<-7.491565 -3.250390 0.064032>]
+ground:{}
+bucket[0]:{[{46}2<-0.522588 -0.086577 0.404758>(m)]}
+bucket[1]:{}
+bucket[2]:{[{44}0<-2.093432 0.002265 0.454615>(m)][{47}0<-2.131830 0.056131 0.278785>(m)][{14}2<-2.016149 -0.022589 0.579093>(m)]}
+bucket[3]:{[{42}2<-2.802941 0.018141 0.238451>(m)]}
+bucket[4]:{[{18}2<-3.572111 0.119769 0.277672>(m)]}
+OBSERVE_BUCKET
+receiveNewest
+<recv>1907.8401 1447.5507 -1.581
+robo_position(in visual coord):-2.202449 2.407840(m)
+robot_toward: -0.010204 
+7:a[<-2.090632 0.014744 0.457303>]
+a[<-0.056195 -5.068506 0.028669>]
+a[<-0.478085 -0.145721 0.408627>]
+a[<-2.129771 0.034445 0.279793>]
+a[<-2.130782 0.022919 0.641156>]
+a[<-1.347482 -0.080059 0.252670>]
+a[<-0.541799 -0.087154 0.223614>]
+7:a[<-2.014833 0.033011 0.571530>]
+a[<-2.013275 -0.037875 0.203180>]
+a[<-1.980912 0.041175 0.389200>]
+a[<-3.576939 0.103626 0.274461>]
+a[<-7.751860 -4.047307 0.053544>]
+a[<-2.789712 0.056831 0.242836>]
+a[<-7.434753 -3.193003 0.072607>]
+ground:{}
+bucket[0]:{[{46}2<-0.478085 -0.145721 0.408627>(m)][{50}0<-0.541799 -0.087154 0.223614>(m)]}
+bucket[1]:{[{49}0<-1.347482 -0.080059 0.252670>(m)]}
+bucket[2]:{[{44}0<-2.090632 0.014744 0.457303>(m)][{47}0<-2.129771 0.034445 0.279793>(m)][{48}2<-2.130782 0.022919 0.641156>(m)]}
+bucket[3]:{[{42}2<-2.789712 0.056831 0.242836>(m)]}
+bucket[4]:{[{18}2<-3.576939 0.103626 0.274461>(m)]}
+OBSERVE_BUCKET
+receiveNewest
+<recv>1907.8936 1447.2811 -1.581
+robo_position(in visual coord):-2.202719 2.407894(m)
+robot_toward: -0.010204 
+ground:{}
+bucket[0]:{[{46}2<-0.478085 -0.145721 0.408627>(m)][{50}0<-0.541799 -0.087154 0.223614>(m)]}
+bucket[1]:{[{49}0<-1.347482 -0.080059 0.252670>(m)]}
+bucket[2]:{[{44}0<-2.090632 0.014744 0.457303>(m)][{47}0<-2.129771 0.034445 0.279793>(m)][{48}2<-2.130782 0.022919 0.641156>(m)]}
+bucket[3]:{[{42}2<-2.789712 0.056831 0.242836>(m)]}
+bucket[4]:{[{18}2<-3.576939 0.103626 0.274461>(m)]}
+DECISION
+1+2+0+1+0+0+1+1+2+2+0+0+2+0+0+0+0+0+0+0+1+1.2+1.33+1.666
+DECISION RESULT: 0
+receiveNewest
+<recv>1907.8569 1447.0786 -1.577
+robo_position(in visual coord):-2.202921 2.407857(m)
+robot_toward: -0.006204 
+ground:{}
+bucket[0]:{[{50}0<-0.541799 -0.087154 0.223614>(m)][{46}2<-0.478085 -0.145721 0.408627>(m)]}
+bucket[1]:{[{49}0<-1.347482 -0.080059 0.252670>(m)]}
+bucket[2]:{[{47}0<-2.129771 0.034445 0.279793>(m)][{44}0<-2.090632 0.014744 0.457303>(m)][{48}2<-2.130782 0.022919 0.641156>(m)]}
+bucket[3]:{[{42}2<-2.789712 0.056831 0.242836>(m)]}
+bucket[4]:{[{18}2<-3.576939 0.103626 0.274461>(m)]}
+MOVE_2_BUCKET
+Send UnderPan: -375.000000 3150.000000
+<send>x-0375y+3150%
+<recv>W
+<send>W
+receiveNewest
+<recv>44.5521 3142.8242 -1.575
+robo_position(in visual coord):-0.507176 0.544552(m)
+robot_toward: -0.004204 
+ground:{}
+bucket[0]:{[{50}0<-0.541799 -0.087154 0.223614>(m)][{46}2<-0.478085 -0.145721 0.408627>(m)]}
+bucket[1]:{[{49}0<-1.347482 -0.080059 0.252670>(m)]}
+bucket[2]:{[{47}0<-2.129771 0.034445 0.279793>(m)][{44}0<-2.090632 0.014744 0.457303>(m)][{48}2<-2.130782 0.022919 0.641156>(m)]}
+bucket[3]:{[{42}2<-2.789712 0.056831 0.242836>(m)]}
+bucket[4]:{[{18}2<-3.576939 0.103626 0.274461>(m)]}
+<send>f
+<recv>T
+<send>T
+receiveNewest
+<recv>1901.6669 1440.5596 -1.535
+robo_position(in visual coord):-2.209440 2.401667(m)
+robot_toward: 0.035796 
+Warning: Could not estimate affine matrix
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1901.7498 1440.0579 -1.528
+robo_position(in visual coord):-2.209942 2.401750(m)
+robot_toward: 0.042796 
+1:a[<-3.819012 5.798605 -0.035620>]
+updateground:{[{51}1<-3.819012 5.798605 -0.035620>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1902.6521 1440.6260 -1.552
+robo_position(in visual coord):-2.209374 2.402652(m)
+robot_toward: 0.018796 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1902.8627 1441.1965 -1.562
+robo_position(in visual coord):-2.208803 2.402863(m)
+robot_toward: 0.008796 
+ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+receiveNewest
+<recv>1908.2716 1448.8811 -1.566
+robo_position(in visual coord):-2.201119 2.408272(m)
+robot_toward: 0.004796 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1910.0973 1448.7233 -1.567
+robo_position(in visual coord):-2.201277 2.410097(m)
+robot_toward: 0.003796 
+2:a[<-2.729113 5.914505 -0.013382>]
+updatea[<-1.448007 5.907398 -0.000727>]
+updateground:{[{58}1<-2.729113 5.914505 -0.013382>(m)][{59}1<-1.448007 5.907398 -0.000727>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1909.9647 1448.6576 -1.566
+robo_position(in visual coord):-2.201342 2.409965(m)
+robot_toward: 0.004796 
+2:a[<-2.733157 5.913494 -0.013579>]
+updatea[<-1.451450 5.907481 -0.001206>]
+updateground:{[{58}1<-2.733157 5.913494 -0.013579>(m)][{59}1<-1.451450 5.907481 -0.001206>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1910.1228 1448.7439 -1.567
+robo_position(in visual coord):-2.201256 2.410123(m)
+robot_toward: 0.003796 
+ground:{[{58}1<-2.733157 5.913494 -0.013579>(m)][{59}1<-1.451450 5.907481 -0.001206>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+<send>g
+<recv>T
+<send>T
+receiveNewest
+<recv>1905.2970 1445.1775 -1.068
+robo_position(in visual coord):-2.204823 2.405297(m)
+robot_toward: 0.502796 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1917.6663 1440.7876 -1.057
+robo_position(in visual coord):-2.209212 2.417666(m)
+robot_toward: 0.513796 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1920.1803 1439.4113 -1.057
+robo_position(in visual coord):-2.210589 2.420180(m)
+robot_toward: 0.513796 
+2:a[<-2.215941 5.941545 0.035131>]
+updatea[<-2.739401 5.848394 0.006582>]
+updateground:{[{62}2<-2.215941 5.941545 0.035131>(m)][{63}1<-2.739401 5.848394 0.006582>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1919.8966 1439.6791 -1.057
+robo_position(in visual coord):-2.210321 2.419897(m)
+robot_toward: 0.513796 
+ground:{[{62}2<-2.215941 5.941545 0.035131>(m)][{63}1<-2.739401 5.848394 0.006582>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:0
+receiveNewest
+<recv>1919.9785 1439.5193 -1.057
+robo_position(in visual coord):-2.210481 2.419979(m)
+robot_toward: 0.513796 
+ground:{[{62}2<-2.215941 5.941545 0.035131>(m)][{63}1<-2.739401 5.848394 0.006582>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+MOVE_2_BALL
+Send UnderPan: 5441.544434 1434.059326
+Send UpperPan: r
+<send>x+5441y+1434%
+<send>r
+receiveNewest
+<recv>1969.7893 1429.9315 -1.026
+robo_position(in visual coord):-2.220068 2.469789(m)
+robot_toward: 0.544796 
+ground:{[{62}2<-2.215941 5.941545 0.035131>(m)][{63}1<-2.739401 5.848394 0.006582>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>2132.9636 1423.3104 -0.984
+robo_position(in visual coord):-2.226689 2.632964(m)
+robot_toward: 0.586796 
+ground:{[{62}2<-2.215941 5.941545 0.035131>(m)][{63}1<-2.739401 5.848394 0.006582>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>2418.5879 1412.2623 -0.968
+robo_position(in visual coord):-2.237738 2.918588(m)
+robot_toward: 0.602796 
+ground:{[{62}2<-2.215941 5.941545 0.035131>(m)][{63}1<-2.739401 5.848394 0.006582>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>2799.8970 1427.3081 -1.066
+robo_position(in visual coord):-2.222692 3.299897(m)
+robot_toward: 0.504796 
+ground:{[{62}2<-2.215941 5.941545 0.035131>(m)][{63}1<-2.739401 5.848394 0.006582>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3252.9819 1444.6614 -1.170
+robo_position(in visual coord):-2.205339 3.752982(m)
+robot_toward: 0.400796 
+ground:{[{62}2<-2.215941 5.941545 0.035131>(m)][{63}1<-2.739401 5.848394 0.006582>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3700.6987 1461.8829 -1.267
+robo_position(in visual coord):-2.188117 4.200699(m)
+robot_toward: 0.303796 
+ground:{[{62}2<-2.215941 5.941545 0.035131>(m)][{63}1<-2.739401 5.848394 0.006582>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>4055.1667 1481.2030 -1.478
+robo_position(in visual coord):-2.168797 4.555167(m)
+robot_toward: 0.092796 
+ground:{[{62}2<-2.215941 5.941545 0.035131>(m)][{63}1<-2.739401 5.848394 0.006582>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>4240.8076 1465.7941 -1.547
+robo_position(in visual coord):-2.184206 4.740808(m)
+robot_toward: 0.023796 
+ground:{[{62}2<-2.215941 5.941545 0.035131>(m)][{63}1<-2.739401 5.848394 0.006582>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>4329.7544 1458.0226 -1.504
+robo_position(in visual coord):-2.191978 4.829754(m)
+robot_toward: 0.066796 
+ground:{[{62}2<-2.215941 5.941545 0.035131>(m)][{63}1<-2.739401 5.848394 0.006582>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>4394.3154 1456.1742 -1.490
+robo_position(in visual coord):-2.193826 4.894315(m)
+robot_toward: 0.080796 
+ground:{[{62}2<-2.215941 5.941545 0.035131>(m)][{63}1<-2.739401 5.848394 0.006582>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>4465.5303 1453.0033 -1.499
+robo_position(in visual coord):-2.196997 4.965530(m)
+robot_toward: 0.071796 
+ground:{[{62}2<-2.215941 5.941545 0.035131>(m)][{63}1<-2.739401 5.848394 0.006582>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>4535.8926 1447.9324 -1.522
+robo_position(in visual coord):-2.202068 5.035892(m)
+robot_toward: 0.048796 
+ground:{[{62}2<-2.215941 5.941545 0.035131>(m)][{63}1<-2.739401 5.848394 0.006582>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>4611.0527 1443.5038 -1.549
+robo_position(in visual coord):-2.206496 5.111053(m)
+robot_toward: 0.021796 
+ground:{[{62}2<-2.215941 5.941545 0.035131>(m)][{63}1<-2.739401 5.848394 0.006582>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>4664.2075 1439.2552 -1.581
+robo_position(in visual coord):-2.210745 5.164207(m)
+robot_toward: -0.010204 
+ground:{[{62}2<-2.215941 5.941545 0.035131>(m)][{63}1<-2.739401 5.848394 0.006582>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+<recv>D
+<send>D
+<recv>Q
+<send>Q
+receiveNewest
+<recv>4980.2056 1435.1663 -1.568
+robo_position(in visual coord):-2.214834 5.480206(m)
+robot_toward: 0.002796 
+ground:{[{62}2<-2.215941 5.941545 0.035131>(m)][{63}1<-2.739401 5.848394 0.006582>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+MOVE_TO_OBSERVE_BUCKET
+<send>f
+<recv>T
+<send>T
+receiveNewest
+<recv>1909.6484 1448.5210 -1.570
+robo_position(in visual coord):-2.201479 2.409648(m)
+robot_toward: 0.000796 
+Warning: Could not estimate affine matrix
+0:7:a[<-1.989019 -0.055299 0.566717>]
+a[<-1.990968 -0.027397 0.193624>]
+a[<-1.957021 0.006549 0.376406>]
+a[<-3.581144 0.054487 0.271492>]
+a[<-7.535531 -3.872293 0.073693>]
+a[<-2.755252 0.039943 0.236823>]
+a[<-7.425850 -3.231936 0.083863>]
+ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{[{14}2<-1.989019 -0.055299 0.566717>(m)][{15}0<-1.990968 -0.027397 0.193624>(m)][{16}0<-1.957021 0.006549 0.376406>(m)]}
+bucket[3]:{[{42}2<-2.755252 0.039943 0.236823>(m)]}
+bucket[4]:{[{18}2<-3.581144 0.054487 0.271492>(m)]}
+OBSERVE_BUCKET
+receiveNewest
+<recv>1912.2427 1448.1545 -1.591
+robo_position(in visual coord):-2.201845 2.412243(m)
+robot_toward: -0.020204 
+5:a[<-2.122555 -0.039538 0.278716>]
+a[<-2.123695 -0.019961 0.647892>]
+a[<-2.081744 0.034100 0.458899>]
+a[<-1.341215 -0.042175 0.254303>]
+a[<-1.305105 -0.078660 0.438063>]
+6:a[<-2.006715 -0.013275 0.580377>]
+a[<-2.001700 -0.101261 0.200800>]
+a[<-1.972057 0.027898 0.392421>]
+a[<-3.561128 0.126590 0.294024>]
+a[<-2.770247 0.037590 0.252414>]
+a[<-2.800208 0.068285 0.428440>]
+ground:{}
+bucket[0]:{}
+bucket[1]:{[{69}0<-1.341215 -0.042175 0.254303>(m)][{70}2<-1.305105 -0.078660 0.438063>(m)]}
+bucket[2]:{[{66}0<-2.122555 -0.039538 0.278716>(m)][{67}2<-2.123695 -0.019961 0.647892>(m)][{68}0<-2.081744 0.034100 0.458899>(m)]}
+bucket[3]:{[{42}2<-2.770247 0.037590 0.252414>(m)][{65}2<-2.800208 0.068285 0.428440>(m)]}
+bucket[4]:{[{18}2<-3.561128 0.126590 0.294024>(m)]}
+OBSERVE_BUCKET
+receiveNewest
+<recv>1912.4016 1448.1281 -1.590
+robo_position(in visual coord):-2.201872 2.412402(m)
+robot_toward: -0.019204 
+6:a[<-2.106454 0.036482 0.278807>]
+a[<-2.104995 -0.019978 0.642338>]
+a[<-2.066344 0.017024 0.454142>]
+a[<-1.309149 -0.086552 0.247052>]
+a[<-1.298585 -0.051486 0.434753>]
+a[<0.017660 -5.218768 -0.003305>]
+9:a[<-1.988994 -0.008278 0.579401>]
+a[<-1.989832 -0.004433 0.210993>]
+a[<-1.950595 -0.023367 0.393162>]
+a[<-3.524378 0.138418 0.279622>]
+a[<-2.764551 -0.015178 0.240212>]
+a[<-2.797193 0.032191 0.423689>]
+a[<-7.150142 -4.049146 0.068160>]
+a[<-7.564132 -3.888617 0.054247>]
+a[<-7.387661 -3.175903 0.064585>]
+ground:{}
+bucket[0]:{}
+bucket[1]:{[{69}0<-1.309149 -0.086552 0.247052>(m)][{70}2<-1.298585 -0.051486 0.434753>(m)]}
+bucket[2]:{[{66}0<-2.106454 0.036482 0.278807>(m)][{67}2<-2.104995 -0.019978 0.642338>(m)][{68}0<-2.066344 0.017024 0.454142>(m)]}
+bucket[3]:{[{42}2<-2.764551 -0.015178 0.240212>(m)][{65}2<-2.797193 0.032191 0.423689>(m)]}
+bucket[4]:{[{18}2<-3.524378 0.138418 0.279622>(m)]}
+OBSERVE_BUCKET
+receiveNewest
+<recv>1912.1400 1448.2830 -1.580
+robo_position(in visual coord):-2.201717 2.412140(m)
+robot_toward: -0.009204 
+ground:{}
+bucket[0]:{}
+bucket[1]:{[{69}0<-1.309149 -0.086552 0.247052>(m)][{70}2<-1.298585 -0.051486 0.434753>(m)]}
+bucket[2]:{[{66}0<-2.106454 0.036482 0.278807>(m)][{67}2<-2.104995 -0.019978 0.642338>(m)][{68}0<-2.066344 0.017024 0.454142>(m)]}
+bucket[3]:{[{42}2<-2.764551 -0.015178 0.240212>(m)][{65}2<-2.797193 0.032191 0.423689>(m)]}
+bucket[4]:{[{18}2<-3.524378 0.138418 0.279622>(m)]}
+DECISION
+1+2+0+1+2+0+1+1+2+2+2+0+2+0+0+0+0+0+0+0+1+1.2+1.33+1.666
+DECISION RESULT: 0
+receiveNewest
+<recv>1912.1198 1448.2417 -1.572
+robo_position(in visual coord):-2.201758 2.412120(m)
+robot_toward: -0.001204 
+ground:{}
+bucket[0]:{}
+bucket[1]:{[{69}0<-1.309149 -0.086552 0.247052>(m)][{70}2<-1.298585 -0.051486 0.434753>(m)]}
+bucket[2]:{[{66}0<-2.106454 0.036482 0.278807>(m)][{68}0<-2.066344 0.017024 0.454142>(m)][{67}2<-2.104995 -0.019978 0.642338>(m)]}
+bucket[3]:{[{42}2<-2.764551 -0.015178 0.240212>(m)][{65}2<-2.797193 0.032191 0.423689>(m)]}
+bucket[4]:{[{18}2<-3.524378 0.138418 0.279622>(m)]}
+MOVE_2_BUCKET
+Send UnderPan: -375.000000 3150.000000
+<send>x-0375y+3150%
+<recv>W
+<send>W
+receiveNewest
+<recv>44.6950 3143.8743 -1.574
+robo_position(in visual coord):-0.506126 0.544695(m)
+robot_toward: -0.003204 
+ground:{}
+bucket[0]:{}
+bucket[1]:{[{69}0<-1.309149 -0.086552 0.247052>(m)][{70}2<-1.298585 -0.051486 0.434753>(m)]}
+bucket[2]:{[{66}0<-2.106454 0.036482 0.278807>(m)][{68}0<-2.066344 0.017024 0.454142>(m)][{67}2<-2.104995 -0.019978 0.642338>(m)]}
+bucket[3]:{[{42}2<-2.764551 -0.015178 0.240212>(m)][{65}2<-2.797193 0.032191 0.423689>(m)]}
+bucket[4]:{[{18}2<-3.524378 0.138418 0.279622>(m)]}
+<send>f
+<recv>T
+<send>T
+receiveNewest
+<recv>1901.9895 1448.0000 -1.585
+robo_position(in visual coord):-2.202000 2.401989(m)
+robot_toward: -0.014204 
+Warning: Could not estimate affine matrix
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1902.3191 1447.9912 -1.585
+robo_position(in visual coord):-2.202009 2.402319(m)
+robot_toward: -0.014204 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1902.0890 1447.7369 -1.576
+robo_position(in visual coord):-2.202263 2.402089(m)
+robot_toward: -0.005204 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1907.3008 1460.3173 -1.575
+robo_position(in visual coord):-2.189683 2.407301(m)
+robot_toward: -0.004204 
+ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+receiveNewest
+<recv>1906.7659 1459.8309 -1.580
+robo_position(in visual coord):-2.190169 2.406766(m)
+robot_toward: -0.009204 
+2:a[<-1.429929 5.968617 -0.018117>]
+updatea[<-2.707692 5.866350 -0.004757>]
+updateground:{[{82}1<-1.429929 5.968617 -0.018117>(m)][{83}1<-2.707692 5.866350 -0.004757>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1906.8468 1459.8043 -1.580
+robo_position(in visual coord):-2.190196 2.406847(m)
+robot_toward: -0.009204 
+2:a[<-1.441604 5.915696 -0.003861>]
+updatea[<-2.719150 5.902456 -0.010519>]
+updateground:{[{82}1<-1.441604 5.915696 -0.003861>(m)][{83}1<-2.719150 5.902456 -0.010519>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1906.8815 1459.8386 -1.580
+robo_position(in visual coord):-2.190161 2.406881(m)
+robot_toward: -0.009204 
+2:a[<-1.437940 5.952389 -0.010266>]
+updatea[<-2.731385 5.956386 -0.021990>]
+updateground:{[{82}1<-1.437940 5.952389 -0.010266>(m)][{83}1<-2.731385 5.956386 -0.021990>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1906.8696 1459.7849 -1.580
+robo_position(in visual coord):-2.190215 2.406870(m)
+robot_toward: -0.009204 
+ground:{[{82}1<-1.437940 5.952389 -0.010266>(m)][{83}1<-2.731385 5.956386 -0.021990>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+<send>g
+<recv>T
+<send>T
+receiveNewest
+<recv>1911.7195 1460.9987 -1.086
+robo_position(in visual coord):-2.189002 2.411720(m)
+robot_toward: 0.484796 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1895.7960 1469.9740 -1.057
+robo_position(in visual coord):-2.180026 2.395796(m)
+robot_toward: 0.513796 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1892.8057 1471.4679 -1.056
+robo_position(in visual coord):-2.178532 2.392806(m)
+robot_toward: 0.514796 
+1:a[<-2.731006 5.828827 0.005529>]
+updateground:{[{85}1<-2.731006 5.828827 0.005529>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1895.5015 1470.1731 -1.057
+robo_position(in visual coord):-2.179827 2.395501(m)
+robot_toward: 0.513796 
+ground:{[{85}1<-2.731006 5.828827 0.005529>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+receiveNewest
+<recv>1895.7085 1470.0452 -1.056
+robo_position(in visual coord):-2.179955 2.395709(m)
+robot_toward: 0.514796 
+1:a[<-2.734395 5.833949 0.009828>]
+updateground:{[{85}1<-2.734395 5.833949 0.009828>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1895.7357 1470.0498 -1.057
+robo_position(in visual coord):-2.179950 2.395736(m)
+robot_toward: 0.513796 
+1:a[<-2.724926 5.834082 0.004617>]
+updateground:{[{85}1<-2.724926 5.834082 0.004617>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1895.7310 1470.0391 -1.056
+robo_position(in visual coord):-2.179961 2.395731(m)
+robot_toward: 0.514796 
+1:a[<-2.730088 5.833262 0.005764>]
+updateground:{[{85}1<-2.730088 5.833262 0.005764>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1895.7686 1470.0474 -1.057
+robo_position(in visual coord):-2.179953 2.395769(m)
+robot_toward: 0.513796 
+ground:{[{85}1<-2.730088 5.833262 0.005764>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+<send>G
+<recv>T
+<send>T
+receiveNewest
+<recv>1897.3450 1472.1178 -2.110
+robo_position(in visual coord):-2.177882 2.397345(m)
+robot_toward: -0.539204 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1892.9583 1468.6688 -2.113
+robo_position(in visual coord):-2.181331 2.392958(m)
+robot_toward: -0.542204 
+6:a[<-0.533987 4.739884 0.041581>]
+updatea[<-0.030413 4.951272 0.008577>]
+updatea[<0.006073 4.521887 0.059881>]
+updatea[<-1.383259 6.035376 -0.001967>]
+updatea[<-0.122789 4.185075 0.057541>]
+updatea[<0.154066 4.160266 0.053647>]
+updateground:{[{86}1<-0.533987 4.739884 0.041581>(m)][{87}1<-0.030413 4.951272 0.008577>(m)][{88}2<0.006073 4.521887 0.059881>(m)][{90}1<-1.383259 6.035376 -0.001967>(m)][{91}2<-0.122789 4.185075 0.057541>(m)][{44}1<0.154066 4.160266 0.053647>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1894.4261 1469.5177 -2.113
+robo_position(in visual coord):-2.180482 2.394426(m)
+robot_toward: -0.542204 
+6:a[<-0.501601 4.802577 0.025431>]
+updatea[<-0.059619 4.920444 0.019679>]
+updatea[<-0.004266 4.517875 0.064034>]
+updatea[<-1.381388 6.075518 -0.011086>]
+updatea[<-0.090435 4.223670 0.046531>]
+updatea[<0.076797 4.097061 0.079852>]
+updateground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1894.3275 1469.4856 -2.113
+robo_position(in visual coord):-2.180514 2.394328(m)
+robot_toward: -0.542204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:4
+receiveNewest
+<recv>1894.3503 1469.4780 -2.113
+robo_position(in visual coord):-2.180522 2.394350(m)
+robot_toward: -0.542204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+MOVE_2_BALL
+Send UnderPan: 3723.669922 3559.565186
+Send UpperPan: r
+<send>x+3723y+3559%
+<send>r
+<send>e
+receiveNewest
+<recv>1935.3589 1504.9398 -2.099
+robo_position(in visual coord):-2.145060 2.435359(m)
+robot_toward: -0.528204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>2072.6504 1635.2050 -2.095
+robo_position(in visual coord):-2.014795 2.572650(m)
+robot_toward: -0.524204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>2295.0649 1855.4880 -2.136
+robo_position(in visual coord):-1.794512 2.795065(m)
+robot_toward: -0.565204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>2571.6697 2140.1360 -2.285
+robo_position(in visual coord):-1.509864 3.071670(m)
+robot_toward: -0.714204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>2873.0432 2447.7561 -2.546
+robo_position(in visual coord):-1.202244 3.373043(m)
+robot_toward: -0.975204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3088.2346 2659.5930 -2.948
+robo_position(in visual coord):-0.990407 3.588235(m)
+robot_toward: -1.377204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3270.8398 2788.4338 -2.957
+robo_position(in visual coord):-0.861566 3.770840(m)
+robot_toward: -1.386204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3380.4082 2879.0378 -3.024
+robo_position(in visual coord):-0.770962 3.880408(m)
+robot_toward: -1.453204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3455.3411 2925.6897 -3.091
+robo_position(in visual coord):-0.724310 3.955341(m)
+robot_toward: -1.520204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3481.5261 2935.6506 -3.113
+robo_position(in visual coord):-0.714349 3.981526(m)
+robot_toward: -1.542204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+<recv>D!D
+<send>D
+<recv>Q
+<send>Q
+receiveNewest
+<recv>3489.8086 3327.4089 -3.103
+robo_position(in visual coord):-0.322591 3.989809(m)
+robot_toward: -1.532204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+BACK_2_SAFE
+<send>o
+receiveNewest
+<recv>3491.4028 3295.7573 -3.104
+robo_position(in visual coord):-0.354243 3.991403(m)
+robot_toward: -1.533204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3496.6011 3214.6863 -3.099
+robo_position(in visual coord):-0.435314 3.996601(m)
+robot_toward: -1.528204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3499.8169 3132.9202 -3.097
+robo_position(in visual coord):-0.517080 3.999817(m)
+robot_toward: -1.526204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3500.5625 3050.7766 -3.100
+robo_position(in visual coord):-0.599223 4.000563(m)
+robot_toward: -1.529204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3499.8367 2972.4724 -3.102
+robo_position(in visual coord):-0.677528 3.999837(m)
+robot_toward: -1.531204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3497.2546 2892.3604 -3.101
+robo_position(in visual coord):-0.757640 3.997255(m)
+robot_toward: -1.530204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3494.1270 2849.5820 -3.098
+robo_position(in visual coord):-0.800418 3.994127(m)
+robot_toward: -1.527204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3492.8467 2839.9668 -3.099
+robo_position(in visual coord):-0.810033 3.992847(m)
+robot_toward: -1.528204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3492.6023 2837.8262 -3.098
+robo_position(in visual coord):-0.812174 3.992602(m)
+robot_toward: -1.527204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3492.0835 2837.3306 -3.100
+robo_position(in visual coord):-0.812669 3.992084(m)
+robot_toward: -1.529204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+<recv>T!T
+<send>T
+receiveNewest
+<recv>3492.4082 2839.0601 -3.099
+robo_position(in visual coord):-0.810940 3.992408(m)
+robot_toward: -1.528204 
+ground:{[{86}1<-0.501601 4.802577 0.025431>(m)][{87}1<-0.059619 4.920444 0.019679>(m)][{88}2<-0.004266 4.517875 0.064034>(m)][{90}1<-1.381388 6.075518 -0.011086>(m)][{91}2<-0.090435 4.223670 0.046531>(m)][{44}0<0.076797 4.097061 0.079852>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+MOVE_TO_OBSERVE_BUCKET
+<send>f
+<recv>T
+<send>T
+receiveNewest
+<recv>1906.1567 1446.0109 -1.603
+robo_position(in visual coord):-2.203989 2.406157(m)
+robot_toward: -0.032204 
+Warning: Could not estimate affine matrix
+0:1:a[<-1.943836 -0.017626 0.389982>]
+ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{[{16}0<-1.943836 -0.017626 0.389982>(m)]}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BUCKET
+receiveNewest
+<recv>1905.6567 1446.2305 -1.590
+robo_position(in visual coord):-2.203769 2.405657(m)
+robot_toward: -0.019204 
+6:a[<-2.041791 -0.008273 0.626478>]
+a[<-1.268572 -0.005555 0.235696>]
+a[<-2.002932 0.010609 0.439957>]
+a[<-0.493749 -0.038079 0.209001>]
+a[<-2.041819 0.036984 0.263189>]
+a[<-1.240414 -0.036518 0.422350>]
+6:a[<-1.914047 -0.010595 0.373965>]
+a[<-2.721784 0.073877 0.406230>]
+a[<-1.932334 0.013219 0.553347>]
+a[<-3.495157 0.086553 0.257652>]
+a[<-2.681301 0.034198 0.223050>]
+a[<-1.924864 -0.001422 0.189453>]
+ground:{}
+bucket[0]:{[{104}2<-0.493749 -0.038079 0.209001>(m)]}
+bucket[1]:{[{101}0<-1.268572 -0.005555 0.235696>(m)][{69}2<-1.240414 -0.036518 0.422350>(m)]}
+bucket[2]:{[{100}2<-2.041791 -0.008273 0.626478>(m)][{102}0<-2.002932 0.010609 0.439957>(m)][{105}0<-2.041819 0.036984 0.263189>(m)]}
+bucket[3]:{[{92}2<-2.721784 0.073877 0.406230>(m)][{98}2<-2.681301 0.034198 0.223050>(m)]}
+bucket[4]:{[{97}2<-3.495157 0.086553 0.257652>(m)]}
+OBSERVE_BUCKET
+receiveNewest
+<recv>1905.6587 1446.2996 -1.589
+robo_position(in visual coord):-2.203701 2.405659(m)
+robot_toward: -0.018204 
+6:a[<-2.048333 0.017408 0.627130>]
+a[<-1.256901 -0.049171 0.235336>]
+a[<-2.007939 0.007993 0.442896>]
+a[<-0.457034 -0.095521 0.206938>]
+a[<-2.046790 0.011200 0.263966>]
+a[<-1.214377 -0.101768 0.422559>]
+10:a[<-1.916003 0.027532 0.376116>]
+a[<-2.725462 0.081728 0.409363>]
+a[<-1.938394 0.072417 0.551799>]
+a[<-3.497763 0.095300 0.261856>]
+a[<-2.679569 0.061346 0.228632>]
+a[<-1.928069 0.016710 0.192927>]
+a[<-7.604990 -4.616624 0.021464>]
+a[<-7.501901 -3.827258 0.046705>]
+a[<-7.283509 -3.074700 0.071191>]
+a[<-7.346466 -2.694719 0.079227>]
+ground:{}
+bucket[0]:{[{104}2<-0.457034 -0.095521 0.206938>(m)]}
+bucket[1]:{[{101}0<-1.256901 -0.049171 0.235336>(m)][{69}0<-1.214377 -0.101768 0.422559>(m)]}
+bucket[2]:{[{100}2<-2.048333 0.017408 0.627130>(m)][{102}0<-2.007939 0.007993 0.442896>(m)][{105}0<-2.046790 0.011200 0.263966>(m)]}
+bucket[3]:{[{92}2<-2.725462 0.081728 0.409363>(m)][{98}2<-2.679569 0.061346 0.228632>(m)]}
+bucket[4]:{[{97}2<-3.497763 0.095300 0.261856>(m)]}
+OBSERVE_BUCKET
+receiveNewest
+<recv>1905.6121 1446.0264 -1.579
+robo_position(in visual coord):-2.203974 2.405612(m)
+robot_toward: -0.008204 
+ground:{}
+bucket[0]:{[{104}2<-0.457034 -0.095521 0.206938>(m)]}
+bucket[1]:{[{101}0<-1.256901 -0.049171 0.235336>(m)][{69}0<-1.214377 -0.101768 0.422559>(m)]}
+bucket[2]:{[{100}2<-2.048333 0.017408 0.627130>(m)][{102}0<-2.007939 0.007993 0.442896>(m)][{105}0<-2.046790 0.011200 0.263966>(m)]}
+bucket[3]:{[{92}2<-2.725462 0.081728 0.409363>(m)][{98}2<-2.679569 0.061346 0.228632>(m)]}
+bucket[4]:{[{97}2<-3.497763 0.095300 0.261856>(m)]}
+DECISION
+2+2+0+1+1+0+1+1+2+2+2+0+2+0+0+0+0+0+0+0+1+1.2+1.33+1.666
+DECISION RESULT: 3
+receiveNewest
+<recv>1859.5002 1389.1790 -1.565
+robo_position(in visual coord):-2.260821 2.359500(m)
+robot_toward: 0.005796 
+ground:{}
+bucket[0]:{[{104}2<-0.457034 -0.095521 0.206938>(m)]}
+bucket[1]:{[{101}0<-1.256901 -0.049171 0.235336>(m)][{69}0<-1.214377 -0.101768 0.422559>(m)]}
+bucket[2]:{[{105}0<-2.046790 0.011200 0.263966>(m)][{102}0<-2.007939 0.007993 0.442896>(m)][{100}2<-2.048333 0.017408 0.627130>(m)]}
+bucket[3]:{[{98}2<-2.679569 0.061346 0.228632>(m)][{92}2<-2.725462 0.081728 0.409363>(m)]}
+bucket[4]:{[{97}2<-3.497763 0.095300 0.261856>(m)]}
+MOVE_2_BUCKET
+Send UnderPan: -375.000000 900.000000
+<send>x-0375y+0900%
+<recv>W
+<send>W
+receiveNewest
+<recv>58.8325 898.4335 -1.566
+robo_position(in visual coord):-2.751566 0.558833(m)
+robot_toward: 0.004796 
+ground:{}
+bucket[0]:{[{104}2<-0.457034 -0.095521 0.206938>(m)]}
+bucket[1]:{[{101}0<-1.256901 -0.049171 0.235336>(m)][{69}0<-1.214377 -0.101768 0.422559>(m)]}
+bucket[2]:{[{105}0<-2.046790 0.011200 0.263966>(m)][{102}0<-2.007939 0.007993 0.442896>(m)][{100}2<-2.048333 0.017408 0.627130>(m)]}
+bucket[3]:{[{98}2<-2.679569 0.061346 0.228632>(m)][{92}2<-2.725462 0.081728 0.409363>(m)]}
+bucket[4]:{[{97}2<-3.497763 0.095300 0.261856>(m)]}
+<send>f
+<recv>T
+<send>T
+receiveNewest
+<recv>1890.5741 1450.5216 -1.553
+robo_position(in visual coord):-2.199479 2.390574(m)
+robot_toward: 0.017796 
+Warning: Could not estimate affine matrix
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1897.2084 1449.6874 -1.580
+robo_position(in visual coord):-2.200313 2.397208(m)
+robot_toward: -0.009204 
+1:a[<-3.715934 5.992346 -0.030224>]
+updateground:{[{111}1<-3.715934 5.992346 -0.030224>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1897.4868 1449.6957 -1.578
+robo_position(in visual coord):-2.200304 2.397487(m)
+robot_toward: -0.007204 
+2:a[<-2.707786 5.964036 -0.026223>]
+updatea[<-1.406112 6.017792 -0.027407>]
+updateground:{[{113}1<-2.707786 5.964036 -0.026223>(m)][{114}1<-1.406112 6.017792 -0.027407>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1875.4647 1446.3125 -1.568
+robo_position(in visual coord):-2.203687 2.375465(m)
+robot_toward: 0.002796 
+ground:{[{113}1<-2.707786 5.964036 -0.026223>(m)][{114}1<-1.406112 6.017792 -0.027407>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+receiveNewest
+<recv>1870.3436 1446.9357 -1.563
+robo_position(in visual coord):-2.203064 2.370344(m)
+robot_toward: 0.007796 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1869.5178 1446.8029 -1.563
+robo_position(in visual coord):-2.203197 2.369518(m)
+robot_toward: 0.007796 
+3:a[<-2.710920 5.926893 -0.023804>]
+updatea[<-1.417809 5.962102 -0.016953>]
+updatea[<-3.775967 5.903646 -0.045957>]
+updateground:{[{116}1<-2.710920 5.926893 -0.023804>(m)][{117}1<-1.417809 5.962102 -0.016953>(m)][{111}1<-3.775967 5.903646 -0.045957>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1869.8688 1446.8018 -1.563
+robo_position(in visual coord):-2.203198 2.369869(m)
+robot_toward: 0.007796 
+3:a[<-2.708535 5.969368 -0.056162>]
+updatea[<-1.427167 5.818670 -0.017199>]
+updatea[<-3.757527 5.893698 -0.061439>]
+updateground:{[{116}1<-2.708535 5.969368 -0.056162>(m)][{117}1<-1.427167 5.818670 -0.017199>(m)][{111}1<-3.757527 5.893698 -0.061439>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1869.9351 1446.7977 -1.563
+robo_position(in visual coord):-2.203202 2.369935(m)
+robot_toward: 0.007796 
+ground:{[{116}1<-2.708535 5.969368 -0.056162>(m)][{117}1<-1.427167 5.818670 -0.017199>(m)][{111}1<-3.757527 5.893698 -0.061439>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+<send>g
+<recv>T
+<send>T
+receiveNewest
+<recv>1874.4318 1448.1204 -1.086
+robo_position(in visual coord):-2.201880 2.374432(m)
+robot_toward: 0.484796 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1857.6179 1458.6322 -1.058
+robo_position(in visual coord):-2.191368 2.357618(m)
+robot_toward: 0.512796 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1852.0087 1461.6942 -1.059
+robo_position(in visual coord):-2.188306 2.352009(m)
+robot_toward: 0.511796 
+1:a[<-2.718488 5.844200 0.009360>]
+updateground:{[{119}1<-2.718488 5.844200 0.009360>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1853.3306 1460.9733 -1.058
+robo_position(in visual coord):-2.189027 2.353331(m)
+robot_toward: 0.512796 
+ground:{[{119}1<-2.718488 5.844200 0.009360>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+receiveNewest
+<recv>1853.5618 1460.9856 -1.059
+robo_position(in visual coord):-2.189014 2.353562(m)
+robot_toward: 0.511796 
+1:a[<-2.710615 5.827790 0.008522>]
+updateground:{[{119}1<-2.710615 5.827790 0.008522>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1853.5612 1460.8046 -1.058
+robo_position(in visual coord):-2.189195 2.353561(m)
+robot_toward: 0.512796 
+1:a[<-2.724978 5.881093 0.000253>]
+updateground:{[{119}1<-2.724978 5.881093 0.000253>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1853.7094 1460.9388 -1.059
+robo_position(in visual coord):-2.189061 2.353709(m)
+robot_toward: 0.511796 
+1:a[<-2.726892 5.899707 -0.003163>]
+updateground:{[{119}1<-2.726892 5.899707 -0.003163>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1853.6666 1460.7346 -1.058
+robo_position(in visual coord):-2.189265 2.353667(m)
+robot_toward: 0.512796 
+ground:{[{119}1<-2.726892 5.899707 -0.003163>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+<send>G
+<recv>T
+<send>T
+receiveNewest
+<recv>1855.0291 1461.1530 -2.125
+robo_position(in visual coord):-2.188847 2.355029(m)
+robot_toward: -0.554204 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1850.5389 1456.7772 -2.127
+robo_position(in visual coord):-2.193223 2.350539(m)
+robot_toward: -0.556204 
+5:a[<0.130778 4.121325 0.067010>]
+updatea[<-0.054166 4.899130 0.018156>]
+updatea[<-1.375198 6.024704 -0.004616>]
+updatea[<-0.501640 4.775140 0.033966>]
+updatea[<0.028221 4.517865 0.042516>]
+updateground:{[{120}1<0.130778 4.121325 0.067010>(m)][{121}1<-0.054166 4.899130 0.018156>(m)][{122}1<-1.375198 6.024704 -0.004616>(m)][{123}1<-0.501640 4.775140 0.033966>(m)][{124}2<0.028221 4.517865 0.042516>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1851.7369 1457.4779 -2.126
+robo_position(in visual coord):-2.192522 2.351737(m)
+robot_toward: -0.555204 
+5:a[<0.161658 4.153808 0.057242>]
+updatea[<-0.048375 4.915430 0.015728>]
+updatea[<-1.373832 6.063881 -0.013112>]
+updatea[<-0.473409 4.830197 0.019687>]
+updatea[<0.051256 4.536170 0.037808>]
+updateground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1851.8076 1457.6262 -2.127
+robo_position(in visual coord):-2.192374 2.351808(m)
+robot_toward: -0.556204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:4
+receiveNewest
+<recv>1851.8812 1457.5118 -2.126
+robo_position(in visual coord):-2.192488 2.351881(m)
+robot_toward: -0.555204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+MOVE_2_BALL
+Send UnderPan: 4036.170410 3701.255615
+Send UpperPan: r
+<send>x+4036y+3701%
+<send>r
+<send>e
+receiveNewest
+<recv>1895.9867 1491.6489 -2.113
+robo_position(in visual coord):-2.158351 2.395987(m)
+robot_toward: -0.542204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>2039.9097 1617.8439 -2.115
+robo_position(in visual coord):-2.032156 2.539910(m)
+robot_toward: -0.544204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>2273.0708 1827.9149 -2.151
+robo_position(in visual coord):-1.822085 2.773071(m)
+robot_toward: -0.580204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>2574.6177 2105.5293 -2.281
+robo_position(in visual coord):-1.544471 3.074618(m)
+robot_toward: -0.710204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>2896.5598 2403.5220 -2.479
+robo_position(in visual coord):-1.246478 3.396560(m)
+robot_toward: -0.908204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3214.7744 2701.3979 -2.751
+robo_position(in visual coord):-0.948602 3.714774(m)
+robot_toward: -1.180204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3445.4509 2873.3738 -2.987
+robo_position(in visual coord):-0.776626 3.945451(m)
+robot_toward: -1.416204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3585.9883 2990.1277 -3.009
+robo_position(in visual coord):-0.659872 4.085988(m)
+robot_toward: -1.438204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3671.1541 3056.4031 -3.047
+robo_position(in visual coord):-0.593597 4.171154(m)
+robot_toward: -1.476204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3747.5659 3074.5903 -3.082
+robo_position(in visual coord):-0.575410 4.247566(m)
+robot_toward: -1.511204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+receiveNewest
+<recv>3782.1228 3080.8210 -3.100
+robo_position(in visual coord):-0.569179 4.282123(m)
+robot_toward: -1.529204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+WAIT_TILL_MOVE_2_BALL
+<recv>D
+<send>D
+<recv>Q
+<send>Q
+receiveNewest
+<recv>3798.3948 3399.4495 -3.137
+robo_position(in visual coord):-0.250551 4.298395(m)
+robot_toward: -1.566204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+BACK_2_SAFE
+<send>o
+receiveNewest
+<recv>3802.5220 3330.7578 -3.134
+robo_position(in visual coord):-0.319242 4.302522(m)
+robot_toward: -1.563204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3804.4832 3249.6357 -3.127
+robo_position(in visual coord):-0.400364 4.304483(m)
+robot_toward: -1.556204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3805.6926 3176.2964 -3.121
+robo_position(in visual coord):-0.473704 4.305692(m)
+robot_toward: -1.550204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3806.9993 3100.4966 -3.115
+robo_position(in visual coord):-0.549503 4.306999(m)
+robot_toward: -1.544204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3806.3201 3027.9036 -3.111
+robo_position(in visual coord):-0.622096 4.306320(m)
+robot_toward: -1.540204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3804.9854 2953.8999 -3.103
+robo_position(in visual coord):-0.696100 4.304986(m)
+robot_toward: -1.532204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3802.8828 2919.8281 -3.098
+robo_position(in visual coord):-0.730172 4.302883(m)
+robot_toward: -1.527204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3801.8472 2912.6829 -3.098
+robo_position(in visual coord):-0.737317 4.301847(m)
+robot_toward: -1.527204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3801.2539 2909.9216 -3.098
+robo_position(in visual coord):-0.740078 4.301254(m)
+robot_toward: -1.527204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+receiveNewest
+<recv>3800.6750 2906.6550 -3.098
+robo_position(in visual coord):-0.743345 4.300675(m)
+robot_toward: -1.527204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+<recv>T!T
+<send>T
+receiveNewest
+<recv>3800.5774 2906.7070 -3.099
+robo_position(in visual coord):-0.743293 4.300577(m)
+robot_toward: -1.528204 
+ground:{[{120}1<0.161658 4.153808 0.057242>(m)][{121}1<-0.048375 4.915430 0.015728>(m)][{122}1<-1.373832 6.063881 -0.013112>(m)][{123}1<-0.473409 4.830197 0.019687>(m)][{124}2<0.051256 4.536170 0.037808>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+MOVE_TO_OBSERVE_BUCKET
+<send>f
+<recv>T
+<send>T
+receiveNewest
+<recv>1909.1382 1447.8130 -1.587
+robo_position(in visual coord):-2.202187 2.409138(m)
+robot_toward: -0.016204 
+0:10:a[<-1.913286 0.037992 0.373503>]
+a[<-2.726246 0.080001 0.408057>]
+a[<-1.933145 0.035482 0.553592>]
+a[<-3.511381 0.076586 0.260017>]
+a[<-2.699230 -0.004546 0.221271>]
+a[<-1.932810 0.055414 0.196066>]
+a[<-7.535294 -4.531490 0.022077>]
+a[<-7.566700 -3.899681 0.039001>]
+a[<-7.450650 -3.243675 0.052676>]
+a[<-7.285378 -2.654231 0.076422>]
+ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{[{16}0<-1.913286 0.037992 0.373503>(m)][{93}2<-1.933145 0.035482 0.553592>(m)][{99}0<-1.932810 0.055414 0.196066>(m)]}
+bucket[3]:{[{92}2<-2.726246 0.080001 0.408057>(m)][{98}2<-2.699230 -0.004546 0.221271>(m)]}
+bucket[4]:{[{97}2<-3.511381 0.076586 0.260017>(m)]}
+OBSERVE_BUCKET
+receiveNewest
+<recv>1907.9531 1448.1812 -1.567
+robo_position(in visual coord):-2.201819 2.407953(m)
+robot_toward: 0.003796 
+6:a[<-2.046673 0.027671 0.622691>]
+a[<-0.444572 -0.091721 0.200049>]
+a[<-2.010214 0.080741 0.438437>]
+a[<-1.205682 -0.119389 0.416183>]
+a[<-1.272350 -0.018995 0.234883>]
+a[<-2.048405 0.043423 0.263319>]
+8:a[<-1.896067 0.060628 0.364448>]
+a[<-2.851230 -0.624617 1.066701>]
+a[<-2.701670 -0.043997 0.586079>]
+a[<-1.942160 0.061091 0.558262>]
+a[<-1.938175 -0.011268 0.188513>]
+a[<-3.456990 0.176000 0.271904>]
+a[<-2.713799 -0.004499 0.222723>]
+a[<-2.735929 0.090847 0.411550>]
+ground:{}
+bucket[0]:{[{128}2<-0.444572 -0.091721 0.200049>(m)]}
+bucket[1]:{[{130}2<-1.205682 -0.119389 0.416183>(m)][{131}0<-1.272350 -0.018995 0.234883>(m)]}
+bucket[2]:{[{127}2<-2.046673 0.027671 0.622691>(m)][{129}0<-2.010214 0.080741 0.438437>(m)][{134}0<-2.048405 0.043423 0.263319>(m)]}
+bucket[3]:{[{126}2<-2.701670 -0.043997 0.586079>(m)][{42}2<-2.713799 -0.004499 0.222723>(m)][{65}2<-2.735929 0.090847 0.411550>(m)]}
+bucket[4]:{[{18}2<-3.456990 0.176000 0.271904>(m)]}
+OBSERVE_BUCKET
+receiveNewest
+<recv>1867.8774 1385.7841 -1.570
+robo_position(in visual coord):-2.264216 2.367877(m)
+robot_toward: 0.000796 
+8:a[<-2.125776 -0.005141 0.627692>]
+a[<-0.509491 -0.156990 0.203277>]
+a[<-2.086981 0.008963 0.444658>]
+a[<-1.301351 -0.121123 0.421760>]
+a[<-1.343936 -0.079018 0.238811>]
+a[<-2.126670 -0.011453 0.267438>]
+a[<-0.523278 -0.146289 0.390048>]
+a[<-0.190339 -4.787297 0.010858>]
+11:a[<-1.968175 -0.015349 0.371935>]
+a[<-2.912225 -0.594190 1.061352>]
+a[<-2.785286 -0.107224 0.595805>]
+a[<-7.533298 -4.431512 0.046455>]
+a[<-7.341786 -3.567359 0.076487>]
+a[<-7.373291 -3.089289 0.076181>]
+a[<-2.011738 0.026241 0.559336>]
+a[<-2.005324 -0.052570 0.192321>]
+a[<-3.560050 0.087766 0.271170>]
+a[<-2.770252 -0.011263 0.228943>]
+a[<-2.795520 0.076016 0.413997>]
+ground:{}
+bucket[0]:{[{128}2<-0.509491 -0.156990 0.203277>(m)][{138}0<-0.523278 -0.146289 0.390048>(m)]}
+bucket[1]:{[{130}2<-1.301351 -0.121123 0.421760>(m)][{131}0<-1.343936 -0.079018 0.238811>(m)]}
+bucket[2]:{[{127}2<-2.125776 -0.005141 0.627692>(m)][{129}0<-2.086981 0.008963 0.444658>(m)][{134}0<-2.126670 -0.011453 0.267438>(m)]}
+bucket[3]:{[{126}2<-2.785286 -0.107224 0.595805>(m)][{42}2<-2.770252 -0.011263 0.228943>(m)][{65}2<-2.795520 0.076016 0.413997>(m)]}
+bucket[4]:{[{18}2<-3.560050 0.087766 0.271170>(m)]}
+OBSERVE_BUCKET
+receiveNewest
+<recv>1867.6527 1385.6631 -1.570
+robo_position(in visual coord):-2.264337 2.367653(m)
+robot_toward: 0.000796 
+ground:{}
+bucket[0]:{[{128}2<-0.509491 -0.156990 0.203277>(m)][{138}0<-0.523278 -0.146289 0.390048>(m)]}
+bucket[1]:{[{130}2<-1.301351 -0.121123 0.421760>(m)][{131}0<-1.343936 -0.079018 0.238811>(m)]}
+bucket[2]:{[{127}2<-2.125776 -0.005141 0.627692>(m)][{129}0<-2.086981 0.008963 0.444658>(m)][{134}0<-2.126670 -0.011453 0.267438>(m)]}
+bucket[3]:{[{126}2<-2.785286 -0.107224 0.595805>(m)][{42}2<-2.770252 -0.011263 0.228943>(m)][{65}2<-2.795520 0.076016 0.413997>(m)]}
+bucket[4]:{[{18}2<-3.560050 0.087766 0.271170>(m)]}
+DECISION
+2+1+0+1+2+0+1+1+2+2+2+2+2+0+0+0+0+0+0+0+1+1.2+1.33+1.666
+DECISION RESULT: 0
+receiveNewest
+<recv>1867.5948 1385.6248 -1.570
+robo_position(in visual coord):-2.264375 2.367595(m)
+robot_toward: 0.000796 
+ground:{}
+bucket[0]:{[{128}2<-0.509491 -0.156990 0.203277>(m)][{138}0<-0.523278 -0.146289 0.390048>(m)]}
+bucket[1]:{[{131}0<-1.343936 -0.079018 0.238811>(m)][{130}2<-1.301351 -0.121123 0.421760>(m)]}
+bucket[2]:{[{134}0<-2.126670 -0.011453 0.267438>(m)][{129}0<-2.086981 0.008963 0.444658>(m)][{127}2<-2.125776 -0.005141 0.627692>(m)]}
+bucket[3]:{[{42}2<-2.770252 -0.011263 0.228943>(m)][{65}2<-2.795520 0.076016 0.413997>(m)][{126}2<-2.785286 -0.107224 0.595805>(m)]}
+bucket[4]:{[{18}2<-3.560050 0.087766 0.271170>(m)]}
+MOVE_2_BUCKET
+Send UnderPan: -375.000000 3150.000000
+<send>x-0375y+3150%
+<recv>W
+<send>W
+receiveNewest
+<recv>35.2675 3142.8398 -1.577
+robo_position(in visual coord):-0.507160 0.535268(m)
+robot_toward: -0.006204 
+ground:{}
+bucket[0]:{[{128}2<-0.509491 -0.156990 0.203277>(m)][{138}0<-0.523278 -0.146289 0.390048>(m)]}
+bucket[1]:{[{131}0<-1.343936 -0.079018 0.238811>(m)][{130}2<-1.301351 -0.121123 0.421760>(m)]}
+bucket[2]:{[{134}0<-2.126670 -0.011453 0.267438>(m)][{129}0<-2.086981 0.008963 0.444658>(m)][{127}2<-2.125776 -0.005141 0.627692>(m)]}
+bucket[3]:{[{42}2<-2.770252 -0.011263 0.228943>(m)][{65}2<-2.795520 0.076016 0.413997>(m)][{126}2<-2.785286 -0.107224 0.595805>(m)]}
+bucket[4]:{[{18}2<-3.560050 0.087766 0.271170>(m)]}
+<send>f
+<recv>T
+<send>T
+receiveNewest
+<recv>1902.5757 1445.5187 -1.538
+robo_position(in visual coord):-2.204481 2.402576(m)
+robot_toward: 0.032796 
+Warning: Could not estimate affine matrix
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1902.5884 1445.0667 -1.529
+robo_position(in visual coord):-2.204933 2.402588(m)
+robot_toward: 0.041796 
+2:a[<-3.782281 5.784674 -0.031545>]
+updatea[<-1.968779 5.440609 0.029589>]
+updateground:{[{140}1<-3.782281 5.784674 -0.031545>(m)][{141}1<-1.968779 5.440609 0.029589>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1903.5831 1445.0808 -1.548
+robo_position(in visual coord):-2.204919 2.403583(m)
+robot_toward: 0.022796 
+1:a[<-3.733574 5.839301 -0.001008>]
+updateground:{[{140}1<-3.733574 5.839301 -0.001008>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1904.0641 1445.1104 -1.563
+robo_position(in visual coord):-2.204890 2.404064(m)
+robot_toward: 0.007796 
+ground:{[{140}1<-3.733574 5.839301 -0.001008>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+receiveNewest
+<recv>1904.5341 1445.1998 -1.575
+robo_position(in visual coord):-2.204800 2.404534(m)
+robot_toward: -0.004204 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1904.8158 1445.1632 -1.580
+robo_position(in visual coord):-2.204837 2.404816(m)
+robot_toward: -0.009204 
+3:a[<-2.002347 5.493317 0.014673>]
+updatea[<-2.700102 5.953564 -0.022484>]
+updatea[<-1.400491 5.983615 -0.022790>]
+updateground:{[{151}1<-2.002347 5.493317 0.014673>(m)][{152}1<-2.700102 5.953564 -0.022484>(m)][{153}1<-1.400491 5.983615 -0.022790>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1904.8427 1445.2062 -1.581
+robo_position(in visual coord):-2.204794 2.404843(m)
+robot_toward: -0.010204 
+3:a[<-2.003574 5.344750 0.046453>]
+updatea[<-2.692673 5.899786 -0.012037>]
+updatea[<-1.402088 6.022006 -0.029497>]
+updateground:{[{151}1<-2.003574 5.344750 0.046453>(m)][{152}1<-2.692673 5.899786 -0.012037>(m)][{153}1<-1.402088 6.022006 -0.029497>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1904.9244 1445.1948 -1.582
+robo_position(in visual coord):-2.204805 2.404924(m)
+robot_toward: -0.011204 
+ground:{[{151}1<-2.003574 5.344750 0.046453>(m)][{152}1<-2.692673 5.899786 -0.012037>(m)][{153}1<-1.402088 6.022006 -0.029497>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+<send>g
+<recv>T
+<send>T
+receiveNewest
+<recv>1909.0149 1448.5916 -1.077
+robo_position(in visual coord):-2.201408 2.409015(m)
+robot_toward: 0.493796 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1915.6969 1445.8964 -1.077
+robo_position(in visual coord):-2.204103 2.415697(m)
+robot_toward: 0.493796 
+1:a[<-2.703327 5.870944 -0.003901>]
+updateground:{[{155}1<-2.703327 5.870944 -0.003901>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1914.2871 1446.2993 -1.076
+robo_position(in visual coord):-2.203701 2.414287(m)
+robot_toward: 0.494796 
+1:a[<-2.705320 5.836422 0.008488>]
+updateground:{[{155}1<-2.705320 5.836422 0.008488>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1914.1459 1446.5803 -1.077
+robo_position(in visual coord):-2.203420 2.414146(m)
+robot_toward: 0.493796 
+ground:{[{155}1<-2.705320 5.836422 0.008488>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+receiveNewest
+<recv>1914.0946 1446.4469 -1.076
+robo_position(in visual coord):-2.203553 2.414095(m)
+robot_toward: 0.494796 
+1:a[<-2.717196 5.886055 -0.002089>]
+updateground:{[{155}1<-2.717196 5.886055 -0.002089>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1914.1775 1446.5427 -1.077
+robo_position(in visual coord):-2.203457 2.414177(m)
+robot_toward: 0.493796 
+1:a[<-2.679903 5.736533 0.024780>]
+updateground:{[{155}1<-2.679903 5.736533 0.024780>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1914.1993 1446.3964 -1.076
+robo_position(in visual coord):-2.203604 2.414199(m)
+robot_toward: 0.494796 
+1:a[<-2.707346 5.865277 -0.007692>]
+updateground:{[{155}1<-2.707346 5.865277 -0.007692>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1914.2776 1446.4690 -1.077
+robo_position(in visual coord):-2.203531 2.414278(m)
+robot_toward: 0.493796 
+ground:{[{155}1<-2.707346 5.865277 -0.007692>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+<send>G
+<recv>T
+<send>T
+receiveNewest
+<recv>1914.0615 1445.1959 -2.129
+robo_position(in visual coord):-2.204804 2.414062(m)
+robot_toward: -0.558204 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1912.7661 1444.1454 -2.129
+robo_position(in visual coord):-2.205854 2.412766(m)
+robot_toward: -0.558204 
+4:a[<0.146227 4.127390 0.054873>]
+updatea[<0.220115 5.307834 -0.033595>]
+a[<0.012596 4.714416 0.035409>]
+updatea[<-1.345062 6.097908 -0.020556>]
+updateground:{[{156}1<0.146227 4.127390 0.054873>(m)][{158}1<0.012596 4.714416 0.035409>(m)][{159}1<-1.345062 6.097908 -0.020556>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1914.8069 1445.6880 -2.129
+robo_position(in visual coord):-2.204312 2.414807(m)
+robot_toward: -0.558204 
+4:a[<0.124720 4.110262 0.064529>]
+updatea[<0.233467 5.327779 -0.035784>]
+a[<0.033970 4.736650 0.029881>]
+updatea[<-1.346260 6.081831 -0.016881>]
+updateground:{[{156}1<0.124720 4.110262 0.064529>(m)][{158}1<0.033970 4.736650 0.029881>(m)][{159}1<-1.346260 6.081831 -0.016881>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1914.8496 1445.5143 -2.129
+robo_position(in visual coord):-2.204486 2.414850(m)
+robot_toward: -0.558204 
+ground:{[{156}1<0.124720 4.110262 0.064529>(m)][{158}1<0.033970 4.736650 0.029881>(m)][{159}1<-1.346260 6.081831 -0.016881>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+receiveNewest
+<recv>1914.8485 1445.6217 -2.129
+robo_position(in visual coord):-2.204378 2.414849(m)
+robot_toward: -0.558204 
+4:a[<0.099964 4.091001 0.070941>]
+updatea[<0.160584 5.239014 -0.013293>]
+updatea[<-0.007825 4.683821 0.043289>]
+updatea[<-1.347482 6.082319 -0.017226>]
+updateground:{[{156}1<0.099964 4.091001 0.070941>(m)][{157}1<0.160584 5.239014 -0.013293>(m)][{158}1<-0.007825 4.683821 0.043289>(m)][{159}1<-1.347482 6.082319 -0.017226>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1914.9115 1445.5739 -2.129
+robo_position(in visual coord):-2.204426 2.414912(m)
+robot_toward: -0.558204 
+4:a[<0.139729 4.121419 0.056326>]
+updatea[<0.205418 5.296630 -0.030855>]
+a[<0.073909 4.774773 0.014361>]
+updatea[<-1.338658 6.138577 -0.029008>]
+updateground:{[{156}1<0.139729 4.121419 0.056326>(m)][{158}1<0.073909 4.774773 0.014361>(m)][{159}1<-1.338658 6.138577 -0.029008>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1914.9081 1445.6665 -2.129
+robo_position(in visual coord):-2.204334 2.414908(m)
+robot_toward: -0.558204 
+4:a[<0.148807 4.129472 0.055630>]
+updatea[<0.192917 5.283562 -0.024985>]
+updatea[<0.041230 4.732270 0.029962>]
+updatea[<-1.357578 6.027558 -0.006501>]
+updateground:{[{156}1<0.148807 4.129472 0.055630>(m)][{157}1<0.192917 5.283562 -0.024985>(m)][{158}1<0.041230 4.732270 0.029962>(m)][{159}1<-1.357578 6.027558 -0.006501>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1914.9700 1445.6041 -2.129
+robo_position(in visual coord):-2.204396 2.414970(m)
+robot_toward: -0.558204 
+ground:{[{156}1<0.148807 4.129472 0.055630>(m)][{157}1<0.192917 5.283562 -0.024985>(m)][{158}1<0.041230 4.732270 0.029962>(m)][{159}1<-1.357578 6.027558 -0.006501>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+receiveNewest
+<recv>1914.9677 1445.7072 -2.129
+robo_position(in visual coord):-2.204293 2.414968(m)
+robot_toward: -0.558204 
+ground:{[{156}1<0.148807 4.129472 0.055630>(m)][{157}1<0.192917 5.283562 -0.024985>(m)][{158}1<0.041230 4.732270 0.029962>(m)][{159}1<-1.357578 6.027558 -0.006501>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+<send>f
+<recv>T
+<send>T
+receiveNewest
+<recv>1917.9755 1449.8311 -1.606
+robo_position(in visual coord):-2.200169 2.417976(m)
+robot_toward: -0.035204 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1899.5361 1449.8695 -1.572
+robo_position(in visual coord):-2.200130 2.399536(m)
+robot_toward: -0.001204 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1896.0795 1449.6471 -1.571
+robo_position(in visual coord):-2.200353 2.396080(m)
+robot_toward: -0.000204 
+3:a[<-2.688315 5.904983 -0.011065>]
+updatea[<-1.416710 5.946950 -0.009264>]
+updatea[<-1.896038 5.261658 0.042214>]
+updateground:{[{163}1<-2.688315 5.904983 -0.011065>(m)][{164}1<-1.416710 5.946950 -0.009264>(m)][{165}1<-1.896038 5.261658 0.042214>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1898.0898 1449.8267 -1.572
+robo_position(in visual coord):-2.200173 2.398090(m)
+robot_toward: -0.001204 
+ground:{[{163}1<-2.688315 5.904983 -0.011065>(m)][{164}1<-1.416710 5.946950 -0.009264>(m)][{165}1<-1.896038 5.261658 0.042214>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+receiveNewest
+<recv>1899.0109 1449.8329 -1.571
+robo_position(in visual coord):-2.200167 2.399011(m)
+robot_toward: -0.000204 
+4:a[<-2.691212 5.942682 -0.020323>]
+updatea[<-1.403567 5.984204 -0.020964>]
+updatea[<-1.915753 5.265302 0.043264>]
+updatea[<-3.745764 5.953227 -0.037197>]
+updateground:{[{163}1<-2.691212 5.942682 -0.020323>(m)][{164}1<-1.403567 5.984204 -0.020964>(m)][{165}1<-1.915753 5.265302 0.043264>(m)][{166}1<-3.745764 5.953227 -0.037197>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1899.1254 1449.9080 -1.572
+robo_position(in visual coord):-2.200092 2.399126(m)
+robot_toward: -0.001204 
+4:a[<-2.691100 5.960891 -0.026735>]
+updatea[<-1.397842 5.979753 -0.026864>]
+updatea[<-1.926363 5.326347 0.028171>]
+updatea[<-3.723092 5.917815 -0.029849>]
+updateground:{[{163}1<-2.691100 5.960891 -0.026735>(m)][{164}1<-1.397842 5.979753 -0.026864>(m)][{165}1<-1.926363 5.326347 0.028171>(m)][{166}1<-3.723092 5.917815 -0.029849>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1899.3519 1449.7078 -1.571
+robo_position(in visual coord):-2.200292 2.399352(m)
+robot_toward: -0.000204 
+4:a[<-2.691180 5.943583 -0.019493>]
+updatea[<-1.409780 5.948172 -0.012302>]
+updatea[<-1.943618 5.332491 0.036853>]
+updatea[<-3.735813 5.935475 -0.031829>]
+updateground:{[{163}1<-2.691180 5.943583 -0.019493>(m)][{164}1<-1.409780 5.948172 -0.012302>(m)][{165}1<-1.943618 5.332491 0.036853>(m)][{166}1<-3.735813 5.935475 -0.031829>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1899.3445 1449.9102 -1.572
+robo_position(in visual coord):-2.200090 2.399344(m)
+robot_toward: -0.001204 
+ground:{[{163}1<-2.691180 5.943583 -0.019493>(m)][{164}1<-1.409780 5.948172 -0.012302>(m)][{165}1<-1.943618 5.332491 0.036853>(m)][{166}1<-3.735813 5.935475 -0.031829>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+<send>g
+<recv>T
+<send>T
+receiveNewest
+<recv>1893.8727 1446.6544 -1.056
+robo_position(in visual coord):-2.203346 2.393872(m)
+robot_toward: 0.514796 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1908.2173 1441.3237 -1.040
+robo_position(in visual coord):-2.208676 2.408217(m)
+robot_toward: 0.530796 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1911.0701 1439.9050 -1.040
+robo_position(in visual coord):-2.210095 2.411070(m)
+robot_toward: 0.530796 
+1:a[<-2.702905 5.897036 -0.000892>]
+updateground:{[{168}1<-2.702905 5.897036 -0.000892>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1910.2360 1440.3561 -1.040
+robo_position(in visual coord):-2.209644 2.410236(m)
+robot_toward: 0.530796 
+ground:{[{168}1<-2.702905 5.897036 -0.000892>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+receiveNewest
+<recv>1910.3590 1440.2100 -1.040
+robo_position(in visual coord):-2.209790 2.410359(m)
+robot_toward: 0.530796 
+1:a[<-2.720826 5.985005 -0.018681>]
+updateground:{[{168}1<-2.720826 5.985005 -0.018681>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1910.4781 1440.2345 -1.040
+robo_position(in visual coord):-2.209766 2.410478(m)
+robot_toward: 0.530796 
+1:a[<-2.695211 5.862330 0.005401>]
+updateground:{[{168}1<-2.695211 5.862330 0.005401>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1910.4601 1440.1151 -1.040
+robo_position(in visual coord):-2.209885 2.410460(m)
+robot_toward: 0.530796 
+1:a[<-2.714268 5.932020 -0.003921>]
+updateground:{[{168}1<-2.714268 5.932020 -0.003921>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1910.6014 1440.0566 -1.040
+robo_position(in visual coord):-2.209943 2.410602(m)
+robot_toward: 0.530796 
+ground:{[{168}1<-2.714268 5.932020 -0.003921>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+<send>G
+<recv>T
+<send>T
+receiveNewest
+<recv>1911.8407 1443.1445 -2.117
+robo_position(in visual coord):-2.206856 2.411841(m)
+robot_toward: -0.546204 
+1:a[<0.075121 4.746315 0.024477>]
+updateground:{[{151}1<0.075121 4.746315 0.024477>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1909.6855 1440.6798 -2.120
+robo_position(in visual coord):-2.209320 2.409686(m)
+robot_toward: -0.549204 
+4:a[<-1.325874 6.157819 -0.026132>]
+updatea[<-1.746247 5.491348 -0.005026>]
+updatea[<0.114846 4.818100 0.006327>]
+updatea[<0.187287 4.193176 0.041115>]
+updateground:{[{170}1<-1.325874 6.157819 -0.026132>(m)][{171}1<-1.746247 5.491348 -0.005026>(m)][{151}1<0.114846 4.818100 0.006327>(m)][{165}1<0.187287 4.193176 0.041115>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1911.2015 1441.6786 -2.119
+robo_position(in visual coord):-2.208321 2.411202(m)
+robot_toward: -0.548204 
+4:a[<-1.333861 6.159720 -0.030501>]
+updatea[<-1.754106 5.450888 -0.003865>]
+updatea[<0.060179 4.770780 0.022356>]
+updatea[<0.171217 4.184000 0.048818>]
+updateground:{[{170}1<-1.333861 6.159720 -0.030501>(m)][{171}1<-1.754106 5.450888 -0.003865>(m)][{151}1<0.060179 4.770780 0.022356>(m)][{165}1<0.171217 4.184000 0.048818>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1911.2175 1441.7194 -2.119
+robo_position(in visual coord):-2.208281 2.411217(m)
+robot_toward: -0.548204 
+ground:{[{170}1<-1.333861 6.159720 -0.030501>(m)][{171}1<-1.754106 5.450888 -0.003865>(m)][{151}1<0.060179 4.770780 0.022356>(m)][{165}1<0.171217 4.184000 0.048818>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+receiveNewest
+<recv>1911.3103 1441.7401 -2.119
+robo_position(in visual coord):-2.208260 2.411310(m)
+robot_toward: -0.548204 
+4:a[<-1.342625 6.122400 -0.023878>]
+updatea[<-1.756875 5.410661 0.000136>]
+updatea[<0.047565 4.761175 0.025308>]
+updatea[<0.153557 4.170764 0.054006>]
+updateground:{[{170}1<-1.342625 6.122400 -0.023878>(m)][{171}1<-1.756875 5.410661 0.000136>(m)][{151}1<0.047565 4.761175 0.025308>(m)][{165}1<0.153557 4.170764 0.054006>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1911.3086 1441.7435 -2.119
+robo_position(in visual coord):-2.208256 2.411309(m)
+robot_toward: -0.548204 
+4:a[<-1.344219 6.123707 -0.023456>]
+updatea[<-1.758138 5.408957 -0.002995>]
+updatea[<0.058345 4.771727 0.021952>]
+updatea[<0.123283 4.141618 0.063480>]
+updateground:{[{170}1<-1.344219 6.123707 -0.023456>(m)][{171}1<-1.758138 5.408957 -0.002995>(m)][{151}1<0.058345 4.771727 0.021952>(m)][{165}1<0.123283 4.141618 0.063480>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1911.3577 1441.7841 -2.119
+robo_position(in visual coord):-2.208216 2.411358(m)
+robot_toward: -0.548204 
+4:a[<-1.351384 6.086015 -0.015974>]
+updatea[<-1.762152 5.383454 -0.000907>]
+updatea[<0.107320 4.826550 0.007463>]
+updatea[<0.157396 4.168615 0.054160>]
+updateground:{[{170}1<-1.351384 6.086015 -0.015974>(m)][{171}1<-1.762152 5.383454 -0.000907>(m)][{151}1<0.107320 4.826550 0.007463>(m)][{165}1<0.157396 4.168615 0.054160>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1911.3688 1441.7733 -2.119
+robo_position(in visual coord):-2.208227 2.411369(m)
+robot_toward: -0.548204 
+ground:{[{170}1<-1.351384 6.086015 -0.015974>(m)][{171}1<-1.762152 5.383454 -0.000907>(m)][{151}1<0.107320 4.826550 0.007463>(m)][{165}1<0.157396 4.168615 0.054160>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+receiveNewest
+<recv>1911.3894 1441.7985 -2.119
+robo_position(in visual coord):-2.208202 2.411389(m)
+robot_toward: -0.548204 
+ground:{[{170}1<-1.351384 6.086015 -0.015974>(m)][{171}1<-1.762152 5.383454 -0.000907>(m)][{151}1<0.107320 4.826550 0.007463>(m)][{165}1<0.157396 4.168615 0.054160>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+<send>f
+<recv>T
+<send>T
+receiveNewest
+<recv>1908.0587 1435.3568 -1.585
+robo_position(in visual coord):-2.214643 2.408059(m)
+robot_toward: -0.014204 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1920.0015 1437.9238 -1.571
+robo_position(in visual coord):-2.212076 2.420002(m)
+robot_toward: -0.000204 
+1:a[<-1.918674 5.389279 0.024276>]
+updateground:{[{172}1<-1.918674 5.389279 0.024276>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1923.0695 1438.0524 -1.571
+robo_position(in visual coord):-2.211948 2.423069(m)
+robot_toward: -0.000204 
+4:a[<-1.908793 5.382791 0.031571>]
+updatea[<-3.742208 5.955025 -0.038005>]
+updatea[<-1.407402 5.971864 -0.012334>]
+updatea[<-2.699770 6.042115 -0.035543>]
+updateground:{[{172}1<-1.908793 5.382791 0.031571>(m)][{176}1<-3.742208 5.955025 -0.038005>(m)][{177}1<-1.407402 5.971864 -0.012334>(m)][{178}1<-2.699770 6.042115 -0.035543>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1922.7544 1438.0259 -1.571
+robo_position(in visual coord):-2.211974 2.422754(m)
+robot_toward: -0.000204 
+ground:{[{172}1<-1.908793 5.382791 0.031571>(m)][{176}1<-3.742208 5.955025 -0.038005>(m)][{177}1<-1.407402 5.971864 -0.012334>(m)][{178}1<-2.699770 6.042115 -0.035543>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+receiveNewest
+<recv>1922.7639 1438.0590 -1.571
+robo_position(in visual coord):-2.211941 2.422764(m)
+robot_toward: -0.000204 
+4:a[<-1.903616 5.448050 0.016113>]
+updatea[<-3.750238 5.971812 -0.044857>]
+updatea[<-1.402306 5.987171 -0.021376>]
+updatea[<-2.683530 5.964148 -0.023707>]
+updateground:{[{172}1<-1.903616 5.448050 0.016113>(m)][{176}1<-3.750238 5.971812 -0.044857>(m)][{177}1<-1.402306 5.987171 -0.021376>(m)][{178}1<-2.683530 5.964148 -0.023707>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1922.8024 1438.0448 -1.571
+robo_position(in visual coord):-2.211955 2.422802(m)
+robot_toward: -0.000204 
+4:a[<-1.909178 5.346662 0.044569>]
+updatea[<-3.734231 5.936017 -0.035386>]
+updatea[<-1.399396 6.007152 -0.022210>]
+updatea[<-2.688397 5.984520 -0.025751>]
+updateground:{[{172}1<-1.909178 5.346662 0.044569>(m)][{176}1<-3.734231 5.936017 -0.035386>(m)][{177}1<-1.399396 6.007152 -0.022210>(m)][{178}1<-2.688397 5.984520 -0.025751>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1922.7893 1438.0427 -1.571
+robo_position(in visual coord):-2.211957 2.422789(m)
+robot_toward: -0.000204 
+4:a[<-1.913001 5.453619 0.024330>]
+updatea[<-3.724927 5.918620 -0.030755>]
+updatea[<-1.406687 5.992293 -0.013822>]
+updatea[<-2.686354 5.966965 -0.019570>]
+updateground:{[{172}1<-1.913001 5.453619 0.024330>(m)][{176}1<-3.724927 5.918620 -0.030755>(m)][{177}1<-1.406687 5.992293 -0.013822>(m)][{178}1<-2.686354 5.966965 -0.019570>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1922.8376 1438.0535 -1.571
+robo_position(in visual coord):-2.211946 2.422838(m)
+robot_toward: -0.000204 
+ground:{[{172}1<-1.913001 5.453619 0.024330>(m)][{176}1<-3.724927 5.918620 -0.030755>(m)][{177}1<-1.406687 5.992293 -0.013822>(m)][{178}1<-2.686354 5.966965 -0.019570>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+<send>F
+<recv>Q
+<send>Q
+receiveNewest
+<recv>3652.2566 1634.5323 -2.137
+robo_position(in visual coord):-2.015468 4.152257(m)
+robot_toward: -0.566204 
+ground:{[{172}1<-1.913001 5.453619 0.024330>(m)][{176}1<-3.724927 5.918620 -0.030755>(m)][{177}1<-1.406687 5.992293 -0.013822>(m)][{178}1<-2.686354 5.966965 -0.019570>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+MOVE_TO_OBSERVE_BUCKET
+<send>f

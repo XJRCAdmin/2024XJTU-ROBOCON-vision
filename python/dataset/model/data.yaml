@@ -1,0 +1,6 @@
+train: /home/deh/下载/yolov8/MakeDataset/dataset/ballData/train/images
+test: /home/deh/下载/yolov8/MakeDataset/dataset/ballData/test/images
+val: /home/deh/下载/yolov8/MakeDataset/dataset/ballData/val/images
+nc: 1
+names: ['redball']
+

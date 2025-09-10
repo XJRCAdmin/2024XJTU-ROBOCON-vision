@@ -1,0 +1,677 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "/home/rc/Projects/yolov8/yolov8/bin/app_yolov8_add_for_6_7_temp"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"target_link_libraries",
+			"FLOpenCV",
+			"FLrealsense2",
+			"set_target_properties",
+			"include",
+			"find_package",
+			"FLcuda",
+			"_CUDAToolkit_find_and_add_import_lib",
+			"FLTensorRT",
+			"set_property",
+			"_pkg_create_imp_target",
+			"_pkg_recalculate",
+			"pkg_check_modules",
+			"FLpython3",
+			"add_definitions",
+			"target_include_directories",
+			"FLcommon",
+			"FLboost"
+		],
+		"files" : 
+		[
+			"src/app_yolov8_add_for_6_7_temp/CMakeLists.txt",
+			"CMakeLists.txt",
+			"/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake",
+			"/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake",
+			"include/tensorrt/CMakeLists.txt",
+			"tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindCUDAToolkit.cmake",
+			"tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindThreads.cmake",
+			"tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 16,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 24,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 25,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 26,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 27,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 18,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 32,
+				"parent" : 6
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 19,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 67,
+				"parent" : 8
+			},
+			{
+				"file" : 1
+			},
+			{
+				"command" : 6,
+				"file" : 1,
+				"line" : 63,
+				"parent" : 10
+			},
+			{
+				"file" : 3,
+				"parent" : 11
+			},
+			{
+				"command" : 5,
+				"file" : 3,
+				"line" : 35,
+				"parent" : 12
+			},
+			{
+				"file" : 2,
+				"parent" : 13
+			},
+			{
+				"command" : 4,
+				"file" : 2,
+				"line" : 84,
+				"parent" : 14
+			},
+			{
+				"file" : 4
+			},
+			{
+				"command" : 7,
+				"file" : 4,
+				"line" : 23,
+				"parent" : 16
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 118,
+				"parent" : 17
+			},
+			{
+				"command" : 6,
+				"file" : 1,
+				"line" : 104,
+				"parent" : 10
+			},
+			{
+				"file" : 5,
+				"parent" : 19
+			},
+			{
+				"command" : 8,
+				"file" : 5,
+				"line" : 1187,
+				"parent" : 20
+			},
+			{
+				"command" : 1,
+				"file" : 5,
+				"line" : 1120,
+				"parent" : 21
+			},
+			{
+				"command" : 9,
+				"file" : 4,
+				"line" : 24,
+				"parent" : 16
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 58,
+				"parent" : 23
+			},
+			{
+				"command" : 6,
+				"file" : 5,
+				"line" : 1150,
+				"parent" : 20
+			},
+			{
+				"file" : 6,
+				"parent" : 25
+			},
+			{
+				"command" : 10,
+				"file" : 6,
+				"line" : 238,
+				"parent" : 26
+			},
+			{
+				"command" : 14,
+				"file" : 0,
+				"line" : 22,
+				"parent" : 0
+			},
+			{
+				"command" : 13,
+				"file" : 1,
+				"line" : 146,
+				"parent" : 28
+			},
+			{
+				"command" : 12,
+				"file" : 7,
+				"line" : 849,
+				"parent" : 29
+			},
+			{
+				"command" : 11,
+				"file" : 7,
+				"line" : 339,
+				"parent" : 30
+			},
+			{
+				"command" : 10,
+				"file" : 7,
+				"line" : 320,
+				"parent" : 31
+			},
+			{
+				"command" : 15,
+				"file" : 1,
+				"line" : 9,
+				"parent" : 10
+			},
+			{
+				"command" : 17,
+				"file" : 0,
+				"line" : 20,
+				"parent" : 0
+			},
+			{
+				"command" : 16,
+				"file" : 1,
+				"line" : 128,
+				"parent" : 34
+			},
+			{
+				"command" : 18,
+				"file" : 0,
+				"line" : 21,
+				"parent" : 0
+			},
+			{
+				"command" : 16,
+				"file" : 1,
+				"line" : 134,
+				"parent" : 36
+			},
+			{
+				"command" : 16,
+				"file" : 1,
+				"line" : 31,
+				"parent" : 6
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 147,
+				"parent" : 28
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-std=c++17 -pthread -g -std=c++17   -std=c++17 -std=c++17"
+				},
+				{
+					"backtrace" : 4,
+					"fragment" : "-pthread"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 33,
+					"define" : "API_EXPORTS"
+				},
+				{
+					"backtrace" : 9,
+					"define" : "ELPP_NO_DEFAULT_LOG_FILE"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 35,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/TensorRT-8.5.1.7/targets/x86_64-linux-gnu/samples/common"
+				},
+				{
+					"backtrace" : 37,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/boost_1_83_0"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/home/rc/Projects/yolov8/yolov8/include/botsort/include"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "/home/rc/Projects/yolov8/yolov8/include/tensorrt/include"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/TensorRT-8.5.1.7/targets/x86_64-linux-gnu/include"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "/home/rc/Projects/yolov8/yolov8/include/serial/include"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/home/rc/Projects/yolov8/yolov8/include/stable_headers/include"
+				},
+				{
+					"backtrace" : 38,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build"
+				},
+				{
+					"backtrace" : 38,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/include"
+				},
+				{
+					"backtrace" : 38,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/core/include"
+				},
+				{
+					"backtrace" : 38,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/flann/include"
+				},
+				{
+					"backtrace" : 38,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/imgproc/include"
+				},
+				{
+					"backtrace" : 38,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/ml/include"
+				},
+				{
+					"backtrace" : 38,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/photo/include"
+				},
+				{
+					"backtrace" : 38,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/dnn/include"
+				},
+				{
+					"backtrace" : 38,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/features2d/include"
+				},
+				{
+					"backtrace" : 38,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/imgcodecs/include"
+				},
+				{
+					"backtrace" : 38,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/videoio/include"
+				},
+				{
+					"backtrace" : 38,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/calib3d/include"
+				},
+				{
+					"backtrace" : 38,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/highgui/include"
+				},
+				{
+					"backtrace" : 38,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/objdetect/include"
+				},
+				{
+					"backtrace" : 38,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/stitching/include"
+				},
+				{
+					"backtrace" : 38,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/ts/include"
+				},
+				{
+					"backtrace" : 38,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/video/include"
+				},
+				{
+					"backtrace" : 38,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/videostab/include"
+				},
+				{
+					"backtrace" : 38,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/gapi/include"
+				},
+				{
+					"backtrace" : 39,
+					"isSystem" : true,
+					"path" : "/home/rc/robocon/python/pyVenv/venvs/yolov8/include/python3.11"
+				},
+				{
+					"backtrace" : 2,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/eigen"
+				},
+				{
+					"backtrace" : 3,
+					"isSystem" : true,
+					"path" : "/usr/local/cuda/targets/x86_64-linux/include"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					7
+				],
+				"standard" : "17"
+			},
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "botsort::@0eea7d8453fd72d4658e"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "serial::@064f69b52161c0422974"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "stable_headers::@e651d172e15f13886b33"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "tensorrt::@55aac7d20bbd2b4bd43b"
+		}
+	],
+	"id" : "app_yolov8_add_for_6_7_temp::@27c1ea80816a97a4222e",
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-std=c++17 -pthread -g",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "-Wl,-rpath,/home/rc/Projects/yolov8/yolov8/build/include/botsort:/home/rc/Projects/yolov8/yolov8/build/include/tensorrt:/home/rc/Projects/yolov8/yolov8/build/include/serial:/home/rc/Projects/yolov8/yolov8/build/include/stable_headers:/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib:/home/rc/Projects/yolov8/yolov8/3rdparty/TensorRT-8.5.1.7/targets/x86_64-linux-gnu/lib:/home/rc/robocon/python/pyVenv/venvs/yolov8/lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "../../include/botsort/libbotsort.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "../../include/tensorrt/libtensorrt.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "../../include/serial/libserial.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "../../include/stable_headers/libstable_headers.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_gapi.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_highgui.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_ml.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_objdetect.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_stitching.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_videostab.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_photo.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_video.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_calib3d.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_dnn.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_features2d.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_flann.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_videoio.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_imgcodecs.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_imgproc.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_core.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 9,
+				"fragment" : "/usr/lib/x86_64-linux-gnu/librealsense2.so.2.55.1",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 15,
+				"fragment" : "/usr/lib/x86_64-linux-gnu/librsutils.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 18,
+				"fragment" : "/usr/local/cuda-11.8/targets/x86_64-linux/lib/libcudart.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 18,
+				"fragment" : "/usr/local/cuda-11.8/targets/x86_64-linux/lib/libcublas.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 22,
+				"fragment" : "/usr/local/cuda-11.8/targets/x86_64-linux/lib/libculibos.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 18,
+				"fragment" : "/usr/local/cuda-11.8/targets/x86_64-linux/lib/libcublasLt.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 24,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/TensorRT-8.5.1.7/targets/x86_64-linux-gnu/lib/libnvinfer.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 24,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/TensorRT-8.5.1.7/targets/x86_64-linux-gnu/lib/libnvinfer_plugin.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 24,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/TensorRT-8.5.1.7/targets/x86_64-linux-gnu/lib/libnvonnxparser.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 24,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/TensorRT-8.5.1.7/targets/x86_64-linux-gnu/lib/libnvcaffe_parser.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 27,
+				"fragment" : "-lpthread",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 32,
+				"fragment" : "/home/rc/robocon/python/pyVenv/venvs/yolov8/lib/libpython3.11.so",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "app_yolov8_add_for_6_7_temp",
+	"nameOnDisk" : "app_yolov8_add_for_6_7_temp",
+	"paths" : 
+	{
+		"build" : "src/app_yolov8_add_for_6_7_temp",
+		"source" : "src/app_yolov8_add_for_6_7_temp"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/app_yolov8_add_for_6_7_temp/app_yolov8_add_for_6_7_temp.cpp",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "EXECUTABLE"
+}

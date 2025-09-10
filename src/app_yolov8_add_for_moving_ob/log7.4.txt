@@ -1,0 +1,1786 @@
+-------------------------is_protect is: 0------------------------------
+244222071048
+239122071391
+233622073892
+Start To Init YOLO
+[07/05/2024-19:06:43] [I] [TRT] Loaded engine size: 125 MiB
+[07/05/2024-19:06:43] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +10, GPU +10, now: CPU 257, GPU 415 (MiB)
+[07/05/2024-19:06:43] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in engine deserialization: CPU +0, GPU +125, now: CPU 0, GPU 125 (MiB)
+[07/05/2024-19:06:43] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +0, GPU +8, now: CPU 258, GPU 417 (MiB)
+[07/05/2024-19:06:43] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +171, now: CPU 0, GPU 296 (MiB)
+Dynamic Batches On
+[07/05/2024-19:06:43] [I] the engine's info:
+[07/05/2024-19:06:43] [I] idx = 0, images: 1, 3, 640, 640, 
+[07/05/2024-19:06:43] [I] idx = 1, output0: 1, 7, 8400, 
+[07/05/2024-19:06:43] [I] the context's info:
+[07/05/2024-19:06:43] [I] idx = 0, images: 1, 3, 640, 640, 
+[07/05/2024-19:06:43] [I] idx = 1, output0: 1, 7, 8400, 
+[07/05/2024-19:06:43] [I] 1
+Initialization of YOLO finished
+Start To Init BotSORT Tracker
+Re-ID module disabled
+Using SparseOptFlow for GMC
+Re-ID module disabled
+Using SparseOptFlow for GMC
+Initialization of BotSORT Tracker finished
+UNDERPAN CLEAR!
+<recv>-1860.5 1857.0 1.5428
+UPPERLAYER CLEAR!
+Starting to load Python...
+Python Loaded
+Reach 3 area
+<<<<<<<<<<<<<<<<<<<<<<<while front>>>>>>>>>>>>>>>>>>>>>>>>>
+<send>f
+<recv>T
+<send>T
+receiveNewest
+<recv>-1864.4 1855.7 1.5428
+robo_position(in visual coord):-2.175700 2.364400(m)
+robot_toward: -0.027996 
+11:a[<0 -3.001484 6.145289 0.096958>]
+updatea[<1 -0.401558 6.061419 0.117804>]
+updatea[<2 -2.941015 5.271211 0.078535>]
+updatea[<0 -2.343307 6.064546 0.103072>]
+updatea[<1 -3.412515 5.332675 0.040090>]
+updatea[<1 -2.673819 5.215528 0.065082>]
+updatea[<1 -2.700791 4.498820 0.076886>]
+updatea[<0 -2.051976 5.301189 0.125542>]
+updatea[<1 -1.791191 5.353908 0.079463>]
+updatea[<2 -2.312022 4.851235 0.053897>]
+updatea[<2 -1.999798 5.241454 0.072649>]
+updateground:{[{1}0<-3.001484 6.145289 0.096958>(m)][{2}1<-0.401558 6.061419 0.117804>(m)][{3}2<-2.941015 5.271211 0.078535>(m)][{4}0<-2.343307 6.064546 0.103072>(m)][{5}1<-3.412515 5.332675 0.040090>(m)][{6}1<-2.673819 5.215528 0.065082>(m)][{7}1<-2.700791 4.498820 0.076886>(m)][{8}0<-2.051976 5.301189 0.125542>(m)][{9}1<-1.791191 5.353908 0.079463>(m)][{10}2<-2.312022 4.851235 0.053897>(m)][{11}2<-1.999798 5.241454 0.072649>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>-1864.4 1855.7 1.5428
+robo_position(in visual coord):-2.175700 2.364400(m)
+robot_toward: -0.027996 
+11:a[<0 -3.007107 6.165594 0.093840>]
+a[<1 -0.400099 6.061680 0.118326>]
+updatea[<2 -2.949020 5.296318 0.073616>]
+updatea[<0 -2.344803 6.083653 0.100082>]
+updatea[<1 -3.382332 5.269037 0.053373>]
+updatea[<1 -2.662539 5.167976 0.075298>]
+updatea[<1 -2.714172 4.541374 0.065913>]
+updatea[<0 -2.051960 5.301119 0.125421>]
+updatea[<1 -1.791854 5.340349 0.081956>]
+updatea[<2 -2.310774 4.842116 0.056169>]
+updatea[<2 -1.999735 5.253959 0.070302>]
+updateground:{[{2}1<-0.400099 6.061680 0.118326>(m)][{3}2<-2.949020 5.296318 0.073616>(m)][{4}0<-2.344803 6.083653 0.100082>(m)][{5}1<-3.382332 5.269037 0.053373>(m)][{6}1<-2.662539 5.167976 0.075298>(m)][{7}1<-2.714172 4.541374 0.065913>(m)][{8}0<-2.051960 5.301119 0.125421>(m)][{9}1<-1.791854 5.340349 0.081956>(m)][{10}2<-2.310774 4.842116 0.056169>(m)][{11}2<-1.999735 5.253959 0.070302>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:6
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+Send UnderPan: -4342.115723 1960.774170
+Send UpperPan: p
+<send>x-4342y+1960%
+<send>p
+receiveNewest
+<recv>-1907.9 1858.6 1.5535
+robo_position(in visual coord):-2.178600 2.407900(m)
+robot_toward: -0.017296 
+11:a[<0 -3.017564 6.134431 0.097312>]
+updatea[<1 -0.426908 6.183628 0.182119>]
+a[<2 -2.961380 5.299308 0.066737>]
+updatea[<0 -2.383639 6.215354 0.100445>]
+a[<1 -2.711221 5.311785 0.047838>]
+updatea[<1 -2.718010 4.539915 0.068916>]
+updatea[<0 -2.082114 5.459022 0.119667>]
+updatea[<1 -1.814650 5.482164 0.087757>]
+updatea[<2 -2.323918 4.823446 0.075740>]
+updatea[<2 -2.024868 5.295110 0.087521>]
+updatea[<0 -0.861584 6.068067 0.120970>]
+updateground:{[{1}0<-3.017564 6.134431 0.097312>(m)][{3}2<-2.961380 5.299308 0.066737>(m)][{6}1<-2.711221 5.311785 0.047838>(m)][{7}1<-2.718010 4.539915 0.068916>(m)][{8}0<-2.082114 5.459022 0.119667>(m)][{9}1<-1.814650 5.482164 0.087757>(m)][{10}2<-2.323918 4.823446 0.075740>(m)][{11}2<-2.024868 5.295110 0.087521>(m)][{12}0<-0.861584 6.068067 0.120970>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:4
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+Send UnderPan: -4323.446289 1973.918457
+Send UpperPan: p
+<send>x-4323y+1973%
+<send>p
+receiveNewest
+<recv>-3925.9 1968.4 1.6687
+robo_position(in visual coord):-2.288400 4.425900(m)
+robot_toward: 0.097904 
+Warning: Could not estimate affine matrix
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+<send>F
+<recv>T
+<send>T
+receiveNewest
+<recv>-3613.3 1568.7 1.5930
+robo_position(in visual coord):-1.888700 4.113300(m)
+robot_toward: 0.022204 
+Warning: Could not estimate affine matrix
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>-3608.4 1567.9 1.5923
+robo_position(in visual coord):-1.887900 4.108400(m)
+robot_toward: 0.021504 
+7:a[<0 -0.914122 5.720538 0.156262>]
+updatea[<0 -2.279600 5.933149 0.151285>]
+updatea[<0 -1.194271 5.788555 0.168477>]
+updatea[<1 -1.740929 5.268887 0.118953>]
+updatea[<2 -1.914302 5.098190 0.131823>]
+updatea[<0 -1.974417 5.273720 0.160019>]
+updatea[<1 -2.004531 4.925223 0.125665>]
+updateground:{[{20}0<-0.914122 5.720538 0.156262>(m)][{21}0<-2.279600 5.933149 0.151285>(m)][{22}0<-1.194271 5.788555 0.168477>(m)][{23}1<-1.740929 5.268887 0.118953>(m)][{24}2<-1.914302 5.098190 0.131823>(m)][{25}0<-1.974417 5.273720 0.160019>(m)][{26}1<-2.004531 4.925223 0.125665>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:5
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+Send UnderPan: -4425.222656 1654.530884
+Send UpperPan: p
+<send>x-4425y+1654%
+<send>p
+receiveNewest
+<recv>-3650.0 1575.1 1.5871
+robo_position(in visual coord):-1.895100 4.150000(m)
+robot_toward: 0.016304 
+6:a[<0 -0.912861 5.714379 0.160357>]
+updatea[<0 -2.273850 5.972741 0.144224>]
+updatea[<0 -1.175602 5.822174 0.160457>]
+updatea[<1 -1.733162 5.284887 0.117717>]
+updatea[<2 -1.887578 5.149689 0.129939>]
+updatea[<0 -1.967838 5.288398 0.154424>]
+updateground:{[{20}0<-0.912861 5.714379 0.160357>(m)][{21}0<-2.273850 5.972741 0.144224>(m)][{22}0<-1.175602 5.822174 0.160457>(m)][{23}1<-1.733162 5.284887 0.117717>(m)][{24}2<-1.887578 5.149689 0.129939>(m)][{25}0<-1.967838 5.288398 0.154424>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:5
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+Send UnderPan: -4649.688965 1537.577881
+Send UpperPan: p
+<send>x-4649y+1537%
+<send>p
+receiveNewest
+<recv>-4040.7 1641.7 1.5893
+robo_position(in visual coord):-1.961700 4.540700(m)
+robot_toward: 0.018504 
+Warning: Could not estimate affine matrix
+1:a[<0 -1.952597 5.318195 0.131009>]
+updateground:{[{27}0<-1.952597 5.318195 0.131009>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:0
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+Send UnderPan: -4818.195312 1602.597290
+Send UpperPan: r
+<send>x-4818y+1602%
+<send>r
+receiveNewest
+<recv>-4275.3 1554.8 1.5818
+robo_position(in visual coord):-1.874800 4.775300(m)
+robot_toward: 0.011004 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-4364.3 1585.2 1.5830
+robo_position(in visual coord):-1.905200 4.864300(m)
+robot_toward: 0.012204 
+1:a[<0 -2.263955 5.920339 0.145429>]
+updateground:{[{33}0<-2.263955 5.920339 0.145429>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:0
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+<recv>Q
+<send>Q
+MOVE_TO_OBSERVE_BUCKET
+<send>f
+<recv>T
+<send>T
+MOVE_2_BUCKET
+Send UnderPan: 375.000000 1650.000000
+<send>x+0375y+1650%
+<recv>T
+<recv>W
+<send>W
+<send>f
+<recv>T
+<send>T
+receiveNewest
+<recv>-1863.2 1810.4 1.6340
+robo_position(in visual coord):-2.130400 2.363200(m)
+robot_toward: 0.063204 
+Warning: Could not estimate affine matrix
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>-1863.6 1810.4 1.6336
+robo_position(in visual coord):-2.130400 2.363600(m)
+robot_toward: 0.062804 
+9:a[<2 -2.908320 5.311482 0.115251>]
+updatea[<1 -0.405003 6.139528 0.118510>]
+updatea[<2 -3.556910 5.599918 0.068359>]
+updatea[<1 -0.875868 5.817624 0.123243>]
+updatea[<2 -2.437035 4.449729 0.046362>]
+updatea[<1 -1.399202 6.075133 0.115273>]
+updatea[<1 -2.495901 5.272984 0.079868>]
+updatea[<1 -2.805090 5.214073 0.083644>]
+updatea[<2 -3.068941 5.236276 0.078707>]
+updateground:{[{37}2<-2.908320 5.311482 0.115251>(m)][{38}1<-0.405003 6.139528 0.118510>(m)][{39}2<-3.556910 5.599918 0.068359>(m)][{40}1<-0.875868 5.817624 0.123243>(m)][{41}2<-2.437035 4.449729 0.046362>(m)][{42}1<-1.399202 6.075133 0.115273>(m)][{43}1<-2.495901 5.272984 0.079868>(m)][{44}1<-2.805090 5.214073 0.083644>(m)][{45}2<-3.068941 5.236276 0.078707>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————MotionLess————————————————
+receiveNewest
+<recv>-1861.1 1810.2 1.6338
+robo_position(in visual coord):-2.130200 2.361100(m)
+robot_toward: 0.063004 
+9:a[<1 -0.409696 6.129516 0.105379>]
+updatea[<2 -3.527073 5.537696 0.084312>]
+updatea[<1 -0.819813 6.006301 0.081112>]
+updatea[<2 -2.399496 4.453886 0.039857>]
+updatea[<1 -1.402969 6.046927 0.108935>]
+updatea[<1 -2.465826 5.247442 0.084842>]
+updatea[<1 -2.815539 5.175027 0.091802>]
+updatea[<2 -3.087837 5.263079 0.081704>]
+updatea[<0 -2.977161 6.074755 0.102710>]
+updateground:{[{38}1<-0.409696 6.129516 0.105379>(m)][{39}2<-3.527073 5.537696 0.084312>(m)][{40}1<-0.819813 6.006301 0.081112>(m)][{41}2<-2.399496 4.453886 0.039857>(m)][{42}1<-1.402969 6.046927 0.108935>(m)][{43}1<-2.465826 5.247442 0.084842>(m)][{44}1<-2.815539 5.175027 0.091802>(m)][{45}2<-3.087837 5.263079 0.081704>(m)][{6}0<-2.977161 6.074755 0.102710>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>-1860.6 1810.2 1.6338
+robo_position(in visual coord):-2.130200 2.360600(m)
+robot_toward: 0.063004 
+10:a[<1 -0.454200 6.273271 0.133594>]
+a[<2 -3.544646 5.573194 0.026455>]
+updatea[<1 -0.870861 6.099162 0.104065>]
+updatea[<1 -1.435425 6.193020 0.101878>]
+a[<1 -2.466883 5.306089 0.063200>]
+updatea[<1 -2.834133 5.146245 0.068942>]
+updatea[<2 -3.114605 5.314189 0.045839>]
+updatea[<0 -2.348563 6.085194 0.093069>]
+updatea[<0 -3.654776 5.527544 0.081553>]
+updatea[<1 -2.986372 6.080016 0.075673>]
+updateground:{[{39}2<-3.544646 5.573194 0.026455>(m)][{40}1<-0.870861 6.099162 0.104065>(m)][{43}1<-2.466883 5.306089 0.063200>(m)][{44}1<-2.834133 5.146245 0.068942>(m)][{45}2<-3.114605 5.314189 0.045839>(m)][{46}0<-2.348563 6.085194 0.093069>(m)][{47}0<-3.654776 5.527544 0.081553>(m)][{6}1<-2.986372 6.080016 0.075673>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:6
+MOVE_2_BALL
+Send UnderPan: -5027.543457 3334.776123
+Send UpperPan: r
+<send>x-5027y+3334%
+<send>r
+receiveNewest
+<recv>-1887.2 1817.2 1.6300
+robo_position(in visual coord):-2.137200 2.387200(m)
+robot_toward: 0.059204 
+9:a[<2 -3.438694 5.403436 0.075373>]
+updatea[<1 -2.408737 5.354338 0.068927>]
+updatea[<1 -2.847242 5.223851 0.060252>]
+updatea[<2 -3.114906 5.368975 0.062606>]
+updatea[<0 -2.304554 6.098648 0.103174>]
+updatea[<0 -3.619936 5.497983 0.089421>]
+updatea[<1 -2.952393 6.098678 0.091618>]
+updatea[<2 -2.251715 4.332025 0.063240>]
+updatea[<1 -0.858024 5.868805 0.113525>]
+updateground:{[{39}2<-3.438694 5.403436 0.075373>(m)][{43}1<-2.408737 5.354338 0.068927>(m)][{44}1<-2.847242 5.223851 0.060252>(m)][{45}2<-3.114906 5.368975 0.062606>(m)][{46}0<-2.304554 6.098648 0.103174>(m)][{47}0<-3.619936 5.497983 0.089421>(m)][{6}1<-2.952393 6.098678 0.091618>(m)][{48}2<-2.251715 4.332025 0.063240>(m)][{12}1<-0.858024 5.868805 0.113525>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:5
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+Send UnderPan: -4997.983398 3299.936279
+Send UpperPan: r
+<send>x-4997y+3299%
+<send>r
+receiveNewest
+<recv>-4913.3 2725.0 -3.1066
+robo_position(in visual coord):-3.045000 5.413300(m)
+robot_toward: -4.677396 
+Warning: Could not estimate affine matrix
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-4938.7 2785.3 -3.1058
+robo_position(in visual coord):-3.105300 5.438700(m)
+robot_toward: -4.676596 
+2:a[<2 -3.917993 5.881830 0.158128>]
+updatea[<1 -3.934764 5.141799 0.137026>]
+updateground:{[{53}2<-3.917993 5.881830 0.158128>(m)][{54}1<-3.934764 5.141799 0.137026>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-4958.3 2858.5 -3.1103
+robo_position(in visual coord):-3.178500 5.458300(m)
+robot_toward: -4.681096 
+1:a[<1 -3.959874 5.168438 0.129295>]
+updateground:{[{54}1<-3.959874 5.168438 0.129295>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-4971.9 2928.5 -3.1095
+robo_position(in visual coord):-3.248500 5.471900(m)
+robot_toward: -4.680296 
+1:a[<2 -3.899596 5.889783 0.138795>]
+updateground:{[{57}2<-3.899596 5.889783 0.138795>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-4979.5 2995.4 -3.1001
+robo_position(in visual coord):-3.315400 5.479500(m)
+robot_toward: -4.670897 
+1:a[<2 -3.897675 5.899982 0.134322>]
+updateground:{[{57}2<-3.897675 5.899982 0.134322>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-4977.1 3052.9 -3.0699
+robo_position(in visual coord):-3.372900 5.477100(m)
+robot_toward: -4.640697 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-4975.3 3111.3 -3.1083
+robo_position(in visual coord):-3.431300 5.475300(m)
+robot_toward: -4.679096 
+1:a[<2 -3.911741 5.930659 0.144304>]
+updateground:{[{61}2<-3.911741 5.930659 0.144304>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-4978.3 3134.5 -3.1041
+robo_position(in visual coord):-3.454500 5.478300(m)
+robot_toward: -4.674896 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-4983.7 3163.1 -3.0979
+robo_position(in visual coord):-3.483100 5.483700(m)
+robot_toward: -4.668696 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-4991.4 3188.9 -3.0967
+robo_position(in visual coord):-3.508900 5.491400(m)
+robot_toward: -4.667496 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+<recv>Q
+<send>Q
+MOVE_TO_OBSERVE_BUCKET
+<send>f
+<recv>T
+<send>T
+MOVE_2_BUCKET
+Send UnderPan: 375.000000 1650.000000
+<send>x+0375y+1650%
+<recv>W
+<send>W
+<send>f
+<recv>T
+<send>T
+receiveNewest
+<recv>-1849.5 1792.8 1.6184
+robo_position(in visual coord):-2.112800 2.349500(m)
+robot_toward: 0.047604 
+Warning: Could not estimate affine matrix
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>-1852.1 1792.6 1.6185
+robo_position(in visual coord):-2.112600 2.352100(m)
+robot_toward: 0.047704 
+10:a[<2 -3.882947 6.058985 0.112298>]
+updatea[<2 -0.870788 5.580989 0.098541>]
+updatea[<1 -3.857677 5.885200 0.109548>]
+updatea[<1 -2.824543 6.035979 0.101077>]
+updatea[<2 -2.584360 6.057290 0.118110>]
+updatea[<1 -0.388049 6.057037 0.120270>]
+updatea[<1 -1.377545 6.046707 0.110126>]
+updatea[<1 -2.335257 5.160936 0.054771>]
+updatea[<1 -2.465212 5.205435 0.096492>]
+updatea[<2 -2.250741 5.683312 0.093543>]
+updateground:{[{62}2<-3.882947 6.058985 0.112298>(m)][{63}2<-0.870788 5.580989 0.098541>(m)][{64}1<-3.857677 5.885200 0.109548>(m)][{65}1<-2.824543 6.035979 0.101077>(m)][{66}2<-2.584360 6.057290 0.118110>(m)][{67}1<-0.388049 6.057037 0.120270>(m)][{68}1<-1.377545 6.046707 0.110126>(m)][{69}1<-2.335257 5.160936 0.054771>(m)][{70}1<-2.465212 5.205435 0.096492>(m)][{71}2<-2.250741 5.683312 0.093543>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————MotionLess————————————————
+receiveNewest
+<recv>-1848.8 1792.5 1.6186
+robo_position(in visual coord):-2.112500 2.348800(m)
+robot_toward: 0.047804 
+10:a[<2 -0.932245 5.400642 0.117091>]
+updatea[<1 -3.846378 5.863207 0.112555>]
+updatea[<1 -2.838717 6.074002 0.095845>]
+updatea[<2 -2.596493 6.114124 0.107210>]
+updatea[<1 -0.396697 6.036791 0.127349>]
+updatea[<1 -1.376127 6.064357 0.110104>]
+updatea[<1 -2.320015 5.068049 0.076542>]
+updatea[<1 -2.476441 5.189525 0.097650>]
+updatea[<2 -2.252004 5.730048 0.086218>]
+updatea[<0 -0.948163 5.720290 0.147422>]
+updateground:{[{63}2<-0.932245 5.400642 0.117091>(m)][{64}1<-3.846378 5.863207 0.112555>(m)][{65}1<-2.838717 6.074002 0.095845>(m)][{66}2<-2.596493 6.114124 0.107210>(m)][{67}1<-0.396697 6.036791 0.127349>(m)][{68}1<-1.376127 6.064357 0.110104>(m)][{69}1<-2.320015 5.068049 0.076542>(m)][{70}1<-2.476441 5.189525 0.097650>(m)][{71}2<-2.252004 5.730048 0.086218>(m)][{72}0<-0.948163 5.720290 0.147422>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>-1848.7 1792.5 1.6186
+robo_position(in visual coord):-2.112500 2.348700(m)
+robot_toward: 0.047804 
+12:a[<2 -0.951112 5.329375 0.119527>]
+updatea[<1 -3.837008 5.844667 0.113876>]
+updatea[<1 -2.833344 6.033052 0.102726>]
+updatea[<2 -2.599872 6.135221 0.104163>]
+updatea[<1 -0.369216 6.099133 0.123101>]
+updatea[<1 -1.372335 6.086085 0.109554>]
+updatea[<1 -2.309656 5.036512 0.085296>]
+updatea[<1 -2.499712 5.223562 0.088637>]
+updatea[<2 -2.238396 5.648454 0.100102>]
+updatea[<0 -0.939829 5.772594 0.145395>]
+updatea[<0 -1.209445 6.006161 0.105797>]
+updatea[<0 -2.323339 3.251626 0.086446>]
+ground:{[{63}2<-0.951112 5.329375 0.119527>(m)][{64}1<-3.837008 5.844667 0.113876>(m)][{65}1<-2.833344 6.033052 0.102726>(m)][{66}2<-2.599872 6.135221 0.104163>(m)][{67}1<-0.369216 6.099133 0.123101>(m)][{68}1<-1.372335 6.086085 0.109554>(m)][{69}1<-2.309656 5.036512 0.085296>(m)][{70}1<-2.499712 5.223562 0.088637>(m)][{71}2<-2.238396 5.648454 0.100102>(m)][{72}0<-0.939829 5.772594 0.145395>(m)][{73}0<-1.209445 6.006161 0.105797>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:9
+MOVE_2_BALL
+Send UnderPan: -4829.375000 601.112244
+Send UpperPan: p
+<send>x-4829y+0601%
+<send>p
+receiveNewest
+<recv>-1874.0 1785.8 1.6100
+robo_position(in visual coord):-2.105800 2.374000(m)
+robot_toward: 0.039204 
+13:a[<2 -0.871672 5.395133 0.105825>]
+updatea[<1 -3.896824 6.026742 0.074327>]
+updatea[<1 -2.780254 5.965805 0.115063>]
+updatea[<2 -2.571152 6.227841 0.094380>]
+a[<1 -0.368252 5.948258 0.162955>]
+updatea[<1 -1.325444 6.049912 0.125869>]
+updatea[<1 -2.278162 5.108507 0.077236>]
+updatea[<1 -2.484316 5.235407 0.084859>]
+updatea[<2 -2.191919 5.673533 0.097283>]
+updatea[<0 -0.843046 5.934219 0.136888>]
+updatea[<0 -1.175115 5.918254 0.131800>]
+updatea[<0 -1.841841 5.926085 0.088615>]
+updatea[<2 -3.843986 6.025767 0.107053>]
+updateground:{[{63}2<-0.871672 5.395133 0.105825>(m)][{64}1<-3.896824 6.026742 0.074327>(m)][{65}1<-2.780254 5.965805 0.115063>(m)][{67}1<-0.368252 5.948258 0.162955>(m)][{68}1<-1.325444 6.049912 0.125869>(m)][{69}1<-2.278162 5.108507 0.077236>(m)][{70}1<-2.484316 5.235407 0.084859>(m)][{71}2<-2.191919 5.673533 0.097283>(m)][{72}0<-0.843046 5.934219 0.136888>(m)][{73}0<-1.175115 5.918254 0.131800>(m)][{75}0<-1.841841 5.926085 0.088615>(m)][{62}2<-3.843986 6.025767 0.107053>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:10
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+Send UnderPan: -5426.085449 1521.841431
+Send UpperPan: r
+<send>x-5426y+1521%
+<send>r
+receiveNewest
+<recv>-4384.9 653.3 1.5709
+robo_position(in visual coord):-0.973300 4.884900(m)
+robot_toward: 0.000104 
+Warning: Could not estimate affine matrix
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-4406.1 787.7 1.6319
+robo_position(in visual coord):-1.107700 4.906100(m)
+robot_toward: 0.061104 
+Warning: Could not estimate affine matrix
+1:a[<1 -1.296174 5.714690 0.130708>]
+updateground:{[{54}1<-1.296174 5.714690 0.130708>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-4475.2 1073.2 1.7336
+robo_position(in visual coord):-1.393200 4.975200(m)
+robot_toward: 0.162804 
+Warning: Could not estimate affine matrix
+1:a[<0 -1.317227 5.724297 0.123857>]
+updateground:{[{83}0<-1.317227 5.724297 0.123857>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:0
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+<recv>Q
+<send>Q
+MOVE_TO_OBSERVE_BUCKET
+<send>f
+<recv>T
+<send>T
+MOVE_2_BUCKET
+Send UnderPan: 375.000000 1650.000000
+<send>x+0375y+1650%
+<recv>W
+<send>W
+<send>f
+<recv>T
+<send>T
+receiveNewest
+<recv>-1859.2 1793.9 1.6263
+robo_position(in visual coord):-2.113900 2.359200(m)
+robot_toward: 0.055504 
+Warning: Could not estimate affine matrix
+7:a[<0 -3.731527 5.591519 0.126220>]
+updatea[<1 -2.846075 5.979578 0.110243>]
+updatea[<2 -2.608120 6.101017 0.109393>]
+updatea[<1 -1.380382 6.082113 0.110733>]
+updatea[<1 -2.553637 5.304772 0.071145>]
+updatea[<1 -0.929441 5.834921 0.121914>]
+updatea[<2 -3.817322 5.896399 0.133718>]
+updateground:{[{64}0<-3.731527 5.591519 0.126220>(m)][{65}1<-2.846075 5.979578 0.110243>(m)][{66}2<-2.608120 6.101017 0.109393>(m)][{68}1<-1.380382 6.082113 0.110733>(m)][{70}1<-2.553637 5.304772 0.071145>(m)][{72}1<-0.929441 5.834921 0.121914>(m)][{62}2<-3.817322 5.896399 0.133718>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>-1859.0 1793.8 1.6264
+robo_position(in visual coord):-2.113800 2.359000(m)
+robot_toward: 0.055604 
+11:a[<2 -2.113399 5.795540 0.103893>]
+updatea[<1 -3.516620 5.192173 0.069518>]
+updatea[<2 -0.417172 5.956363 0.118739>]
+updatea[<1 -3.713665 5.536970 0.120769>]
+updatea[<1 -2.840404 5.921259 0.119289>]
+updatea[<2 -2.624758 6.164416 0.103040>]
+a[<1 -1.377856 6.109608 0.120231>]
+updatea[<1 -2.535177 5.193409 0.095184>]
+updatea[<0 -0.933631 5.825753 0.138579>]
+updatea[<2 -3.851048 5.949930 0.120155>]
+updatea[<0 -1.237342 5.881479 0.134185>]
+updateground:{[{86}2<-2.113399 5.795540 0.103893>(m)][{87}1<-3.516620 5.192173 0.069518>(m)][{88}2<-0.417172 5.956363 0.118739>(m)][{64}1<-3.713665 5.536970 0.120769>(m)][{65}1<-2.840404 5.921259 0.119289>(m)][{68}1<-1.377856 6.109608 0.120231>(m)][{70}1<-2.535177 5.193409 0.095184>(m)][{72}0<-0.933631 5.825753 0.138579>(m)][{62}2<-3.851048 5.949930 0.120155>(m)][{73}0<-1.237342 5.881479 0.134185>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:9
+MOVE_2_BALL
+Send UnderPan: -5381.479004 917.342529
+Send UpperPan: r
+<send>x-5381y+0917%
+<send>r
+receiveNewest
+<recv>-1883.0 1788.5 1.6195
+robo_position(in visual coord):-2.108500 2.383000(m)
+robot_toward: 0.048704 
+11:a[<2 -2.081002 5.923804 0.082131>]
+updatea[<1 -3.499025 5.264919 0.063835>]
+updatea[<2 -0.362338 6.008745 0.118154>]
+updatea[<1 -3.665453 5.570204 0.116012>]
+updatea[<1 -2.831328 6.082073 0.091207>]
+updatea[<2 -2.580363 6.210708 0.094582>]
+a[<1 -1.338642 6.108147 0.122445>]
+updatea[<1 -2.517592 5.302130 0.069451>]
+updatea[<0 -0.889216 5.859544 0.136465>]
+updatea[<2 -3.774325 5.925820 0.122407>]
+updatea[<0 -1.194710 5.918950 0.134998>]
+updateground:{[{86}2<-2.081002 5.923804 0.082131>(m)][{87}1<-3.499025 5.264919 0.063835>(m)][{88}2<-0.362338 6.008745 0.118154>(m)][{64}1<-3.665453 5.570204 0.116012>(m)][{65}1<-2.831328 6.082073 0.091207>(m)][{68}1<-1.338642 6.108147 0.122445>(m)][{70}1<-2.517592 5.302130 0.069451>(m)][{72}0<-0.889216 5.859544 0.136465>(m)][{62}2<-3.774325 5.925820 0.122407>(m)][{73}0<-1.194710 5.918950 0.134998>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:9
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+Send UnderPan: -5418.950195 874.709961
+Send UpperPan: r
+<send>x-5418y+0874%
+<send>r
+receiveNewest
+<recv>-4582.6 933.2 1.5914
+robo_position(in visual coord):-1.253200 5.082600(m)
+robot_toward: 0.020604 
+Warning: Could not estimate affine matrix
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-4654.5 916.2 1.5891
+robo_position(in visual coord):-1.236200 5.154500(m)
+robot_toward: 0.018304 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-4730.0 901.8 1.5882
+robo_position(in visual coord):-1.221800 5.230000(m)
+robot_toward: 0.017404 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-4693.7 776.5 1.5885
+robo_position(in visual coord):-1.096500 5.193700(m)
+robot_toward: 0.017704 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-4880.7 881.1 1.5881
+robo_position(in visual coord):-1.201100 5.380700(m)
+robot_toward: 0.017304 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-4956.4 878.7 1.5889
+robo_position(in visual coord):-1.198700 5.456400(m)
+robot_toward: 0.018104 
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-5008.5 878.3 1.5901
+robo_position(in visual coord):-1.198300 5.508500(m)
+robot_toward: 0.019304 
+1:a[<0 -1.574657 6.454925 0.100402>]
+ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-5017.9 877.8 1.5905
+robo_position(in visual coord):-1.197800 5.517900(m)
+robot_toward: 0.019704 
+1:a[<0 -1.567827 6.444049 0.097323>]
+ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-5011.0 877.7 1.5922
+robo_position(in visual coord):-1.197700 5.511000(m)
+robot_toward: 0.021404 
+1:a[<0 -1.574603 6.444632 0.087568>]
+ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+<recv>Q
+<send>Q
+MOVE_TO_OBSERVE_BUCKET
+<send>f
+<recv>T
+<send>T
+MOVE_2_BUCKET
+Send UnderPan: 375.000000 2400.000000
+<send>x+0375y+2400%
+<recv>W
+<send>W
+<send>f
+<recv>T
+<send>T
+receiveNewest
+<recv>-1880.1 1799.8 1.5966
+robo_position(in visual coord):-2.119800 2.380100(m)
+robot_toward: 0.025804 
+Warning: Could not estimate affine matrix
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>-1878.6 1799.8 1.5973
+robo_position(in visual coord):-2.119800 2.378600(m)
+robot_toward: 0.026504 
+10:a[<2 -2.601452 6.106814 0.108165>]
+updatea[<2 -2.258661 5.726497 0.091934>]
+updatea[<1 -2.839815 5.953646 0.111904>]
+updatea[<1 -0.375782 6.014142 0.137549>]
+updatea[<2 -0.324307 5.892392 0.128383>]
+updatea[<1 -3.231541 5.201722 0.069972>]
+updatea[<1 -3.637985 5.692852 0.096991>]
+updatea[<1 -2.540920 5.276421 0.071608>]
+updatea[<1 -0.912139 6.114588 0.118086>]
+updatea[<1 -1.417306 5.948047 0.106917>]
+updateground:{[{100}2<-2.601452 6.106814 0.108165>(m)][{101}2<-2.258661 5.726497 0.091934>(m)][{102}1<-2.839815 5.953646 0.111904>(m)][{103}1<-0.375782 6.014142 0.137549>(m)][{104}2<-0.324307 5.892392 0.128383>(m)][{105}1<-3.231541 5.201722 0.069972>(m)][{106}1<-3.637985 5.692852 0.096991>(m)][{107}1<-2.540920 5.276421 0.071608>(m)][{108}1<-0.912139 6.114588 0.118086>(m)][{109}1<-1.417306 5.948047 0.106917>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————MotionLess————————————————
+receiveNewest
+<recv>-1877.0 1799.6 1.5971
+robo_position(in visual coord):-2.119600 2.377000(m)
+robot_toward: 0.026304 
+9:a[<2 -2.612926 6.166768 0.097142>]
+a[<2 -2.263597 5.707552 0.092119>]
+updatea[<1 -2.858999 6.028080 0.098220>]
+updatea[<1 -0.391202 5.990076 0.135999>]
+updatea[<2 -0.290554 5.978148 0.110761>]
+updatea[<0 -3.198028 5.130386 0.083351>]
+updatea[<1 -3.626877 5.691762 0.096883>]
+updatea[<1 -2.535711 5.249291 0.075058>]
+updatea[<1 -1.407387 5.963245 0.099834>]
+updateground:{[{101}2<-2.263597 5.707552 0.092119>(m)][{102}1<-2.858999 6.028080 0.098220>(m)][{103}1<-0.391202 5.990076 0.135999>(m)][{104}2<-0.290554 5.978148 0.110761>(m)][{105}0<-3.198028 5.130386 0.083351>(m)][{106}1<-3.626877 5.691762 0.096883>(m)][{107}1<-2.535711 5.249291 0.075058>(m)][{109}1<-1.407387 5.963245 0.099834>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>-1876.9 1799.7 1.5971
+robo_position(in visual coord):-2.119700 2.376900(m)
+robot_toward: 0.026304 
+10:a[<2 -2.619964 6.209150 0.091015>]
+a[<2 -2.274031 5.773591 0.081106>]
+updatea[<1 -2.859048 6.028138 0.098491>]
+updatea[<1 -0.390196 5.990064 0.136102>]
+updatea[<2 -0.297936 5.959814 0.113523>]
+updatea[<1 -3.213936 5.165160 0.076454>]
+updatea[<1 -3.614872 5.692792 0.098287>]
+updatea[<1 -2.545892 5.299495 0.064617>]
+updatea[<1 -1.395748 5.925597 0.104287>]
+updatea[<0 -3.213498 5.165476 0.076981>]
+updateground:{[{101}2<-2.274031 5.773591 0.081106>(m)][{102}1<-2.859048 6.028138 0.098491>(m)][{103}1<-0.390196 5.990064 0.136102>(m)][{104}2<-0.297936 5.959814 0.113523>(m)][{105}1<-3.213936 5.165160 0.076454>(m)][{106}1<-3.614872 5.692792 0.098287>(m)][{107}1<-2.545892 5.299495 0.064617>(m)][{109}1<-1.395748 5.925597 0.104287>(m)][{110}0<-3.213498 5.165476 0.076981>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:8
+MOVE_2_BALL
+Send UnderPan: -4665.160156 2863.935791
+Send UpperPan: p
+<send>x-4665y+2863%
+<send>p
+receiveNewest
+<recv>-1904.3 1808.6 1.5957
+robo_position(in visual coord):-2.128600 2.404300(m)
+robot_toward: 0.024904 
+9:a[<2 -2.578142 6.133626 0.107638>]
+updatea[<2 -2.246338 5.751606 0.089852>]
+updatea[<1 -2.836908 6.035766 0.097351>]
+updatea[<1 -0.325295 6.033035 0.164297>]
+updatea[<2 -0.251169 5.967394 0.149442>]
+updatea[<1 -3.210924 5.187387 0.064502>]
+updatea[<1 -3.550780 5.617743 0.096329>]
+updatea[<1 -2.551575 5.431979 0.039580>]
+updatea[<1 -1.334656 5.943653 0.121065>]
+updateground:{[{100}2<-2.578142 6.133626 0.107638>(m)][{101}2<-2.246338 5.751606 0.089852>(m)][{102}1<-2.836908 6.035766 0.097351>(m)][{103}1<-0.325295 6.033035 0.164297>(m)][{104}2<-0.251169 5.967394 0.149442>(m)][{105}1<-3.210924 5.187387 0.064502>(m)][{106}1<-3.550780 5.617743 0.096329>(m)][{107}1<-2.551575 5.431979 0.039580>(m)][{109}1<-1.334656 5.943653 0.121065>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+<send>F
+<recv>Q
+<send>Q
+MOVE_TO_OBSERVE_BUCKET
+<send>f
+<recv>T
+<send>T
+MOVE_2_BUCKET
+Send UnderPan: 375.000000 2400.000000
+<send>x+0375y+2400%
+<recv>W
+<send>W
+<send>f
+<recv>T
+<send>T
+receiveNewest
+<recv>-1860.0 1823.1 1.6043
+robo_position(in visual coord):-2.143100 2.360000(m)
+robot_toward: 0.033504 
+6:a[<2 -2.667743 6.185983 0.086387>]
+a[<2 -2.313253 5.737840 0.082049>]
+updatea[<1 -2.894466 5.983118 0.094366>]
+updatea[<1 -3.669771 5.709139 0.079069>]
+updatea[<1 -2.562943 5.191041 0.077983>]
+updatea[<1 -1.396403 6.073188 0.089367>]
+updateground:{[{101}2<-2.313253 5.737840 0.082049>(m)][{102}1<-2.894466 5.983118 0.094366>(m)][{106}1<-3.669771 5.709139 0.079069>(m)][{107}1<-2.562943 5.191041 0.077983>(m)][{109}1<-1.396403 6.073188 0.089367>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>-1858.8 1823.0 1.6045
+robo_position(in visual coord):-2.143000 2.358800(m)
+robot_toward: 0.033704 
+5:a[<2 -2.628204 6.168426 0.095906>]
+a[<2 -2.273549 5.725131 0.091833>]
+updatea[<1 -2.850061 5.929763 0.111714>]
+updatea[<1 -3.632171 5.651709 0.106032>]
+updatea[<1 -2.541181 5.219157 0.081579>]
+updateground:{[{101}2<-2.273549 5.725131 0.091833>(m)][{102}1<-2.850061 5.929763 0.111714>(m)][{106}1<-3.632171 5.651709 0.106032>(m)][{107}1<-2.541181 5.219157 0.081579>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————MotionLess————————————————
+receiveNewest
+<recv>-1855.9 1822.8 1.6044
+robo_position(in visual coord):-2.142800 2.355900(m)
+robot_toward: 0.033604 
+6:a[<2 -2.626552 6.208162 0.089567>]
+a[<2 -2.271999 5.790530 0.079983>]
+updatea[<1 -2.859984 6.004808 0.101130>]
+updatea[<1 -3.682977 5.768067 0.091206>]
+updatea[<1 -2.536575 5.229692 0.080528>]
+updatea[<1 -1.338373 6.029823 0.091887>]
+updateground:{[{101}2<-2.271999 5.790530 0.079983>(m)][{102}1<-2.859984 6.004808 0.101130>(m)][{106}1<-3.682977 5.768067 0.091206>(m)][{107}1<-2.536575 5.229692 0.080528>(m)][{109}1<-1.338373 6.029823 0.091887>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>-1855.9 1822.8 1.6044
+robo_position(in visual coord):-2.142800 2.355900(m)
+robot_toward: 0.033604 
+6:a[<2 -2.619158 6.187816 0.093916>]
+a[<2 -2.257568 5.673722 0.100939>]
+updatea[<1 -2.880698 6.105673 0.086941>]
+updatea[<1 -3.663463 5.735199 0.099174>]
+updatea[<1 -2.531444 5.218088 0.084142>]
+updatea[<1 -1.344799 5.952267 0.102005>]
+updateground:{[{101}2<-2.257568 5.673722 0.100939>(m)][{102}1<-2.880698 6.105673 0.086941>(m)][{106}1<-3.663463 5.735199 0.099174>(m)][{107}1<-2.531444 5.218088 0.084142>(m)][{109}1<-1.344799 5.952267 0.102005>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————MotionLess————————————————
+receiveNewest
+<recv>-1855.9 1822.8 1.6045
+robo_position(in visual coord):-2.142800 2.355900(m)
+robot_toward: 0.033704 
+7:a[<2 -2.607129 6.124843 0.104263>]
+updatea[<2 -2.267925 5.808604 0.079035>]
+updatea[<1 -2.841037 5.948177 0.112096>]
+updatea[<1 -3.654434 5.719368 0.103487>]
+updatea[<1 -2.542696 5.281217 0.072130>]
+updatea[<1 -1.330983 6.029260 0.090320>]
+updatea[<1 -0.362811 6.060928 0.126631>]
+updateground:{[{100}2<-2.607129 6.124843 0.104263>(m)][{101}2<-2.267925 5.808604 0.079035>(m)][{102}1<-2.841037 5.948177 0.112096>(m)][{106}1<-3.654434 5.719368 0.103487>(m)][{107}1<-2.542696 5.281217 0.072130>(m)][{109}1<-1.330983 6.029260 0.090320>(m)][{113}1<-0.362811 6.060928 0.126631>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>-1855.9 1822.8 1.6045
+robo_position(in visual coord):-2.142800 2.355900(m)
+robot_toward: 0.033704 
+7:a[<2 -2.621270 6.209656 0.091907>]
+a[<2 -2.255949 5.674469 0.102139>]
+updatea[<1 -2.840596 5.948482 0.112597>]
+updatea[<1 -3.679660 5.770669 0.095763>]
+updatea[<1 -2.532081 5.230944 0.082484>]
+updatea[<1 -1.354185 5.898007 0.112467>]
+updatea[<1 -0.380904 6.022427 0.133040>]
+updateground:{[{101}2<-2.255949 5.674469 0.102139>(m)][{102}1<-2.840596 5.948482 0.112597>(m)][{106}1<-3.679660 5.770669 0.095763>(m)][{107}1<-2.532081 5.230944 0.082484>(m)][{109}1<-1.354185 5.898007 0.112467>(m)][{113}1<-0.380904 6.022427 0.133040>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————MotionLess————————————————
+<send>F
+<recv>T
+<send>T
+receiveNewest
+<recv>-3569.9 1562.4 1.5843
+robo_position(in visual coord):-1.882400 4.069900(m)
+robot_toward: 0.013504 
+Warning: Could not estimate affine matrix
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>-3568.3 1562.4 1.5847
+robo_position(in visual coord):-1.882400 4.068300(m)
+robot_toward: 0.013904 
+6:a[<2 -2.555969 5.991940 0.164610>]
+updatea[<2 -2.205533 5.532897 0.153163>]
+updatea[<1 -1.324760 5.780864 0.141402>]
+updatea[<0 -2.742174 5.942433 0.127354>]
+updatea[<0 -0.900971 5.964649 0.175490>]
+updatea[<0 -0.724593 5.976780 0.148252>]
+updateground:{[{114}2<-2.555969 5.991940 0.164610>(m)][{115}2<-2.205533 5.532897 0.153163>(m)]
+[{116}1<-1.324760 5.780864 0.141402>(m)]
+
+[{117}0<-2.742174 5.942433 0.127354>(m)]
+
+[{118}0<-0.900971 5.964649 0.175490>(m)][{119}0<-0.724593 5.976780 0.148252>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:3
+MOVE_2_BALL
+Send UnderPan: -5442.433594 2422.173584
+Send UpperPan: r
+<send>x-5442y+2422%
+<send>r
+receiveNewest
+<recv>-3592.5 1572.1 1.5869
+robo_position(in visual coord):-1.892100 4.092500(m)
+robot_toward: 0.016104 
+4:a[<2 -2.556799 6.006318 0.149809>]
+updatea[<2 -2.212664 5.562458 0.135522>]
+updatea[<1 -1.326642 5.759973 0.140871>]
+updatea[<0 -0.899303 5.963429 0.169303>]
+updateground:{[{114}2<-2.556799 6.006318 0.149809>(m)][{115}2<-2.212664 5.562458 0.135522>(m)]
+[{116}1<-1.326642 5.759973 0.140871>(m)][{118}0<-0.899303 5.963429 0.169303>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:3
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+MOVE_2_BALL
+Send UnderPan: -5463.429199 579.302917
+Send UpperPan: r
+<send>x-5463y+0579%
+<send>r
+receiveNewest
+<recv>-4970.8 2417.8 1.5906
+robo_position(in visual coord):-2.737800 5.470800(m)
+robot_toward: 0.019804 
+Warning: Could not estimate affine matrix
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-4985.3 2320.6 1.5247
+robo_position(in visual coord):-2.640600 5.485300(m)
+robot_toward: -0.046096 
+Warning: Could not estimate affine matrix
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-5003.0 2081.1 1.4746
+robo_position(in visual coord):-2.401100 5.503000(m)
+robot_toward: -0.096196 
+Warning: Could not estimate affine matrix
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-5037.4 1780.6 1.4617
+robo_position(in visual coord):-2.100600 5.537400(m)
+robot_toward: -0.109096 
+Warning: Could not estimate affine matrix
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-5113.1 1478.1 1.4139
+robo_position(in visual coord):-1.798100 5.613100(m)
+robot_toward: -0.156896 
+Warning: Could not estimate affine matrix
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:-1
+————————————————Motion————————————————
+receiveNewest
+<recv>-5156.7 1359.9 1.3146
+robo_position(in visual coord):-1.679900 5.656700(m)
+robot_toward: -0.256196 
+Warning: Could not estimate affine matrix
+0:ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+<recv>Q
+<send>Q
+MOVE_TO_OBSERVE_BUCKET
+<s<recv>Q �
+<recv>Q
+<recv>Q
+<recv>Q
+<recv>Q
+<recv>Q
+<recv>Q
+<recv>Q
+<recv>Q
+<recv>Q
+<recv>Q
+<recv>Q

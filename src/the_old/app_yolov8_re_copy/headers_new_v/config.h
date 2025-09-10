@@ -1,0 +1,59 @@
+// this cpp header file hold infomation 
+#pragma once 
+
+// map info
+struct FieldInfo{
+    float bucket_coord[5][2];
+	float slope_lrtb[4]; // left_right_top_bottom
+};
+// camera info
+/*camera_toward[0]: 绕x轴旋转， camera_toward[1]：绕z轴旋转，角度按照左手螺旋确定正负*/
+struct CameraOnRobotInfo
+{
+   float camera_coord[3];
+   float camera_toward[3];
+};
+// realtime robot info from serial
+struct RobotPosture{
+    float robot_coord[2];
+    float robot_toward;
+};
+
+//  ================================================================
+
+const float PI=3.1415926f;
+
+// gobal constants and preseted params
+// 单位: 米
+constexpr float ballRadius      = 0.095;
+constexpr float BucketHeight    = 0.425;  
+constexpr float BucketRadius    = 0.125;
+constexpr float robot_half_width = 0.2; // 未确定，估计中
+
+const FieldInfo Field{
+    .bucket_coord = {
+        {0.5 ,0},
+        {1.25, 0},
+        {2, 0},
+        {2.75, 0},
+        {3.5 ,0}
+    }
+};
+
+
+CameraOnRobotInfo CamFrontInfo{
+    .camera_coord = {-0.21384, 0.04669, 0.67},
+    .camera_toward = {-17/180*PI, 0, PI}
+},
+CamBackInfo{
+    .camera_coord = {},
+    .camera_toward = {}
+};
+
+// global variants
+
+unsigned int buckets_state[5][3] = {};
+RobotPosture R2Pos{
+    .robot_coord = {0, 0},
+    .robot_toward = 0
+};

@@ -1,0 +1,14 @@
+names:
+- '0'
+- '1'
+- '2'
+nc: 3
+roboflow:
+  license: CC BY 4.0
+  project: 2024rc_yolov8_od_v2
+  url: https://universe.roboflow.com/yolov8-inuiq/2024rc_yolov8_od_v2/dataset/8
+  version: 8
+  workspace: yolov8-inuiq
+test: ./test/images
+train: ./train/images
+val: ./valid/images

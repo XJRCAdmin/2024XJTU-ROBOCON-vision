@@ -1,0 +1,253 @@
+-------------------------is_protect is: 0------------------------------
+244222071048
+239122071391
+233622073892
+Start To Init YOLO
+[07/02/2024-03:17:22] [I] [TRT] Loaded engine size: 125 MiB
+[07/02/2024-03:17:22] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +11, GPU +10, now: CPU 256, GPU 415 (MiB)
+[07/02/2024-03:17:22] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in engine deserialization: CPU +0, GPU +125, now: CPU 0, GPU 125 (MiB)
+[07/02/2024-03:17:22] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +1, GPU +8, now: CPU 257, GPU 417 (MiB)
+[07/02/2024-03:17:22] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +171, now: CPU 0, GPU 296 (MiB)
+Dynamic Batches On
+[07/02/2024-03:17:22] [I] the engine's info:
+[07/02/2024-03:17:22] [I] idx = 0, images: 1, 3, 640, 640, 
+[07/02/2024-03:17:22] [I] idx = 1, output0: 1, 7, 8400, 
+[07/02/2024-03:17:22] [I] the context's info:
+[07/02/2024-03:17:22] [I] idx = 0, images: 1, 3, 640, 640, 
+[07/02/2024-03:17:22] [I] idx = 1, output0: 1, 7, 8400, 
+[07/02/2024-03:17:22] [I] 1
+Initialization of YOLO finished
+Start To Init BotSORT Tracker
+Re-ID module disabled
+Using SparseOptFlow for GMC
+Re-ID module disabled
+Using SparseOptFlow for GMC
+Initialization of BotSORT Tracker finished
+UNDERPAN CLEAR!
+<recv>-1106.0 8444.2 3.0954
+UPPERLAYER CLEAR!
+<recv>S!S
+Starting to load Python...
+Python Loaded
+<recv>S!S
+<send>S
+<send>s
+<recv>S!S
+<recv>S!S
+<recv>S
+<recv>Q
+<send>Q
+Reach 3 area
+<<<<<<<<<<<<<<<<<<<<<<<while front>>>>>>>>>>>>>>>>>>>>>>>>>
+MOVE_TO_OBSERVE_BUCKET
+<send>f
+<recv>T
+<send>T
+receiveNewest
+<recv>1907.6 1455.0 -1.5555
+robo_position(in visual coord):-2.195000 2.407600(m)
+robot_toward: 0.015296 
+ground:{}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+MOVE_2_BUCKET
+Send UnderPan: -375.000000 1650.000000
+<send>x-0375y+1650%
+
+
+[ 5880.264416] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.270578] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.274808] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.281014] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.285276] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.291478] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.295752] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.301945] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.306171] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.312379] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.316637] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.322829] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.327128] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.333294] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.337631] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.343765] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.347998] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.354190] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.358304] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.364580] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.368584] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.374905] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.378815] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.385338] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.389072] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.395772] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.399339] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.406187] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.409598] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.416559] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.419822] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.427042] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.430083] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.440337] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.450609] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.460910] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.471197] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.481455] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.491733] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.502015] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.512246] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.522477] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.532708] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.542938] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.553256] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.563517] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.573765] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.584051] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.594493] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.604821] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.615043] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.625274] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.635570] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.645852] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.656142] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.666516] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.676832] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.687089] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5880.697386] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5902.320112] usb 4-2.1.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 5971.365962] usb 4-2.1.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6237.520490] usb 4-2.1.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6237.531089] usb 4-2.1.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6237.541587] usb 4-2.1.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6237.552167] usb 4-2.1.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6257.575842] usb 4-2.1.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.351305] uvcvideo 4-2.1.4:1.1: Non-zero status (-71) in video completion handler.
+[ 6590.369805] uvcvideo 4-2.1.4:1.4: Non-zero status (-71) in video completion handler.
+[ 6590.372616] usb 4-2.1.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.386611] usb 4-2.1.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.447554] uvcvideo 4-2.3:1.1: Non-zero status (-71) in video completion handler.
+[ 6590.466547] uvcvideo 4-2.3:1.4: Non-zero status (-71) in video completion handler.
+[ 6590.524826] uvcvideo 4-2.4:1.1: Non-zero status (-71) in video completion handler.
+[ 6590.543315] uvcvideo 4-2.4:1.4: Non-zero status (-71) in video completion handler.
+[ 6590.648801] usb 4-2.1.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.659044] usb 4-2.1.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.669285] usb 4-2.1.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.679604] usb 4-2.1.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.689857] usb 4-2.1.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.700100] usb 4-2.1.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.730728] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.740970] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.745558] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.756012] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.766505] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.777006] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.787480] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.797914] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.851450] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.861696] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.871980] usb 4-2.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.908586] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.919154] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.929388] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.939657] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.949902] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.960305] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.970637] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.980868] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6590.991127] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.001378] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.011077] usb 4-2.1.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.011643] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.021323] usb 4-2.1.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.021926] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.031573] usb 4-2.1.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.032185] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.041828] usb 4-2.1.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.042430] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.052070] usb 4-2.1.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.052686] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.062998] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.073258] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.083519] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.093754] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.104007] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.114238] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.124532] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.134779] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.145063] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.155345] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.165569] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.175792] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.186190] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.196682] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.207142] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.217625] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.228080] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.238583] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.249068] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.259574] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.270030] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.280461] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.290873] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.301219] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.311522] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.321801] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.332217] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.342630] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.353120] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.363629] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.374129] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.384572] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.394997] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.405549] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.416039] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.426552] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.437035] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.447510] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.457981] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.468432] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.478777] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.489248] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.499710] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.510130] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.520378] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.530635] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.540897] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.551178] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.561475] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.571744] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.581980] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.592232] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.602488] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.612711] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.622938] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.633283] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.643563] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.653862] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.664105] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.674370] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.684610] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.694864] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.705135] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.715498] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.725880] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.736305] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.746656] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.757122] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.767628] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.778065] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.788403] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.798807] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.809084] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.819316] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.829574] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.839862] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.850115] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.860536] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.871058] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.881508] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6591.891980] usb 4-2.3: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).
+[ 6608.872457] usb 4-2.1.4: Failed to query (GET_CUR) UVC control 1 on unit 3: -32 (exp. 1024).

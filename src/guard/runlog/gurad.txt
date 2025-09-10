@@ -1,0 +1,25 @@
+start to  connect
+-------------------------is_protect is: 0------------------------------
+244222071048
+239122071391
+233622073892
+Start To Init YOLO
+[07/08/2024-05:18:53] [I] [TRT] Loaded engine size: 125 MiB
+[07/08/2024-05:18:53] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +10, GPU +10, now: CPU 255, GPU 415 (MiB)
+[07/08/2024-05:18:53] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in engine deserialization: CPU +0, GPU +125, now: CPU 0, GPU 125 (MiB)
+[07/08/2024-05:18:53] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +0, GPU +8, now: CPU 256, GPU 417 (MiB)
+[07/08/2024-05:18:53] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +171, now: CPU 0, GPU 296 (MiB)
+Dynamic Batches On
+[07/08/2024-05:18:53] [I] the engine's info:
+[07/08/2024-05:18:53] [I] idx = 0, images: 1, 3, 640, 640, 
+[07/08/2024-05:18:53] [I] idx = 1, output0: 1, 7, 8400, 
+[07/08/2024-05:18:53] [I] the context's info:
+[07/08/2024-05:18:53] [I] idx = 0, images: 1, 3, 640, 640, 
+[07/08/2024-05:18:53] [I] idx = 1, output0: 1, 7, 8400, 
+[07/08/2024-05:18:53] [I] 1
+Initialization of YOLO finished
+Start To Init BotSORT Tracker
+Re-ID module disabled
+Using SparseOptFlow for GMC
+Re-ID module disabled
+Using SparseOptFlow for GMC

@@ -1,0 +1,408 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "include/botsort/libbotsort.so"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"target_link_libraries",
+			"add_definitions",
+			"target_include_directories",
+			"include_directories"
+		],
+		"files" : 
+		[
+			"include/botsort/CMakeLists.txt",
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 19,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 27,
+				"parent" : 0
+			},
+			{
+				"file" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 1,
+				"line" : 9,
+				"parent" : 3
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 22,
+				"parent" : 0
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 31,
+				"parent" : 0
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 26,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 32,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : " -pg -O0 -g -std=c++17 -fPIC   -std=c++17"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 4,
+					"define" : "API_EXPORTS"
+				},
+				{
+					"define" : "botsort_EXPORTS"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 5,
+					"path" : "/home/rc/Projects/yolov8/yolov8/include/botsort/include"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "/home/rc/Projects/yolov8/yolov8/include/eigen3"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/include"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/core/include"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/flann/include"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/imgproc/include"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/ml/include"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/photo/include"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/dnn/include"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/features2d/include"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/imgcodecs/include"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/videoio/include"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/calib3d/include"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/highgui/include"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/objdetect/include"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/stitching/include"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/ts/include"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/video/include"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/videostab/include"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/modules/gapi/include"
+				},
+				{
+					"backtrace" : 8,
+					"isSystem" : true,
+					"path" : "/home/rc/Projects/yolov8/yolov8/3rdparty/eigen"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					2
+				],
+				"standard" : "17"
+			},
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8
+			]
+		}
+	],
+	"id" : "botsort::@0eea7d8453fd72d4658e",
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-pg",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "-Wl,-rpath,/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_gapi.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_highgui.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_ml.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_objdetect.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_stitching.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_videostab.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_photo.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_video.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_calib3d.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_dnn.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_features2d.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_flann.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_videoio.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_imgcodecs.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_imgproc.so.4.8.0",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "/home/rc/Projects/yolov8/yolov8/3rdparty/opencv-4.8.0/build/lib/libopencv_core.so.4.8.0",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "botsort",
+	"nameOnDisk" : "libbotsort.so",
+	"paths" : 
+	{
+		"build" : "include/botsort",
+		"source" : "include/botsort"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "include/botsort/src/BoTSORT.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "include/botsort/src/GlobalMotionCompensation.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "include/botsort/src/KalmanFilter.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "include/botsort/src/KalmanFilterAccBased.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "include/botsort/src/ReID.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "include/botsort/src/lapjv.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "include/botsort/src/matching.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "include/botsort/src/track.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "include/botsort/src/utils.cpp",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "SHARED_LIBRARY"
+}

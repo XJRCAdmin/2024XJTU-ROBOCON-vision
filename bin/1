@@ -1,0 +1,35 @@
+233622073892
+239122071391
+244222071048
+Start To Init YOLO
+[06/10/2024-20:45:12] [I] [TRT] Loaded engine size: 125 MiB
+[06/10/2024-20:45:13] [W] [TRT] Using an engine plan file across different models of devices is not recommended and is likely to affect performance or even cause errors.
+[06/10/2024-20:45:13] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +11, GPU +10, now: CPU 274, GPU 466 (MiB)
+[06/10/2024-20:45:13] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in engine deserialization: CPU +0, GPU +125, now: CPU 0, GPU 125 (MiB)
+[06/10/2024-20:45:13] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +0, GPU +8, now: CPU 274, GPU 468 (MiB)
+[06/10/2024-20:45:13] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +171, now: CPU 0, GPU 296 (MiB)
+Dynamic Batches On
+[06/10/2024-20:45:13] [I] the engine's info:
+[06/10/2024-20:45:13] [I] idx = 0, images: 1, 3, 640, 640, 
+[06/10/2024-20:45:13] [I] idx = 1, output0: 1, 7, 8400, 
+[06/10/2024-20:45:13] [I] the context's info:
+[06/10/2024-20:45:13] [I] idx = 0, images: 1, 3, 640, 640, 
+[06/10/2024-20:45:13] [I] idx = 1, output0: 1, 7, 8400, 
+[06/10/2024-20:45:13] [I] 1
+Initialization of YOLO finished
+Start To Init BotSORT Tracker
+Re-ID module disabled
+Using SparseOptFlow for GMC
+Re-ID module disabled
+Using SparseOptFlow for GMC
+/home/rc/robocon/python/pyVenv/venvs/yolov8/lib/python3.11/site-packages/torch/nn/modules/transformer.py:286: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.self_attn.batch_first was not True(use batch_first for better inference performance)
+  warnings.warn(f"enable_nested_tensor is True, but self.use_nested_tensor is False because {why_not_sparsity_fast_path}")
+/home/rc/robocon/python/pyVenv/venvs/yolov8/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:28: UserWarning: The verbose parameter is deprecated. Please use get_last_lr() to access the learning rate.
+  warnings.warn("The verbose parameter is deprecated. Please use get_last_lr() "
+Initialization of BotSORT Tracker finished
+Starting to load Python...
+Python Loaded
+F!
+<send>k
+Getted:
+trackflow stopped, wait for input[b/B/f/g/G/jump]

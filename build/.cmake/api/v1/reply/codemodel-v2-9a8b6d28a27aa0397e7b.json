@@ -1,0 +1,1539 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						33,
+						34,
+						35,
+						36,
+						41,
+						42
+					],
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "include/botsort",
+					"jsonFile" : "directory-include.botsort-Debug-778b9c00c4f5ab0c8368.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "include/botsort",
+					"targetIndexes" : 
+					[
+						26
+					]
+				},
+				{
+					"build" : "include/get_depth",
+					"jsonFile" : "directory-include.get_depth-Debug-5dcf3c791a04520547fb.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 2,
+					"source" : "include/get_depth",
+					"targetIndexes" : 
+					[
+						27
+					]
+				},
+				{
+					"build" : "include/ins_seg",
+					"jsonFile" : "directory-include.ins_seg-Debug-f8d8c1a8b662a11f6f2e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 3,
+					"source" : "include/ins_seg",
+					"targetIndexes" : 
+					[
+						29
+					]
+				},
+				{
+					"build" : "include/rc_convert",
+					"jsonFile" : "directory-include.rc_convert-Debug-920ea475ab1ecbf11499.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 4,
+					"source" : "include/rc_convert",
+					"targetIndexes" : 
+					[
+						31
+					]
+				},
+				{
+					"build" : "include/serial",
+					"jsonFile" : "directory-include.serial-Debug-f567bc8b7baee70f25c1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 5,
+					"source" : "include/serial",
+					"targetIndexes" : 
+					[
+						33
+					]
+				},
+				{
+					"build" : "include/stable_headers",
+					"jsonFile" : "directory-include.stable_headers-Debug-53a1ca892cfdfa8725be.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 6,
+					"source" : "include/stable_headers",
+					"targetIndexes" : 
+					[
+						37
+					]
+				},
+				{
+					"build" : "include/tensorrt",
+					"jsonFile" : "directory-include.tensorrt-Debug-889733ee2c815b395262.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 7,
+					"source" : "include/tensorrt",
+					"targetIndexes" : 
+					[
+						38
+					]
+				},
+				{
+					"build" : "src/app_yolov8_add",
+					"jsonFile" : "directory-src.app_yolov8_add-Debug-d0ad2d301ad523260648.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 8,
+					"source" : "src/app_yolov8_add",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "src/app_yolov8_add_direct_red",
+					"jsonFile" : "directory-src.app_yolov8_add_direct_red-Debug-3aecf79fc9bd9096b687.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 9,
+					"source" : "src/app_yolov8_add_direct_red",
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"build" : "src/app_yolov8_add_for_6_6",
+					"jsonFile" : "directory-src.app_yolov8_add_for_6_6-Debug-84dd78ab81712a419c55.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 10,
+					"source" : "src/app_yolov8_add_for_6_6",
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"build" : "src/app_yolov8_add_for_6_7",
+					"jsonFile" : "directory-src.app_yolov8_add_for_6_7-Debug-4ee59d535661cc55bfb8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 11,
+					"source" : "src/app_yolov8_add_for_6_7",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "src/app_yolov8_add_for_6_7_temp",
+					"jsonFile" : "directory-src.app_yolov8_add_for_6_7_temp-Debug-35302c7cc4e85ad8b977.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 12,
+					"source" : "src/app_yolov8_add_for_6_7_temp",
+					"targetIndexes" : 
+					[
+						5
+					]
+				},
+				{
+					"build" : "src/app_yolov8_add_for_6_7_temp_dev",
+					"jsonFile" : "directory-src.app_yolov8_add_for_6_7_temp_dev-Debug-051b3cc8fe2ad34d0b6f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 13,
+					"source" : "src/app_yolov8_add_for_6_7_temp_dev",
+					"targetIndexes" : 
+					[
+						6
+					]
+				},
+				{
+					"build" : "src/app_yolov8_add_for_6_7_temp_fast1",
+					"jsonFile" : "directory-src.app_yolov8_add_for_6_7_temp_fast1-Debug-4e1d1e584d6541c34888.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 14,
+					"source" : "src/app_yolov8_add_for_6_7_temp_fast1",
+					"targetIndexes" : 
+					[
+						7
+					]
+				},
+				{
+					"build" : "src/app_yolov8_add_for_6_7_temp_g",
+					"jsonFile" : "directory-src.app_yolov8_add_for_6_7_temp_g-Debug-40ba96174a7965b11676.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 15,
+					"source" : "src/app_yolov8_add_for_6_7_temp_g",
+					"targetIndexes" : 
+					[
+						8
+					]
+				},
+				{
+					"build" : "src/app_yolov8_add_for_6_7_temp_retry",
+					"jsonFile" : "directory-src.app_yolov8_add_for_6_7_temp_retry-Debug-7c6ffacae786295d1f0f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 16,
+					"source" : "src/app_yolov8_add_for_6_7_temp_retry",
+					"targetIndexes" : 
+					[
+						9
+					]
+				},
+				{
+					"build" : "src/app_yolov8_add_for_6_7_temp_retry_7_9",
+					"jsonFile" : "directory-src.app_yolov8_add_for_6_7_temp_retry_7_9-Debug-f13f3c5fb057c7ca96dd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 17,
+					"source" : "src/app_yolov8_add_for_6_7_temp_retry_7_9",
+					"targetIndexes" : 
+					[
+						10
+					]
+				},
+				{
+					"build" : "src/app_yolov8_add_for_6_7_temp_retry_g",
+					"jsonFile" : "directory-src.app_yolov8_add_for_6_7_temp_retry_g-Debug-d6d9e9ad26c8cfe857ef.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 18,
+					"source" : "src/app_yolov8_add_for_6_7_temp_retry_g",
+					"targetIndexes" : 
+					[
+						11
+					]
+				},
+				{
+					"build" : "src/app_yolov8_add_for_6_7_temp_single",
+					"jsonFile" : "directory-src.app_yolov8_add_for_6_7_temp_single-Debug-a900cf72bd3cf1f0ed57.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 19,
+					"source" : "src/app_yolov8_add_for_6_7_temp_single",
+					"targetIndexes" : 
+					[
+						12
+					]
+				},
+				{
+					"build" : "src/app_yolov8_add_for_flexible",
+					"jsonFile" : "directory-src.app_yolov8_add_for_flexible-Debug-4321c89b53cec26c597d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 20,
+					"source" : "src/app_yolov8_add_for_flexible",
+					"targetIndexes" : 
+					[
+						13
+					]
+				},
+				{
+					"build" : "src/app_yolov8_add_for_moving_ob",
+					"jsonFile" : "directory-src.app_yolov8_add_for_moving_ob-Debug-2143e8cd3489ac937f6d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 21,
+					"source" : "src/app_yolov8_add_for_moving_ob",
+					"targetIndexes" : 
+					[
+						14
+					]
+				},
+				{
+					"build" : "src/app_yolov8_add_for_moving_ob__",
+					"jsonFile" : "directory-src.app_yolov8_add_for_moving_ob__-Debug-5996dec23b8790cbe8c9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 22,
+					"source" : "src/app_yolov8_add_for_moving_ob__",
+					"targetIndexes" : 
+					[
+						15
+					]
+				},
+				{
+					"build" : "src/app_yolov8_add_for_moving_ob_f",
+					"jsonFile" : "directory-src.app_yolov8_add_for_moving_ob_f-Debug-95dda03b8fc3142bea96.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 23,
+					"source" : "src/app_yolov8_add_for_moving_ob_f",
+					"targetIndexes" : 
+					[
+						16
+					]
+				},
+				{
+					"build" : "src/app_yolov8_add_for_protect",
+					"jsonFile" : "directory-src.app_yolov8_add_for_protect-Debug-0eb6d372350dd0bfc878.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 24,
+					"source" : "src/app_yolov8_add_for_protect",
+					"targetIndexes" : 
+					[
+						17
+					]
+				},
+				{
+					"build" : "src/app_yolov8_add_protect",
+					"jsonFile" : "directory-src.app_yolov8_add_protect-Debug-ea450edb6ff1cb9d7c75.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 25,
+					"source" : "src/app_yolov8_add_protect",
+					"targetIndexes" : 
+					[
+						18
+					]
+				},
+				{
+					"build" : "src/app_yolov8_add_test",
+					"jsonFile" : "directory-src.app_yolov8_add_test-Debug-e737e99aae9e001f8852.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 26,
+					"source" : "src/app_yolov8_add_test",
+					"targetIndexes" : 
+					[
+						19
+					]
+				},
+				{
+					"build" : "src/app_yolov8_add_test_test",
+					"jsonFile" : "directory-src.app_yolov8_add_test_test-Debug-1ec759d6303f9b50d82f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 27,
+					"source" : "src/app_yolov8_add_test_test",
+					"targetIndexes" : 
+					[
+						20
+					]
+				},
+				{
+					"build" : "src/app_yolov8_batchsz2",
+					"jsonFile" : "directory-src.app_yolov8_batchsz2-Debug-d93db039f348a428b375.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 28,
+					"source" : "src/app_yolov8_batchsz2",
+					"targetIndexes" : 
+					[
+						21
+					]
+				},
+				{
+					"build" : "src/app_yolov8_copy",
+					"jsonFile" : "directory-src.app_yolov8_copy-Debug-430f0cfb1efa412424b4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 29,
+					"source" : "src/app_yolov8_copy",
+					"targetIndexes" : 
+					[
+						22
+					]
+				},
+				{
+					"build" : "src/app_yolov8_final",
+					"jsonFile" : "directory-src.app_yolov8_final-Debug-a6ae2a80e3e84157155a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 30,
+					"source" : "src/app_yolov8_final",
+					"targetIndexes" : 
+					[
+						23
+					]
+				},
+				{
+					"build" : "src/app_yolov8_mirror_test",
+					"jsonFile" : "directory-src.app_yolov8_mirror_test-Debug-f4505b90cbb0578a89a3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 31,
+					"source" : "src/app_yolov8_mirror_test",
+					"targetIndexes" : 
+					[
+						24
+					]
+				},
+				{
+					"build" : "src/app_yolov8_newest",
+					"jsonFile" : "directory-src.app_yolov8_newest-Debug-0155432746354cc8559e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 32,
+					"source" : "src/app_yolov8_newest",
+					"targetIndexes" : 
+					[
+						25
+					]
+				},
+				{
+					"build" : "src/guard",
+					"jsonFile" : "directory-src.guard-Debug-167c3fff7ed6170de055.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 33,
+					"source" : "src/guard",
+					"targetIndexes" : 
+					[
+						28
+					]
+				},
+				{
+					"build" : "src/newproject",
+					"jsonFile" : "directory-src.newproject-Debug-42e4c10e9d65a0c6484c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 34,
+					"source" : "src/newproject",
+					"targetIndexes" : 
+					[
+						30
+					]
+				},
+				{
+					"build" : "src/retry_7.7_0.0_re",
+					"jsonFile" : "directory-src.retry_7.7_0.0_re-Debug-9b7c10cae3bdf3368397.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 35,
+					"source" : "src/retry_7.7_0.0_re",
+					"targetIndexes" : 
+					[
+						32
+					]
+				},
+				{
+					"build" : "src/serial",
+					"childIndexes" : 
+					[
+						37,
+						38,
+						39,
+						40
+					],
+					"jsonFile" : "directory-src.serial-Debug-81ce27e79881b156dda8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 36,
+					"source" : "src/serial"
+				},
+				{
+					"build" : "src/serial/SerialTest",
+					"jsonFile" : "directory-src.serial.SerialTest-Debug-322e420c8683fd294b1c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 36,
+					"projectIndex" : 37,
+					"source" : "src/serial/SerialTest",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "src/serial/serial_underpan",
+					"jsonFile" : "directory-src.serial.serial_underpan-Debug-d616315c052d21a2e49f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 36,
+					"projectIndex" : 38,
+					"source" : "src/serial/serial_underpan",
+					"targetIndexes" : 
+					[
+						34
+					]
+				},
+				{
+					"build" : "src/serial/serial_upperpan",
+					"jsonFile" : "directory-src.serial.serial_upperpan-Debug-51b9a97601699a2b179f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 36,
+					"projectIndex" : 39,
+					"source" : "src/serial/serial_upperpan",
+					"targetIndexes" : 
+					[
+						35
+					]
+				},
+				{
+					"build" : "src/serial/serial_visual",
+					"jsonFile" : "directory-src.serial.serial_visual-Debug-4a4e4bdd48e584c34219.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 36,
+					"projectIndex" : 40,
+					"source" : "src/serial/serial_visual",
+					"targetIndexes" : 
+					[
+						36
+					]
+				},
+				{
+					"build" : "src/test",
+					"jsonFile" : "directory-src.test-Debug-3607701395add829ebf1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 41,
+					"source" : "src/test",
+					"targetIndexes" : 
+					[
+						39
+					]
+				},
+				{
+					"build" : "src/the_old",
+					"jsonFile" : "directory-src.the_old-Debug-4f35ed7a4571c6b6ec91.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 42,
+					"source" : "src/the_old"
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						33,
+						34,
+						35,
+						36,
+						41,
+						42
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "yolov8"
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "botsort",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						26
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						2
+					],
+					"name" : "get_depth",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						27
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						3
+					],
+					"name" : "ins_seg",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						29
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						4
+					],
+					"name" : "rc_convert",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						31
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						5
+					],
+					"name" : "serial",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						33
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						6
+					],
+					"name" : "stable_headers",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						37
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						7
+					],
+					"name" : "tensorrt",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						38
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						8
+					],
+					"name" : "app_yolov8_add",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						9
+					],
+					"name" : "app_yolov8_add_direct_red",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						10
+					],
+					"name" : "app_yolov8_add_for_6_6",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						11
+					],
+					"name" : "app_yolov8_add_for_6_7",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						12
+					],
+					"name" : "app_yolov8_add_for_6_7_temp",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						5
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						13
+					],
+					"name" : "app_yolov8_add_for_6_7_temp_dev",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						6
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						14
+					],
+					"name" : "app_yolov8_add_for_6_7_temp_fast1",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						7
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						15
+					],
+					"name" : "app_yolov8_add_for_6_7_temp_g",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						8
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						16
+					],
+					"name" : "app_yolov8_add_for_6_7_temp_retry",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						9
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						17
+					],
+					"name" : "app_yolov8_add_for_6_7_temp_retry_7_9",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						10
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						18
+					],
+					"name" : "app_yolov8_add_for_6_7_temp_retry_g",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						11
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						19
+					],
+					"name" : "app_yolov8_add_for_6_7_temp_single",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						12
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						20
+					],
+					"name" : "app_yolov8_add_for_flexible",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						13
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						21
+					],
+					"name" : "app_yolov8_add_for_moving_ob",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						14
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						22
+					],
+					"name" : "app_yolov8_add_for_moving_ob__",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						15
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						23
+					],
+					"name" : "app_yolov8_add_for_moving_ob_f",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						16
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						24
+					],
+					"name" : "app_yolov8_add_for_protect",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						17
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						25
+					],
+					"name" : "app_yolov8_add_protect",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						18
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						26
+					],
+					"name" : "app_yolov8_add_test",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						19
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						27
+					],
+					"name" : "app_yolov8_add_test_test",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						20
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						28
+					],
+					"name" : "app_yolov8_batchsz2",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						21
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						29
+					],
+					"name" : "app_yolov8_copy",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						22
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						30
+					],
+					"name" : "app_yolov8_final",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						23
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						31
+					],
+					"name" : "app_yolov8_mirror_test",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						24
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						32
+					],
+					"name" : "app_yolov8_newest",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						25
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						33
+					],
+					"name" : "guard",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						28
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						34
+					],
+					"name" : "newproject",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						30
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						35
+					],
+					"name" : "retry_7.7_0.0_re",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						32
+					]
+				},
+				{
+					"childIndexes" : 
+					[
+						37,
+						38,
+						39,
+						40
+					],
+					"directoryIndexes" : 
+					[
+						36
+					],
+					"name" : "serial",
+					"parentIndex" : 0
+				},
+				{
+					"directoryIndexes" : 
+					[
+						37
+					],
+					"name" : "SerialTest",
+					"parentIndex" : 36,
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						38
+					],
+					"name" : "serial_underpan",
+					"parentIndex" : 36,
+					"targetIndexes" : 
+					[
+						34
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						39
+					],
+					"name" : "serial_upperpan",
+					"parentIndex" : 36,
+					"targetIndexes" : 
+					[
+						35
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						40
+					],
+					"name" : "serial_visual",
+					"parentIndex" : 36,
+					"targetIndexes" : 
+					[
+						36
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						41
+					],
+					"name" : "test",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						39
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						42
+					],
+					"name" : "the_old",
+					"parentIndex" : 0
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 37,
+					"id" : "SerialTest::@870bbaa853e58a63061d",
+					"jsonFile" : "target-SerialTest-Debug-16df099d55f1764bcee9.json",
+					"name" : "SerialTest",
+					"projectIndex" : 37
+				},
+				{
+					"directoryIndex" : 8,
+					"id" : "app_yolov8_add::@cd57ba1d4e84fe9f6f96",
+					"jsonFile" : "target-app_yolov8_add-Debug-85dba8b56d93aeaa5c44.json",
+					"name" : "app_yolov8_add",
+					"projectIndex" : 8
+				},
+				{
+					"directoryIndex" : 9,
+					"id" : "app_yolov8_add_direct_red::@f6d4f4350d5da8ea9249",
+					"jsonFile" : "target-app_yolov8_add_direct_red-Debug-8b6c8e8b73ec8678ee10.json",
+					"name" : "app_yolov8_add_direct_red",
+					"projectIndex" : 9
+				},
+				{
+					"directoryIndex" : 10,
+					"id" : "app_yolov8_add_for_6_6::@b32aa9be97cf162ab787",
+					"jsonFile" : "target-app_yolov8_add_for_6_6-Debug-638c64c976a106e13faa.json",
+					"name" : "app_yolov8_add_for_6_6",
+					"projectIndex" : 10
+				},
+				{
+					"directoryIndex" : 11,
+					"id" : "app_yolov8_add_for_6_7::@19d984bb2b1da2d130ca",
+					"jsonFile" : "target-app_yolov8_add_for_6_7-Debug-a7a9f3c4d47a8a288956.json",
+					"name" : "app_yolov8_add_for_6_7",
+					"projectIndex" : 11
+				},
+				{
+					"directoryIndex" : 12,
+					"id" : "app_yolov8_add_for_6_7_temp::@27c1ea80816a97a4222e",
+					"jsonFile" : "target-app_yolov8_add_for_6_7_temp-Debug-0f7e9a3264c22463b07f.json",
+					"name" : "app_yolov8_add_for_6_7_temp",
+					"projectIndex" : 12
+				},
+				{
+					"directoryIndex" : 13,
+					"id" : "app_yolov8_add_for_6_7_temp_dev::@81fb88e9d8dcb2a3db8f",
+					"jsonFile" : "target-app_yolov8_add_for_6_7_temp_dev-Debug-d8d6dfc3b1d4678fdd8e.json",
+					"name" : "app_yolov8_add_for_6_7_temp_dev",
+					"projectIndex" : 13
+				},
+				{
+					"directoryIndex" : 14,
+					"id" : "app_yolov8_add_for_6_7_temp_fast1::@6d3a3f3b00bdf5b760a8",
+					"jsonFile" : "target-app_yolov8_add_for_6_7_temp_fast1-Debug-c0d3c445f2d63eaaacd4.json",
+					"name" : "app_yolov8_add_for_6_7_temp_fast1",
+					"projectIndex" : 14
+				},
+				{
+					"directoryIndex" : 15,
+					"id" : "app_yolov8_add_for_6_7_temp_g::@be7c9fa594e0760f90c7",
+					"jsonFile" : "target-app_yolov8_add_for_6_7_temp_g-Debug-9d56a88a44836538611b.json",
+					"name" : "app_yolov8_add_for_6_7_temp_g",
+					"projectIndex" : 15
+				},
+				{
+					"directoryIndex" : 16,
+					"id" : "app_yolov8_add_for_6_7_temp_retry::@33073a70e4a1d0799283",
+					"jsonFile" : "target-app_yolov8_add_for_6_7_temp_retry-Debug-8666e87692d34b1a27e0.json",
+					"name" : "app_yolov8_add_for_6_7_temp_retry",
+					"projectIndex" : 16
+				},
+				{
+					"directoryIndex" : 17,
+					"id" : "app_yolov8_add_for_6_7_temp_retry_7_9::@3f8300a91fd31210d534",
+					"jsonFile" : "target-app_yolov8_add_for_6_7_temp_retry_7_9-Debug-ed4743856f65f3a86403.json",
+					"name" : "app_yolov8_add_for_6_7_temp_retry_7_9",
+					"projectIndex" : 17
+				},
+				{
+					"directoryIndex" : 18,
+					"id" : "app_yolov8_add_for_6_7_temp_retry_g::@a687e502fb53394db634",
+					"jsonFile" : "target-app_yolov8_add_for_6_7_temp_retry_g-Debug-7d096e40d47172b210b4.json",
+					"name" : "app_yolov8_add_for_6_7_temp_retry_g",
+					"projectIndex" : 18
+				},
+				{
+					"directoryIndex" : 19,
+					"id" : "app_yolov8_add_for_6_7_temp_single::@f41207a0129d13ff0aba",
+					"jsonFile" : "target-app_yolov8_add_for_6_7_temp_single-Debug-8cc5e1b2ce65ea79cf23.json",
+					"name" : "app_yolov8_add_for_6_7_temp_single",
+					"projectIndex" : 19
+				},
+				{
+					"directoryIndex" : 20,
+					"id" : "app_yolov8_add_for_flexible::@817da60753f9bff1287a",
+					"jsonFile" : "target-app_yolov8_add_for_flexible-Debug-45fb60321b842c6b84e2.json",
+					"name" : "app_yolov8_add_for_flexible",
+					"projectIndex" : 20
+				},
+				{
+					"directoryIndex" : 21,
+					"id" : "app_yolov8_add_for_moving_ob::@e6694b89a43f48f81826",
+					"jsonFile" : "target-app_yolov8_add_for_moving_ob-Debug-c294bd0dddc81abfcd30.json",
+					"name" : "app_yolov8_add_for_moving_ob",
+					"projectIndex" : 21
+				},
+				{
+					"directoryIndex" : 22,
+					"id" : "app_yolov8_add_for_moving_ob__::@9856454a12cf1b9d6e93",
+					"jsonFile" : "target-app_yolov8_add_for_moving_ob__-Debug-b99fb0ea128683438878.json",
+					"name" : "app_yolov8_add_for_moving_ob__",
+					"projectIndex" : 22
+				},
+				{
+					"directoryIndex" : 23,
+					"id" : "app_yolov8_add_for_moving_ob_f::@6117e2f3c3f089e12b0f",
+					"jsonFile" : "target-app_yolov8_add_for_moving_ob_f-Debug-8f37cfa1181a7a78450a.json",
+					"name" : "app_yolov8_add_for_moving_ob_f",
+					"projectIndex" : 23
+				},
+				{
+					"directoryIndex" : 24,
+					"id" : "app_yolov8_add_for_protect::@361f8997cbc6ae14b4e8",
+					"jsonFile" : "target-app_yolov8_add_for_protect-Debug-303a1ae31ddf4dae2a85.json",
+					"name" : "app_yolov8_add_for_protect",
+					"projectIndex" : 24
+				},
+				{
+					"directoryIndex" : 25,
+					"id" : "app_yolov8_add_protect::@ed86215c8b5e41d2ec98",
+					"jsonFile" : "target-app_yolov8_add_protect-Debug-fe71fccd4120653ea021.json",
+					"name" : "app_yolov8_add_protect",
+					"projectIndex" : 25
+				},
+				{
+					"directoryIndex" : 26,
+					"id" : "app_yolov8_add_test::@b1880c95ee189f08b48f",
+					"jsonFile" : "target-app_yolov8_add_test-Debug-0c5b2e66677881b87ef9.json",
+					"name" : "app_yolov8_add_test",
+					"projectIndex" : 26
+				},
+				{
+					"directoryIndex" : 27,
+					"id" : "app_yolov8_add_test_test::@bd9a3cf4c649c0d1f279",
+					"jsonFile" : "target-app_yolov8_add_test_test-Debug-f48d72febbd7f5d81b1f.json",
+					"name" : "app_yolov8_add_test_test",
+					"projectIndex" : 27
+				},
+				{
+					"directoryIndex" : 28,
+					"id" : "app_yolov8_batchsz2::@d4d043552c68497bc634",
+					"jsonFile" : "target-app_yolov8_batchsz2-Debug-c058a058e9865be7e07d.json",
+					"name" : "app_yolov8_batchsz2",
+					"projectIndex" : 28
+				},
+				{
+					"directoryIndex" : 29,
+					"id" : "app_yolov8_copy::@54efcde421080df019e1",
+					"jsonFile" : "target-app_yolov8_copy-Debug-e2892553aec3a03448a5.json",
+					"name" : "app_yolov8_copy",
+					"projectIndex" : 29
+				},
+				{
+					"directoryIndex" : 30,
+					"id" : "app_yolov8_final::@529e467d39c12cc96a75",
+					"jsonFile" : "target-app_yolov8_final-Debug-337a68ec233ba01fc28a.json",
+					"name" : "app_yolov8_final",
+					"projectIndex" : 30
+				},
+				{
+					"directoryIndex" : 31,
+					"id" : "app_yolov8_mirror_test::@c2cdc8507e6fe0caca99",
+					"jsonFile" : "target-app_yolov8_mirror_test-Debug-5b11fbf845a4ce992698.json",
+					"name" : "app_yolov8_mirror_test",
+					"projectIndex" : 31
+				},
+				{
+					"directoryIndex" : 32,
+					"id" : "app_yolov8_newest::@e77a14fc6f4550878b3e",
+					"jsonFile" : "target-app_yolov8_newest-Debug-191a460ea344464e7957.json",
+					"name" : "app_yolov8_newest",
+					"projectIndex" : 32
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "botsort::@0eea7d8453fd72d4658e",
+					"jsonFile" : "target-botsort-Debug-cf932491d8bdb0fb79b0.json",
+					"name" : "botsort",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "get_depth::@c75f84e553fb9931d547",
+					"jsonFile" : "target-get_depth-Debug-3bf2cd071a3006807d4b.json",
+					"name" : "get_depth",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 33,
+					"id" : "guard::@aeaeeae7fccc115c9b99",
+					"jsonFile" : "target-guard-Debug-adff43754d64ce4e84e6.json",
+					"name" : "guard",
+					"projectIndex" : 33
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ins_seg::@ea7121c88281558c8e1e",
+					"jsonFile" : "target-ins_seg-Debug-e5eb4c1591b827779964.json",
+					"name" : "ins_seg",
+					"projectIndex" : 3
+				},
+				{
+					"directoryIndex" : 34,
+					"id" : "newproject::@941f1793ce64748477c0",
+					"jsonFile" : "target-newproject-Debug-7c0180f0f38343c46a30.json",
+					"name" : "newproject",
+					"projectIndex" : 34
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "rc_convert::@6c5bc1085c6a4043163f",
+					"jsonFile" : "target-rc_convert-Debug-365fdf3ec5e46b6cb386.json",
+					"name" : "rc_convert",
+					"projectIndex" : 4
+				},
+				{
+					"directoryIndex" : 35,
+					"id" : "retry_7.7_0.0_re::@f3725c3fe8aa2e675525",
+					"jsonFile" : "target-retry_7.7_0.0_re-Debug-c78d1d61e79dc660998f.json",
+					"name" : "retry_7.7_0.0_re",
+					"projectIndex" : 35
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "serial::@064f69b52161c0422974",
+					"jsonFile" : "target-serial-Debug-8bcbdd745d6767685d9f.json",
+					"name" : "serial",
+					"projectIndex" : 5
+				},
+				{
+					"directoryIndex" : 38,
+					"id" : "serial_underpan::@f7a7ffe3a8cf1b3fb9a8",
+					"jsonFile" : "target-serial_underpan-Debug-bb93d7de6796cf7c6b83.json",
+					"name" : "serial_underpan",
+					"projectIndex" : 38
+				},
+				{
+					"directoryIndex" : 39,
+					"id" : "serial_upperpan::@5e2e541beae88d4aa824",
+					"jsonFile" : "target-serial_upperpan-Debug-1fc4853a7741cee0d6e0.json",
+					"name" : "serial_upperpan",
+					"projectIndex" : 39
+				},
+				{
+					"directoryIndex" : 40,
+					"id" : "serial_visual::@4b6d03b3526c3a30fb21",
+					"jsonFile" : "target-serial_visual-Debug-db8f92cc09480b30e07e.json",
+					"name" : "serial_visual",
+					"projectIndex" : 40
+				},
+				{
+					"directoryIndex" : 6,
+					"id" : "stable_headers::@e651d172e15f13886b33",
+					"jsonFile" : "target-stable_headers-Debug-af1120a10ae0cc3898d2.json",
+					"name" : "stable_headers",
+					"projectIndex" : 6
+				},
+				{
+					"directoryIndex" : 7,
+					"id" : "tensorrt::@55aac7d20bbd2b4bd43b",
+					"jsonFile" : "target-tensorrt-Debug-373ea96f0f1d68fe49f4.json",
+					"name" : "tensorrt",
+					"projectIndex" : 7
+				},
+				{
+					"directoryIndex" : 41,
+					"id" : "test::@b7fcbc08bf8df37e9c1b",
+					"jsonFile" : "target-test-Debug-c23d21efc1ea9dba371c.json",
+					"name" : "test",
+					"projectIndex" : 41
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/rc/Projects/yolov8/yolov8/build",
+		"source" : "/home/rc/Projects/yolov8/yolov8"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

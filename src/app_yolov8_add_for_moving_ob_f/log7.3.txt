@@ -1,0 +1,193 @@
+-------------------------is_protect is: 0------------------------------
+244222071048
+239122071391
+233622073892
+Start To Init YOLO
+[07/04/2024-01:23:42] [I] [TRT] Loaded engine size: 125 MiB
+[07/04/2024-01:23:44] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +11, GPU +10, now: CPU 273, GPU 415 (MiB)
+[07/04/2024-01:23:44] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in engine deserialization: CPU +0, GPU +125, now: CPU 0, GPU 125 (MiB)
+[07/04/2024-01:23:44] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +0, GPU +8, now: CPU 273, GPU 417 (MiB)
+[07/04/2024-01:23:44] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +171, now: CPU 0, GPU 296 (MiB)
+Dynamic Batches On
+[07/04/2024-01:23:44] [I] the engine's info:
+[07/04/2024-01:23:44] [I] idx = 0, images: 1, 3, 640, 640, 
+[07/04/2024-01:23:44] [I] idx = 1, output0: 1, 7, 8400, 
+[07/04/2024-01:23:44] [I] the context's info:
+[07/04/2024-01:23:44] [I] idx = 0, images: 1, 3, 640, 640, 
+[07/04/2024-01:23:44] [I] idx = 1, output0: 1, 7, 8400, 
+[07/04/2024-01:23:44] [I] 1
+Initialization of YOLO finished
+Start To Init BotSORT Tracker
+Re-ID module disabled
+Using SparseOptFlow for GMC
+Re-ID module disabled
+Using SparseOptFlow for GMC
+Initialization of BotSORT Tracker finished
+UNDERPAN CLEAR!
+<recv>Да
+UPPERLAYER CLEAR!
+Starting to load Python...
+Python Loaded
+<recv>S????■   ■■■■■  ???????????
+<send>S
+<send>s
+<recv>Q
+<send>Q
+Reach 3 area
+<<<<<<<<<<<<<<<<<<<<<<<while front>>>>>>>>>>>>>>>>>>>>>>>>>
+MOVE_2_BUCKET
+Send UnderPan: -375.000000 1650.000000
+<send>x-0375y+1650%
+<recv>W
+<send>W
+<send>f
+<recv>T
+<send>T
+receiveNewest
+<recv>1807.9 1605.7 -1.5798
+robo_position(in visual coord):-2.044300 2.307900(m)
+robot_toward: -0.009004 
+9:a[<1 -1.223816 5.132778 -0.004781>]
+updatea[<1 -2.225040 4.995420 0.028582>]
+updatea[<2 -1.579248 5.168320 0.002034>]
+updatea[<1 -2.033335 5.058409 0.069084>]
+updatea[<1 -2.112974 4.803138 0.034722>]
+updatea[<1 -2.527134 4.638772 -0.015978>]
+updatea[<2 -1.790585 4.696049 0.003658>]
+updatea[<1 -0.410584 5.178291 -0.008715>]
+updatea[<2 -1.995608 4.735141 -0.016233>]
+updateground:{[{1}1<-1.223816 5.132778 -0.004781>(m)][{2}1<-2.225040 4.995420 0.028582>(m)][{3}2<-1.579248 5.168320 0.002034>(m)][{4}1<-2.033335 5.058409 0.069084>(m)][{5}1<-2.112974 4.803138 0.034722>(m)][{6}1<-2.527134 4.638772 -0.015978>(m)][{7}2<-1.790585 4.696049 0.003658>(m)][{8}1<-0.410584 5.178291 -0.008715>(m)][{9}2<-1.995608 4.735141 -0.016233>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1818.5 1606.3 -1.5811
+robo_position(in visual coord):-2.043700 2.318500(m)
+robot_toward: -0.010304 
+8:a[<1 -1.272915 5.026064 -0.002675>]
+updatea[<1 -2.224010 5.014667 0.023126>]
+updatea[<2 -1.580599 5.176986 -0.000020>]
+updatea[<1 -2.042774 5.134592 0.051676>]
+updatea[<1 -2.113794 4.801306 0.032187>]
+updatea[<1 -2.476293 4.613120 -0.012702>]
+updatea[<2 -1.791035 4.729337 -0.006986>]
+updatea[<2 -1.994307 4.708418 -0.010702>]
+updateground:{[{1}1<-1.272915 5.026064 -0.002675>(m)][{2}1<-2.224010 5.014667 0.023126>(m)][{3}2<-1.580599 5.176986 -0.000020>(m)][{4}1<-2.042774 5.134592 0.051676>(m)][{5}1<-2.113794 4.801306 0.032187>(m)][{6}1<-2.476293 4.613120 -0.012702>(m)][{7}2<-1.791035 4.729337 -0.006986>(m)][{9}2<-1.994307 4.708418 -0.010702>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1818.5 1606.3 -1.5811
+robo_position(in visual coord):-2.043700 2.318500(m)
+robot_toward: -0.010304 
+8:a[<1 -1.282063 5.000943 -0.002503>]
+updatea[<1 -2.224612 5.014699 0.023164>]
+updatea[<2 -1.584425 5.153094 0.005633>]
+updatea[<1 -2.043719 5.124044 0.053908>]
+updatea[<1 -2.118758 4.847322 0.019855>]
+updatea[<1 -2.460069 4.605086 -0.010058>]
+updatea[<2 -1.791040 4.764740 -0.017093>]
+updatea[<2 -1.995645 4.717340 -0.013590>]
+updateground:{[{1}1<-1.282063 5.000943 -0.002503>(m)][{2}1<-2.224612 5.014699 0.023164>(m)][{3}2<-1.584425 5.153094 0.005633>(m)][{4}1<-2.043719 5.124044 0.053908>(m)][{5}1<-2.118758 4.847322 0.019855>(m)][{6}1<-2.460069 4.605086 -0.010058>(m)][{7}2<-1.791040 4.764740 -0.017093>(m)][{9}2<-1.995645 4.717340 -0.013590>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+OBSERVE_BALL
+receiveNewest
+<recv>1818.5 1606.3 -1.5811
+robo_position(in visual coord):-2.043700 2.318500(m)
+robot_toward: -0.010304 
+ground:{[{1}1<-1.282063 5.000943 -0.002503>(m)][{2}1<-2.224612 5.014699 0.023164>(m)][{3}2<-1.584425 5.153094 0.005633>(m)][{4}1<-2.043719 5.124044 0.053908>(m)][{5}1<-2.118758 4.847322 0.019855>(m)][{6}1<-2.460069 4.605086 -0.010058>(m)][{7}2<-1.791040 4.764740 -0.017093>(m)][{9}2<-1.995645 4.717340 -0.013590>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+FIGURE_ROUTE
+SelectedRedBall:2
+receiveNewest
+<recv>1818.5 1606.3 -1.5811
+robo_position(in visual coord):-2.043700 2.318500(m)
+robot_toward: -0.010304 
+ground:{[{1}1<-1.282063 5.000943 -0.002503>(m)][{2}1<-2.224612 5.014699 0.023164>(m)][{3}2<-1.584425 5.153094 0.005633>(m)][{4}1<-2.043719 5.124044 0.053908>(m)][{5}1<-2.118758 4.847322 0.019855>(m)][{6}1<-2.460069 4.605086 -0.010058>(m)][{7}2<-1.791040 4.764740 -0.017093>(m)][{9}2<-1.995645 4.717340 -0.013590>(m)]}
+bucket[0]:{}
+bucket[1]:{}
+bucket[2]:{}
+bucket[3]:{}
+bucket[4]:{}
+MOVE_2_BALL
+2 -1.584425 5.153094
+Send UnderPan: 4217.340332 1654.354980
+Send UpperPan: r
+<send>x+4217y+1654%
+<send>r
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+WAIT_TILL_MOVE_2_BALL
+<recv>D
+<send>D
+<recv>Q
+<send>Q
+MOVE_2_BUCKET
+Send UnderPan: -375.000000 1650.000000
+<send>x-0375y+1650%

@@ -1,0 +1,1448 @@
+{
+	"inputs" : 
+	[
+		{
+			"path" : "CMakeLists.txt"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/3.28.0-rc2/CMakeSystem.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/Platform/Linux-Initialize.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/3.28.0-rc2/CMakeCXXCompiler.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/3.28.0-rc2/CMakeCUDACompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/CMakeGenericSystem.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/Platform/Linux.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/Platform/UnixPaths.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/CMakeCXXInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/Compiler/GNU-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/Compiler/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/Platform/Linux-GNU-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/Platform/Linux-GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/CMakeCUDAInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/Compiler/NVIDIA-CUDA.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/Compiler/NVIDIA.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVModules.cmake"
+		},
+		{
+			"path" : "3rdparty/eigen/build/Eigen3ConfigVersion.cmake"
+		},
+		{
+			"path" : "3rdparty/eigen/build/Eigen3Config.cmake"
+		},
+		{
+			"path" : "3rdparty/eigen/build/Eigen3Targets.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets-release.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindCUDAToolkit.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindThreads.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/CheckLibraryExists.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/CheckIncludeFileCXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/CheckCXXSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "include/botsort/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "3rdparty/eigen/build/Eigen3ConfigVersion.cmake"
+		},
+		{
+			"path" : "3rdparty/eigen/build/Eigen3Config.cmake"
+		},
+		{
+			"path" : "3rdparty/eigen/build/Eigen3Targets.cmake"
+		},
+		{
+			"path" : "include/get_depth/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "include/ins_seg/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "include/rc_convert/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "include/serial/CMakeLists.txt"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindThreads.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/CheckLibraryExists.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/CheckIncludeFileCXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/CheckCXXSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "include/stable_headers/CMakeLists.txt"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "include/tensorrt/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_add/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_add_direct_red/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_add_for_6_6/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_add_for_6_7/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_add_for_6_7_temp/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_add_for_6_7_temp_dev/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_add_for_6_7_temp_fast1/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_add_for_6_7_temp_g/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_add_for_6_7_temp_retry/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_add_for_6_7_temp_retry_7_9/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_add_for_6_7_temp_retry_g/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_add_for_6_7_temp_single/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_add_for_flexible/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_add_for_moving_ob/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_add_for_moving_ob__/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_add_for_moving_ob_f/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_add_for_protect/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_add_protect/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_add_test/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_add_test_test/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_batchsz2/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_copy/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_final/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_mirror_test/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/app_yolov8_newest/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/guard/CMakeLists.txt"
+		},
+		{
+			"path" : "src/newproject/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"path" : "src/retry_7.7_0.0_re/CMakeLists.txt"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig-version.cmake"
+		},
+		{
+			"path" : "3rdparty/opencv-4.8.0/build/OpenCVConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2ConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Config.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/realsense2/realsense2Targets.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"path" : "/home/rc/Projects/yolov8/yolov8/tools/cmake-3.28.0-rc2-linux-x86_64/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "src/serial/CMakeLists.txt"
+		},
+		{
+			"path" : "src/serial/SerialTest/CMakeLists.txt"
+		},
+		{
+			"path" : "src/serial/serial_underpan/CMakeLists.txt"
+		},
+		{
+			"path" : "src/serial/serial_upperpan/CMakeLists.txt"
+		},
+		{
+			"path" : "src/serial/serial_visual/CMakeLists.txt"
+		},
+		{
+			"path" : "src/test/CMakeLists.txt"
+		},
+		{
+			"path" : "src/the_old/CMakeLists.txt"
+		}
+	],
+	"kind" : "cmakeFiles",
+	"paths" : 
+	{
+		"build" : "/home/rc/Projects/yolov8/yolov8/build",
+		"source" : "/home/rc/Projects/yolov8/yolov8"
+	},
+	"version" : 
+	{
+		"major" : 1,
+		"minor" : 0
+	}
+}

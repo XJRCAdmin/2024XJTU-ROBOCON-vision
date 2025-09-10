@@ -1,0 +1,120 @@
+-------------------------is_protect is: 0------------------------------
+244222071048
+239122071391
+233622073892
+Start To Init YOLO
+[07/12/2024-08:21:21] [I] [TRT] Loaded engine size: 125 MiB
+[07/12/2024-08:21:21] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +14, GPU +10, now: CPU 261, GPU 415 (MiB)
+[07/12/2024-08:21:21] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in engine deserialization: CPU +0, GPU +125, now: CPU 0, GPU 125 (MiB)
+[07/12/2024-08:21:21] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +0, GPU +8, now: CPU 261, GPU 417 (MiB)
+[07/12/2024-08:21:21] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +171, now: CPU 0, GPU 296 (MiB)
+Dynamic Batches On
+[07/12/2024-08:21:21] [I] the engine's info:
+[07/12/2024-08:21:21] [I] idx = 0, images: 1, 3, 640, 640, 
+[07/12/2024-08:21:21] [I] idx = 1, output0: 1, 7, 8400, 
+[07/12/2024-08:21:21] [I] the context's info:
+[07/12/2024-08:21:21] [I] idx = 0, images: 1, 3, 640, 640, 
+[07/12/2024-08:21:21] [I] idx = 1, output0: 1, 7, 8400, 
+[07/12/2024-08:21:21] [I] 1
+Initialization of YOLO finished
+Start To Init BotSORT Tracker
+Re-ID module disabled
+Using SparseOptFlow for GMC
+Re-ID module disabled
+Using SparseOptFlow for GMC
+Initialization of BotSORT Tracker finished
+Starting to load Python...
+Python Loaded
+Total_time is : 	 0.000000
+————————————————————PREPARE————————————————————
+UNDERPAN CLEAR!
+UPPERLAYER CLEAR!
+————————————————————ALL VARIABLE WERE CLEARED————————————————————
+————————————————————WAIT FOR UNDERPAN SEND s/S————————————————————
+<recv>S
+<send>S
+<send>s
+<recv>-1.2 1.4 0.0074
+<recv>-1.2 5.6 0.0125
+<recv>1.5 8.5 0.0113
+<recv>0.7 22.7 0.0236
+<recv>7.8 45.0 0.0160
+<recv>19.4 108.6 0.0522
+<recv>34.5 212.7 0.1045
+<recv>47.9 348.3 0.1775
+<recv>68.5 493.7 0.2284
+<recv>71.4 584.5 0.1880
+<recv>82.8 642.3 0.1791
+<recv>91.4 691.0 0.1770
+<recv>96.6 713.3 0.1753
+<recv>96.5 714.1 0.1755
+<recv>95.9 711.2 0.1756
+<recv>95.9 711.2 0.1756
+<recv>95.9 711.2 0.1756
+<recv>95.9 711.2 0.1756
+<recv>95.9 711.2 0.1755
+<recv>95.9 711.2 0.1755
+<recv>95.9 711.2 0.1755
+<recv>95.9 711.2 0.1755
+<recv>95.9 711.2 0.1755
+<recv>95.9 711.2 0.1755
+<recv>95.9 711.2 0.1755
+<recv>95.9 711.2 0.1755
+<recv>95.9 711.1 0.1755
+<recv>95.9 711.1 0.1755
+<recv>95.9 711.1 0.1755
+<recv>95.9 711.1 0.1755
+<recv>95.9 711.1 0.1755
+<recv>95.9 711.1 0.1755
+<recv>95.9 711.1 0.1755
+<recv>95.9 711.1 0.1755
+<recv>95.9 711.1 0.1755
+<recv>95.9 711.1 0.1755
+<recv>95.9 711.1 0.1755
+<recv>95.9 711.1 0.1755
+<recv>95.9 711.1 0.1755
+<recv>95.9 711.1 0.1755
+<recv>95.9 711.1 0.1755
+<recv>95.9 711.1 0.1755
+<recv>95.9 711.1 0.1755
+<recv>95.9 711.0 0.1755
+<recv>95.9 711.0 0.1755
+<recv>95.9 711.0 0.1756
+<recv>95.9 711.0 0.1755
+<recv>95.9 711.0 0.1755
+<recv>95.9 711.0 0.1755
+<recv>95.9 711.0 0.1755
+<recv>95.9 711.0 0.1755
+<recv>95.9 711.0 0.1755
+<recv>95.9 711.0 0.1755
+<recv>95.9 711.0 0.1755
+<recv>95.9 711.0 0.1755
+<recv>95.9 710.9 0.1753
+<recv>95.5 708.5 0.1756
+<recv>93.5 697.3 0.1754
+<recv>90.3 678.9 0.1755
+<recv>85.1 652.1 0.1773
+<recv>80.3 623.5 0.1792
+<recv>74.1 589.7 0.1817
+<recv>67.6 555.4 0.1838
+<recv>60.4 520.6 0.1856
+<recv>53.2 488.2 0.1875
+<recv>46.2 454.3 0.1886
+<recv>39.3 419.7 0.1890
+<recv>32.0 382.0 0.1899
+<recv>24.4 343.4 0.1905
+<recv>15.2 303.0 0.1925
+<recv>5.9 264.0 0.1929
+<recv>-2.2 224.2 0.1938
+<recv>-9.7 185.8 0.1943
+<recv>-16.9 148.1 0.1946
+<recv>-24.1 112.4 0.1953
+<recv>-31.0 80.7 0.1959
+<recv>-33.8 67.2 0.1954
+<recv>-33.3 69.0 0.1955
+<recv>-32.9 70.5 0.1955
+<recv>-32.5 71.8 0.1955
+<recv>-32.5 71.8 0.1955
+<recv>-32.5 71.8 0.1955
+<recv>-32.5 71.8 0.1955
+<recv>-32.5 71.8 0.1955

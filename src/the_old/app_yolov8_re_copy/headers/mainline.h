@@ -1,0 +1,115 @@
+
+void BoxesToDetections(std::vector<utils::Box> &OEF, std::vector<Detection> &detections)
+{
+    detections.clear();
+    /*
+        OEF: Object Each Frame
+        objects are wrapped in two vector
+        the first vector: "std::vector<utils::Box>"(OEF) is the objects tjat appeared in each frame in "img_batches" (updated in main cpp code)
+    */
+    for(const auto &obj: OEF)
+        detections.emplace_back(
+            (Detection){
+            cv::Rect_<float>(obj.top, obj.left, (obj.right-obj.left), (obj.bottom-obj.top)), 
+            obj.label, 
+            obj.confidence
+        });
+}
+
+/*
+    Note:
+    Draw every boxes in std::vector<std::vector<utils::Box>>：
+    cv::rectangle(image, cv::Point(box.left, box.top), cv::Point(box.right, box.bottom), CV_RGB(255,255,255), 2);
+*/
+
+void plot_tracks(cv::Mat &frame, std::vector<Detection> &detections, std::vector<std::shared_ptr<Track>> &tracks, const rs2::depth_frame& depth_frame) {
+    static std::map<int, cv::Scalar> track_colors;
+    cv::Scalar detection_color = CV_RGB(255,255,255);
+    // for (const auto &det: detections) {
+    //     cv::rectangle(frame, det.bbox_tlwh, detection_color, 2);
+    // }
+
+    for (const std::shared_ptr<Track> &track: tracks) {
+        std::vector<float> bbox_tlwh = track->get_tlwh();
+        cv::Scalar color = cv::Scalar(rand() % 255, rand() % 255, rand() % 255);
+
+        if (track_colors.find(track->track_id) == track_colors.end()) {
+            track_colors[track->track_id] = color;
+        } else {
+            color = track_colors[track->track_id];
+        }
+
+        cv::rectangle(frame,
+                      cv::Rect(static_cast<int>(bbox_tlwh[1]),
+                               static_cast<int>(bbox_tlwh[0]),
+                               static_cast<int>(bbox_tlwh[2]),
+                               static_cast<int>(bbox_tlwh[3])),
+                      color,
+                      2);
+		float depth=0;
+		getDepth_tlwh(bbox_tlwh, depth_frame, depth);
+        // cv::putText(frame,
+        //             std::to_string(track->track_id) +"|"+std::to_string(depth),
+        //             cv::Point(static_cast<int>(bbox_tlwh[1]), static_cast<int>(bbox_tlwh[0])),
+        //             cv::FONT_HERSHEY_SIMPLEX,
+        //             0.75,
+        //             color,
+        //             2);
+        cv::putText(frame,
+                    std::to_string(track->get_score()) + "|" + std::to_string(depth),
+                    cv::Point(static_cast<int>(bbox_tlwh[1]), static_cast<int>(bbox_tlwh[0])),
+                    cv::FONT_HERSHEY_SIMPLEX,
+                    0.75,
+                    color,
+                    2);
+
+        cv::rectangle(frame, cv::Rect(10, 10, 20, 20), detection_color, -1);
+        cv::putText(frame, "Detection", cv::Point(40, 25), cv::FONT_HERSHEY_SIMPLEX, 0.75, detection_color, 2);
+    }
+}
+
+
+std::vector<Dis_Coord> track_dis_coord(
+	std::vector<std::shared_ptr<Track>> &tracks, 
+	const rs2::depth_frame& depth_frame
+){
+	std::vector<Dis_Coord> rets;
+	Dis_Coord temp;
+	float relative_coord[3];
+    for (const std::shared_ptr<Track> &track: tracks) {
+        std::vector<float> bbox_tlwh = track->get_tlwh();
+		const float centerxy[2] = {bbox_tlwh[1] + bbox_tlwh[2]/2, bbox_tlwh[0] + bbox_tlwh[3]/2};
+		float depth = getDepth_tlwh(bbox_tlwh, depth_frame);
+		depth -= ballRadius;
+        rs2_intrinsics depth_intrin = depth_frame.get_profile().as<rs2::video_stream_profile>().get_intrinsics();
+        rs2_deproject_pixel_to_point(relative_coord, &depth_intrin, centerxy, depth);
+		// depth, relativecoord
+		temp.track_id = track->track_id;
+		temp.class_id = track->get_class_id();
+		temp.distance = depth;
+		temp.relative_coord[0] = relative_coord[0];
+		temp.relative_coord[1] = relative_coord[2];
+		temp.relative_coord[2] = -relative_coord[1];
+		rets.push_back(temp);
+    }
+	return rets;
+}
+
+
+bool existed(Ball& ball, std::vector<Ball> &balls,float overlap_thresh = 0.3125){
+	float r = ballRadius;
+	for (const auto& p: balls){
+		float d = sqrt(pow((p.xyz[0] - ball.xyz[0]), 2) + pow((p.xyz[1] - ball.xyz[1]), 2) + pow((p.xyz[2] - ball.xyz[2]), 2));
+		float h = (float)ballRadius - d/2;
+		float overlap = h * h * (3 * r - h) / (2 * r * r * r);
+		if(overlap >= overlap_thresh)
+			return true;
+	}                     
+	return false;
+}
+
+void checkNewBall(Ball&& ball, std::vector<Ball>& balls)
+{
+	if(!existed(ball, balls))
+		balls.push_back(ball);
+}

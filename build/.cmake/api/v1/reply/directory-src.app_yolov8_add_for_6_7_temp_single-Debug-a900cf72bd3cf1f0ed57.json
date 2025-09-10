@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "src/app_yolov8_add_for_6_7_temp_single",
+		"source" : "src/app_yolov8_add_for_6_7_temp_single"
+	}
+}

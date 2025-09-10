@@ -1,0 +1,5 @@
+#include "config.h"
+#include "mainline.h"
+#include "convert.h"
+#include "figurepath.h"
+#include "decision.h"
